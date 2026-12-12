@@ -73,7 +73,7 @@ const detail='<section>'+head('Всё для мероприятия')+'<div clas
 const end='<section class="service" id="about">'+img('manager','Ирек Мансуров','loading="lazy"')+'<div><h2>Прокат Столица</h2><p>Больше 3 000 позиций для мероприятий в Москве и области. Соберём заказ, привезём оборудование и смонтируем его на площадке.</p><b>Ирек Мансуров</b><p>Руководитель «Прокат Столица»</p>'+jump('#kontrol','Связаться с руководителем '+ic('out'),'btn black')+'</div></section><section id="help">'+head('Как заказать')+faq()+'</section><footer>'+logo()+jump('prazdniki/','Праздники')+jump('brending/','Брендинг')+link('Моя смета','cart','btn black')+'</footer>'
 return rentalHeader()+'<div class="wrap">'+rentalHero()+'<div class="perks"><span>Москва и область</span><span>Больше 3 000 позиций</span><span>Брендинг под ваш логотип</span><span>Гарантия лучшей цены</span></div>'+(v===3?catsBlock+items+setBlock:setBlock+catsBlock+items)+detail+end+'</div>'}
 function logoview(){
-return '<div class="wrap brandbook" id="top"><h1>Прокат Столица</h1><p>Пять новых логотипов и нынешний для сравнения. Примерьте любой на главной.</p><div class="logogrid">'+[1,2,3,4,5,0].map(i=>'<article><div class="proof">'+wordmark(i)+'</div><h3>'+(i?'0'+i+' · ':'Сейчас · ')+logonames[i]+'</h3><div>'+link('На сайт '+ic('arr'),'apply:'+i,'btn black')+'<a href="assets/l'+i+'.svg" download="prokat-'+i+'.svg">Скачать SVG</a></div></article>').join('')+'</div></div>'}
+return '<div class="wrap brandbook" id="top"><h1>Прокат Столица</h1><p>Пять новых логотипов и нынешний для сравнения. Примерьте любой на главной.</p><div class="logogrid">'+[1,2,3,4,5,0].map(i=>'<article><div class="proof">'+wordmark(i)+'</div><h3>'+(i?'0'+i+' · ':'Сейчас · ')+logonames[i]+'</h3><div>'+link('Примерить '+ic('arr'),'apply:'+i,'btn black')+'<a href="assets/l'+i+'.svg" download="prokat-'+i+'.svg">Скачать SVG</a></div></article>').join('')+'</div></div>'}
 
 
 
@@ -152,7 +152,7 @@ case 'next':case 'prev':do{v=(v+(action==='next'?0:4))%6+1}while(hidden.includes
 case 'close':modal.close();break
 case 'menu':show('Меню','<div class="drawer">'+(v<4?link('Каталог','catalog')+rentNav+link('Избранное','fav')+'<a href="#help">Как заказать</a>':catLinks+phone)+'</div>');break
 case 'group':mode=i;$('#options').innerHTML=optionBar();break
-case 'apply':save('mark',i);location.href='./?v=1&logo='+i;break
+case 'apply':location.href='./prokat/?logo='+i;break
 case 'catalog':catalog();break
 case 'cat':catalog(i);break
 case 'search':catalog(-1,false,true);break

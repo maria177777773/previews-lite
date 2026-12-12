@@ -21,31 +21,49 @@ const paths={
 const I=(k)=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
 const B=(a,t,c='',label='')=>'<button type="button" class="'+c+'" data-act="'+safe(a)+'"'+(label?' aria-label="'+safe(label)+'"':'')+'>'+t+'</button>'
 const L=(url,t,cl='',act='')=>'<a href="'+safe(url)+'" class="'+cl+'"'+(act?' data-act="'+safe(act)+'"':'')+'>'+t+'</a>'
-const logo=()=>L('#top','<img src="../assets/l1.svg" alt="Прокат Столица" width="182" height="62">','logo')
+const logo=()=>L('#top','<img src="../assets/l0.svg" alt="Прокат Столица" width="182" height="62">','logo')
 const catPath=['katalog/shatry','katalog/mebel','katalog/svet','katalog/kejtering','katalog/stseny','katalog/zvuk','katalog/ekrany','katalog/stoly','katalog/stulya','katalog/fotozony','katalog/fotobudki','katalog/dekor','katalog/elki','katalog/attrakciony','didzhital','personal']
 for (const v of Object.values(db)) if (v[2]===12 && v[0].includes('мармита')) {v[2]=3;v[6]='Посуда'}
 const daily=content=>Object.keys(content).every(k=>db[k][4]==='сутки')
-const itemHref=k=>'?item='+encodeURIComponent(k)
+const chairTypes={'ps-817ecafe':'crystal','ps-0bc1a8e5':'smoke','ps-197d9873':'mahogany'}
+const chairUrl='katalog/stulya/'
+const seatKeys=Object.keys(db).filter(k=>db[k][2]===8&&!/^Подушка/.test(db[k][0]))
+const seatPage=k=>seatKeys.includes(k)
+const itemHref=k=>seatPage(k)?chairUrl+(chairTypes[k]?'chiavari-'+chairTypes[k]:k)+'/':'?item='+encodeURIComponent(k)
+for(const k of Object.keys(chairTypes))db[k][3]='media/seats/'+chairTypes[k]+(chairTypes[k]==='smoke'?'1':'0')+'.jpg'
+const sofas=['ps-1af8f2f1','ps-1ae78371','ps-24121511']
+for(const k of [...sofas,'ps-ea9ba6bf'])db[k][3]='media/'+k+'.webp'
 const kitHref=i=>'?kit='+packs[i][8]+'/'+packs[i][9]
 const catList=categories.map((n,i)=>Object.keys(db).filter(k=>db[k][2]===i))
 
 const order=[0,1,5,9,13,3,4,15,7,8,2,6,12,10,11,14]
-const catURL=i=>source+catPath[i]+'/'
+const catURL=i=>i===8?chairUrl:source+catPath[i]+'/'
 const ico=i=>'<span class="icon3" aria-hidden="true" style="--x:'+((i%4)*100/3)+'%;--y:'+Math.floor(i/4)*100/3+'%"></span>'
 const category=(i,brief=false)=>L(catURL(i),ico(i)+'<span>'+categories[i]+'</span>','category','cat:'+i)
 const reasons=[...new Map(packs.map(p=>[p[8],p[1]])).entries()]
 const popularLabels=['Всё','Корпоратив','Конференция','Выставка','Свадьба']
 const starter=[12,0,19,31,42,48]
 const pins={12:[[0,46,34],[2,68,46],[5,33,73]],0:[[0,50,21],[1,22,72],[3,34,55]],19:[[0,16,44],[2,52,21],[5,86,33]],31:[[0,44,15],[3,51,50],[2,31,82]],42:[[5,47,24],[6,85,38],[3,44,76]],48:[[1,50,26],[6,15,37],[5,77,82]],7:[[0,49,26],[2,47,60],[4,72,26]]}
+const spot=(x,y,n,info,act,href)=>{
+ const cls='spot '+(x<35?'right':x>60?'left':'')+(y<45?' below':'')
+ const body='<span>'+I('add')+'</span><span class="tip">'+safe(n)+'<b>'+safe(info)+'</b></span>'
+ const props=' class="'+cls+'" style="left:'+x+'%;top:'+y+'%" data-act="'+act+'" aria-label="'+safe(n+', '+info)+'"'
+ return href?'<a href="'+href+'"'+props+'>'+body+'</a>':'<button type="button"'+props+'>'+body+'</button>'
+}
 const dots=(data,ids)=>data.map(([i,x,y])=>{
  const k=ids[i],[n,p]=db[k]
- return '<button type="button" class="spot '+(x<35?'right':x>60?'left':'')+(y<45?' below':'')+'" style="left:'+x+'%;top:'+y+'%" data-act="item:'+k+'" aria-label="'+safe(n)+', от '+price(p)+'"><span>'+I('add')+'</span><span class="tip">'+safe(n)+'<b>от '+price(p)+' за '+safe(db[k][4])+'</b></span></button>'
+ return spot(x,y,n,'от '+price(p)+' за '+db[k][4],'item:'+k,seatPage(k)?itemHref(k):'')
 }).join('')
+const holidayList=(now)=>upcoming(now).slice(0,5).map(({slug,name})=>{
+ const options=packs.filter(v=>v[8]===slug), min=Math.min(...options.map(v=>v[6]))
+ return L('?occasion='+slug+'#sets',pic('media/calendar/'+slug+'.webp')+'<span><b>'+safe(name)+'</b>'+I('arrow')+'</span><small>'+options.length+' наборов от '+price(min)+'</small>','holiday','occasion:'+slug)
+}).join('')
+const holidays=()=>`<section class="block" id="holidays"><div class="title"><h2>Актуальные праздники</h2>${B('calendar','Все поводы '+I('arrow'),'textLink')}</div><div class="holidayList">${holidayList()}</div></section>`
 const intro=()=>`<section class="party" aria-labelledby="mainTitle"><div class="pitch">
 <h1 id="mainTitle">Всё для<br>праздника<br><em>напрокат</em></h1>
 <p>От пары стульев до целого фестиваля.<br>Выберите готовый набор или соберите свой.</p>
 <div class="actions">${L('#sets','Готовые наборы '+I('arrow'),'btn red')}${B('build','Собрать самому','btn white')}</div></div>
-<div class="tent">${pic('../assets/tent.webp','Шатёр с барной стойкой, диваном и звуком','',false)}${dots([[0,38,27],[1,9,52],[2,24,80],[3,55,59]],heroPins)}</div></section>
+<div class="tent">${pic('../assets/tent.webp','Шатёр с барной стойкой, диваном и звуком','',false)}${dots([[0,38,27],[1,9,52],[3,55,59]],heroPins)}${spot(24,80,'Мягкие диваны','от '+price(Math.min(...sofas.map(k=>db[k][1])))+' за сутки','sofas')}${spot(86,18,'Оформление шарами','Подобрать цвета и декор','balloons')}</div></section>
 <div class="trust">${[['pin','Москва и область'],['layers','Больше 3 000 позиций'],['truck','Доставка и монтаж'],['shield','Гарантия лучшей цены']].map(([ic,t])=>'<span>'+I(ic)+t+'</span>').join('')}</div>`
 const card=i=>{
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i]
@@ -63,10 +81,10 @@ const product=(k,r=0)=>{
 const tabs=(titles,act,active=0)=>titles.map((t,i)=>B(act+':'+i,t,'tab'+(active===i?' on':''))).join('')
 const browses=(id)=>'<div class="arrows">'+B('slide:'+id+':-1',I('prev'),'circle muted','Назад')+B('slide:'+id+':1',I('next'),'circle muted','Вперёд')+'</div>'
 const serviceCards=[
- ['personal/','Персонал','Ведущие, диджеи, фотографы',db[staff[1]][3],'cat:15'],
- ['ploshchadki/','Площадки','Залы, лофты и открытые площадки','media/venue.jpg',''],
- ['brending/','Брендинг','Ваш логотип на шатре или стенде','media/brand.webp','']]
-const services=()=>serviceCards.map(([path,t,d,src,a])=>L(source+path,pic(src,'')+'<span><b>'+t+'</b><small>'+d+'</small></span>'+I('out'),'service',a)).join('')
+ ['personal/','Персонал','Ведущие, диджеи, фотографы и команда на площадке','media/calendar/team.webp','cat:15'],
+ ['ploshchadki/','Площадки','Лофты, банкетные залы и веранды в Москве и области','media/ploshchadki1.jpg','venues'],
+ ['brending/','Брендинг','Логотип и фирменные цвета на стойках, стендах и фотозонах','media/brending2.webp','']]
+const services=()=>serviceCards.map(([path,t,d,src,a])=>L(source+path,'<div class="svcPic">'+pic(src,t)+'</div><div class="svcTitle"><h3>'+t+'</h3>'+I('arrow')+'</div><p>'+d+'</p>','service',a)).join('')
 const faq=[
  ['Как оформить заказ?','Добавьте в смету набор или отдельные позиции, выберите дату и отправьте список менеджеру. Он проверит наличие, согласует доставку и монтаж. Затем оформим договор и счёт. В день мероприятия привезём и установим оборудование.'],
  ['Что входит в стоимость аренды?','В каждой карточке указан срок проката. Обычно это сутки, у некоторых позиций цена указана за несколько часов или услугу. Доставку и монтаж менеджер рассчитает по адресу и условиям площадки.'],
@@ -76,19 +94,20 @@ const faq=[
  ['Какие сроки нужны для бронирования?','Наличие зависит от даты и количества. Отправьте смету, как только знаете дату. Если часть оборудования уже занята, менеджер предложит замену.']]
 const qa=()=>faq.map(([q,a])=>'<details name="question"><summary>'+q+I('add')+'</summary><p>'+a+'</p></details>').join('')
 const links=()=>[
- ['Оборудование',...[0,9,10,4,1,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L(source+'tehnicheskoe-obespechenie/','Техническое обеспечение')],
- ['Мероприятия',L('#sets','Готовые наборы'),L(source+'prazdniki/','Все поводы','','calendar'),L(source+'svadba/','Свадьба','','occasion:svadba'),L(source+'korporativ/','Корпоратив','','occasion:korporativ'),L(source+'ploshchadki/','Площадки'),L(source+'brending/','Брендинг'),L(source+'personal/','Персонал','','cat:15')],
+ ['Оборудование',...[0,8,9,10,4,1,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L(source+'tehnicheskoe-obespechenie/','Техническое обеспечение')],
+ ['Мероприятия',L('#sets','Готовые наборы'),L('#holidays','Актуальные праздники'),L(source+'prazdniki/','Все поводы','','calendar'),L(source+'svadba/','Свадьба','','occasion:svadba'),L(source+'korporativ/','Корпоратив','','occasion:korporativ'),L(source+'ploshchadki/','Площадки','','venues'),L(source+'brending/','Брендинг'),L(source+'personal/','Персонал','','cat:15')],
  ['Клиентам',B('about','О компании'),B('how','Как заказать'),B('faq','Вопросы и ответы'),L(source+'akcii/','Акции'),L(other+'tendery/','Тендеры и закупки'),L(other+'posuda/','Посуда и текстиль'),B('contact','Связаться с нами')]
 ].map(([title,...a])=>'<details class="footgroup" open><summary>'+title+I('down')+'</summary><div>'+a.join('')+'</div></details>').join('')
 const chatlinks=()=>'<div class="chats">'+L(contact.tg,'Telegram '+I('out'))+L(contact.max,'Max '+I('out'))+'</div>'
 const header=()=>`<header><div class="wrap nav">
 ${logo()}${B('catalog',I('grid')+'Каталог','btn ink browse')}
-<nav>${L('#sets','Готовые наборы')}${B('calendar','Праздники '+I('down'))}${L(source+'brending/','Брендинг')}${L(source+'ploshchadki/','Площадки')}${B('about','О нас')}</nav>
+<nav>${L('#sets','Готовые наборы')}${B('calendar','Праздники '+I('down'))}${L(source+'brending/','Брендинг')}${L(source+'ploshchadki/','Площадки','','venues')}${B('about','О нас')}</nav>
 <div class="tools">${B('search',I('find'),'action','Поиск')}${B('fav',I('heart')+'<i></i>','action','Избранное')}${B('cart',I('bag')+'<span>Смета</span><strong>0</strong>','bag','Моя смета')}${B('menu',I('menu'),'action hamburger','Меню')}</div>
 </div></header>`
 const footer=()=>`<footer><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Аренда оборудования для мероприятий в Москве и области</p>${chatlinks()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>`
 const page=()=>`${header()}<main class="wrap">
 ${intro()}
+${holidays()}
 <section id="sets" class="block">
 <div class="title"><h2>Готовые наборы</h2>${B('picker',I('tune')+'Подобрать<span> набор</span>','soft')}</div>
 <div class="linebar"><div class="tabs" id="reasons"></div>${browses('kits')}</div>
