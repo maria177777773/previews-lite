@@ -46,7 +46,11 @@ const prev=()=>{if(panels.length<2)return hide();panels.pop();let {draw,y}=panel
 modal.addEventListener('cancel',e=>{e.preventDefault();hide()})
 modal.addEventListener('click',e=>{if(e.target===modal)hide()})
 const normalized=t=>String(t).toLowerCase().replaceAll('ё','е').replace(/([0-9])\s*[xх×]\s*(?=\d)/g,'$1x').trim()
-const matches=(q,s)=>normalized(q).split(/\s+/).every(w=>normalized(s).includes(w)||(w.length>=5&&normalized(s).includes(w.replace(/[аяыеийуь]$/,''))))
+const matches=(q,s)=>normalized(q).split(/\s+/).every(w=>{
+ const v=normalized(s)
+ if(/^\d+x\d+$/.test(w))return new RegExp('(^|[^0-9])'+w+'(?![0-9])').test(v)
+ return v.includes(w)||(w.length>=5&&v.includes(w.replace(/[аяыеийуь]$/,'')))
+})
 const aliases=new Map()
 for(const k of catList[14]){
  const v=db[k],primary=Object.keys(db).find(id=>db[id][2]!==14&&[0,1,3,4].every(n=>db[id][n]===v[n]))
@@ -131,9 +135,22 @@ function kit(i){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i]
  show(n,pic(url,n,'bigPic',false)+'<p class="desc">'+safe([event,t,pl].filter(Boolean).join(' · '))+'</p>'+Object.entries(content).map(([k,q])=>B('item:'+k,pic(db[k][3])+'<span>'+safe(db[k][0])+'<small>'+q+' × '+price(db[k][1])+' за '+safe(unit(k))+'</small></span><b>'+price(q*db[k][1])+'</b>','piece')).join('')+'<div class="total">'+(daily(content)?'За сутки':'За набор')+' <b>'+price(p)+'</b></div><p class="fine">Состав можно изменить в смете. '+why+'</p>'+sharing(kitHref(i))+'<div class="dock">'+B('append:'+i,'В смету · '+price(p),'btn red full')+'</div>')
 }
+function related(k){
+ const linked=packs.map((v,i)=>[v,i]).filter(([v])=>v[7][k])
+ if(!linked.length)return ''
+ return '<div class="examples"><h3>В готовых наборах</h3>'+linked.slice(0,3).map(([v,i])=>{
+  const n=v[7][k]
+  return L(kitHref(i),pic(v[5])+'<span>'+safe(v[0])+'<small>'+n+' × '+price(db[k][1])+' = '+price(n*db[k][1])+'</small><small>Весь набор '+price(v[6])+'</small></span>'+I('next'),'piece','pack:'+i)
+ }).join('')+'</div>'
+}
 function detail(k){
  const [title,p,c,src,period,spec,subcat]=db[k]
- show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">от '+price(p)+' <small>за '+safe(period)+'</small></div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+B('purchase:'+k,I('bag')+'Добавить в смету','btn red full')+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
+ show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">от '+price(p)+' <small>за '+safe(period)+'</small></div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+'<div class="chooseQty"><input type="number" id="units" aria-label="Количество" min="1" step="1" max="99999" required value="1" inputmode="numeric">'+B('purchase:'+k,'В смету · '+price(p),'btn red')+'</div>'+related(k)+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
+ const qty=$('#units'),purchase=$('.chooseQty button')
+ const record=panels.at(-1)
+ qty.value=record.count||1
+ qty.oninput=()=>{record.count=qty.value;purchase.textContent=qty.validity.valid?'В смету · '+price(p*Number(qty.value)):'В смету'}
+ qty.oninput()
  const el=$('#galleryRail')
  if(!photoData)photoData=fetch('photos.json').then(r=>r.json()).catch(()=>({}))
  photoData.then(d=>{if(el.isConnected&&d[k])el.innerHTML=[src,...d[k]].map((u,i)=>B('photo:'+i,pic(u),'thumbnail','Фото '+(i+1))).join('')})
@@ -217,7 +234,7 @@ document.addEventListener('click',e=>{
   if($('#panelTitle')?.textContent==='Избранное')panels.at(-1).draw()
   return
  case 'add':add({[k]:1});return notify('В смете · '+price(total()))
- case 'purchase':add({[k]:1});return stack(refreshCart,true)
+ case 'purchase':if(!$('#units').reportValidity())return;add({[k]:Number($('#units').value)});return stack(refreshCart,true)
  case 'append':add(packs[i][7]);return stack(refreshCart,true)
  case 'cart':return stack(refreshCart)
  case 'plus':case 'minus':case 'remove':{
