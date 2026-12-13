@@ -87,7 +87,7 @@ function pageOrder(){
   const count=Number($('#units').value)
   if(k===whiteBar21)return [db[k][0]+(hasBrand18(k)?' с брендингом':'')+' · '+barEstimate21(count)+' Доставка отдельно.'+(hasBrand18(k)?' Печать по макету. '+($('#brand18').dataset.print||''):''),new URL(itemHref(k),document.baseURI).href].join('\n')
   if(hasBrand18(k))return [db[k][0]+' с брендингом · '+count+' шт. Аренда от '+price(count*db[k][1])+' за '+db[k][4]+' без доставки. Печать по макету. '+($('#brand18').dataset.print||''),new URL(itemHref(k),document.baseURI).href].join('\n')
-  return [db[k][0]+extra18(k)+', '+count+(db[k][2]===15?' чел. за ':' шт. за ')+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
+  return [db[k][0]+extra18(k)+', '+count+amount22(k)+' за '+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
  }
  const event=$('[data-event]')?.dataset.event||mode
  const what=occName(event)||$('main[data-topic]')?.dataset.topic
@@ -105,9 +105,10 @@ function connectChat(root,makeText){
  }
 }
 function draftPreview(text){
+ const brandDraft=!!modal.querySelector('.summary22')
  stack(()=>{
-  show('Отправить заявку','<p>Откройте Telegram или Max и вставьте заявку в чат менеджеру.</p><textarea class="draft" rows="5" aria-label="Текст заявки">'+safe(text)+'</textarea>'+messageLinks()+B('draft','Скопировать заявку '+I('copy'),'textLink full'))
-  for(const link of $$('.sheet .channel'))link.onclick=()=>{navigator.clipboard?.writeText($('.draft').value).catch(()=>$('.draft').select())}
+  show('Отправить заявку',(brandDraft?'<p>Проверьте текст заявки. В Max выберите получателя.</p>':'<p>Откройте Telegram или Max и вставьте заявку в чат менеджеру.</p>')+'<textarea class="draft" rows="5" aria-label="Текст заявки">'+safe(text)+'</textarea>'+messageLinks()+B('draft','Скопировать заявку '+I('copy'),'textLink full'))
+  if(brandDraft){ for(const a of $$('.sheet .channel'))linkDraft22(a,()=>$('.draft').value) }else for(const link of $$('.sheet .channel'))link.onclick=()=>{navigator.clipboard?.writeText($('.draft').value).catch(()=>$('.draft').select())}
  })
 }
 function wireForm(form,info){
@@ -125,8 +126,68 @@ function wireForm(form,info){
  }
  el.phone.oninput=()=>el.phone.setCustomValidity('')
  form.onsubmit=e=>{e.preventDefault();const txt=create(true);if(txt)draftPreview(txt)}
- connectChat(form,()=>create(false))
+ if(form.closest('.brandLead22')){
+   for(const a of form.querySelectorAll('.channel'))linkDraft22(a,()=>create(false))
+ }else connectChat(form,()=>create(false))
 }
+function linkForMessage22(el,text){
+ const url=new URL(el.classList.contains('telegram')?contact.tg:'https://max.ru/:share')
+ if(url.hostname==='telegram.me')url.hostname='t.me'
+ url.searchParams.set('text',text)
+ return url.href
+}
+function linkDraft22(el,makeText){
+ el.onclick=e=>{
+  const text=makeText()
+  if(!text){e.preventDefault();return}
+  const href=linkForMessage22(el,text)
+  el.href=href
+  // Do not retain client-entered information in the page history or markup.
+  setTimeout(()=>{if(el.href===href)el.href=linkForMessage22(el,el.dataset.baseText||'')},0)
+ }
+}
+function quoteImage22(){
+ const sku=document.querySelector('.seatDetail')?.dataset.key
+ const stage=$('#puffCanvas')
+ if(stage&&stage.width&&stage.height){
+   try{
+    const thumb=document.createElement('canvas')
+    thumb.width=540
+    thumb.height=Math.round(540*stage.height/stage.width)
+    thumb.getContext('2d').drawImage(stage,0,0,thumb.width,thumb.height)
+    return thumb.toDataURL('image/webp',.94)
+   }catch{}
+ }
+ return sku&&db[sku]?urls(db[sku][3]):''
+}
+function openBranded22(note){
+ const mini=quoteImage22()
+ const sku=$('.seatDetail')?.dataset.key
+ const d=window.getPuffDesign?.()
+ const name=sku?db[sku][0]:d?.name||'Брендинг'
+ let brief=note.replace(/^(Прошу рассчитать оформление\.|С брендингом:)\s*/i,'').replace(/^С брендингом:\s*/i,'')
+ const request='Прошу рассчитать стоимость аренды и нанесения логотипа.\n'+brief
+ const message='Здравствуйте! '+request
+ stack(()=>{
+   show('Рассчитать с брендингом','<div class="summary22">'+(mini?'<img alt="'+safe(name)+'" src="'+safe(mini)+'">':'')+'<p class="orderContext">'+safe(brief.replace(/https?:\/\/\S+/g,'').trim())+'</p></div><p class="callback22">Оставьте телефон. Ответим в течение <b>15 минут</b>.</p>'+quickForm(),true)
+   modal.classList.add('orderOpen','leadModal20','brandLead22')
+   const form=$('dialog .quickForm')
+   const row=form.querySelector('.orderButtons')
+   row.insertAdjacentHTML('beforebegin','<p class="instead22">Или напишите нам в Telegram или Max</p>')
+   form.insertAdjacentHTML('beforeend','<p class="chooseMax22">В Max выберите получателя или <a target="_blank" rel="noopener noreferrer" href="'+safe(contact.max)+'">откройте чат менеджера</a>.</p>')
+   wireForm(form,()=>request)
+   for(const a of form.querySelectorAll('.channel')){
+     a.dataset.baseText=message
+     a.href=linkForMessage22(a,message)
+   }
+   form.querySelector('.chooseMax22 a').onclick=async e=>{
+     if(!navigator.clipboard){e.preventDefault();draftPreview(message);return}
+     try{await navigator.clipboard.writeText(message);notify('Текст скопирован. Вставьте его в чат.')}catch{draftPreview(message)}
+   }
+ })
+}
+
+
 function openLead20(note){stack(()=>contactPanel(note))}
 function contactPanel(note){
  const message=String(typeof note==='string'?note:cart.length?orderText():orderComment||pageOrder()).replace(/^Здравствуйте! */,'')
@@ -209,8 +270,8 @@ if($('#packFinder')){
   editorMode(key)
  }
  let filtered=[],end=0
- function drawPage(){
-  const next=filtered.slice(end,end+9)
+ function drawPage(limit=9){
+  const next=filtered.slice(end,end+limit)
   grid.insertAdjacentHTML('beforeend',next.map(finderCard20).join(''))
   end+=next.length
   more.hidden=end>=filtered.length
@@ -240,11 +301,11 @@ if($('#packFinder')){
   $('#eventPath').innerHTML=povod?L(occHref(povod),safe(genitive[povod]?'Всё для '+genitive[povod]:title)+' '+I('out')):''
   filtered=setChoices.filter(i=>{
    const p=packs[i]
-   return (!povod||p[8]===povod)&&p[2]>=minGuests&&p[2]<=(maxGuests||Infinity)&&p[6]>=minPrice&&p[6]<=(maxPrice||Infinity)&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
+   return (!povod||p[8]===povod||occasion22.get(i)===povod)&&p[2]>=minGuests&&p[2]<=(maxGuests||Infinity)&&p[6]>=minPrice&&p[6]<=(maxPrice||Infinity)&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
   })
-  $('#matches').textContent=brief.length?packCount20(filtered.length):''
+  $('#matches').textContent=packCount20(filtered.length)
   grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div></div>'
-  end=0;drawPage()
+  end=0;drawPage();showAllControl()
  }
  form.onchange=e=>{
   if(e.target.tagName!=='SELECT')return
@@ -270,9 +331,17 @@ if($('#packFinder')){
   refreshFinder()
  }
  form.onsubmit=e=>{e.preventDefault();refreshFinder()}
- more.onclick=drawPage
+ const all=document.createElement('button')
+ all.type='button';all.id='showAll22';all.className='btn'
+ more.after(all)
+ function showAllControl(){
+  all.hidden=filtered.length-end<=9
+  all.textContent='Показать все '+packCount20(filtered.length)
+ }
+ all.onclick=()=>{drawPage(filtered.length);showAllControl()}
+ more.onclick=()=>{drawPage();showAllControl()}
  if(finderGroups.some(([key])=>selectField(key).value)||urlParams.has('sort'))refreshFinder()
- else{filtered=setChoices;end=firstSets.length;more.innerHTML='Показать ещё 9 '+I('down')}
+ else{filtered=setChoices;end=firstSets.length;$('#matches').textContent=packCount20(filtered.length);showAllControl();more.innerHTML='Показать ещё 9 '+I('down')}
 }
 
 ;(()=>{
@@ -594,7 +663,7 @@ if($('#packFinder')){
      e.preventDefault()
      order.dataset.chosen='1'
      refresh()
-     openLead20(pageOrder())
+     openBranded22(pageOrder())
    })
  }
  if(!qty||!sku||!$('#brand18'))return
@@ -608,14 +677,14 @@ if($('#packFinder')){
  }
  status()
  toggle.addEventListener('click',status)
- request.addEventListener('click',()=>{if(qty.reportValidity())openLead20(pageOrder())})
+ request.addEventListener('click',()=>{if(qty.reportValidity())openBranded22(pageOrder())})
  if(!link||!model)return
  let root,loading
  function loadDesigner(){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v21/brand.js?v=21',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=22',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)
@@ -644,7 +713,7 @@ if($('#packFinder')){
        e.preventDefault()
        if(!hasBrand18(sku))toggle.click()
        remember()
-       openLead20(pageOrder())
+       openBranded22(pageOrder())
      }
    }
    modal.querySelector('.sheet').append(root)
@@ -682,7 +751,8 @@ if($('#packFinder')){
  }
  const kit=$('.barKit20')
  if(!kit)return
- const primary=$('#units'),rows=$$('.barKit20 [data-bar-item]'),chosen=rows[0].querySelector('[type=number]')
+ const primary=$('#units'),rows=$$('.barKit20 [data-bar-item]')
+ let chosen=rows[0].querySelector('[type=number]')
  const buy=kit.querySelector('[data-act=customSet]'),ask=$('#barAsk20'),more=$('#barMore20')
  function update(){
   let sum=0,ok=true
@@ -699,7 +769,7 @@ if($('#packFinder')){
    if(!skip&&!valid)ok=false
    const rate=unitRate21(id,num.valueAsNumber)
    const amount=skip||!valid?0:num.valueAsNumber*rate
-   row.querySelector('.barName20 small').textContent=valid?price(rate)+' за штуку':'…'
+   row.querySelector('.barName20 small').textContent=price(rate)+' '+tariff22(id)
    if(!skip&&valid)items[id]=num.valueAsNumber
    row.querySelector('strong').textContent=skip?'0 ₽':valid?price(amount):'…'
    sum+=amount
@@ -712,6 +782,14 @@ if($('#packFinder')){
  function fromPrimary(){
   chosen.value=primary.value;update()
  }
+ kit.addEventListener('color22',e=>{
+  // The three colours share the same extras. Preserve quantities, selections and focus outside the primary card.
+  const next=e.detail.cloneNode(true)
+  rows[0].replaceWith(next)
+  rows[0]=next
+  chosen=next.querySelector('[type=number]')
+  fromPrimary()
+ })
  primary.addEventListener('input',fromPrimary)
  document.addEventListener('click',e=>{
   if(e.target.closest('.seatDetail [data-act="less"],.seatDetail [data-act="more"],.seatDetail [data-act^="batch:"]'))fromPrimary()
@@ -738,8 +816,8 @@ if($('#packFinder')){
  ask.onclick=()=>{
   const {items,sum,ok}=update()
   if(!ok)return
-  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+(k===whiteBar21?' · '+barEstimate21(n):' × '+n+' шт.')).join('\n')
-  openLead20('Прошу рассчитать комплект на сутки.\n'+lines+'\nАренда от '+price(sum)+'. Печать, доставка и монтаж отдельно.')
+  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+' × '+n+amount22(k)+' по '+price(db[k][1])+' '+tariff22(k)+' = '+price(n*db[k][1])).join('\n')
+  openLead20('Прошу рассчитать комплект.\n'+lines+'\nИтого от '+price(sum)+'. '+kit.querySelector('.barTotal20 small').textContent)
  }
  fromPrimary()
 })()
@@ -747,7 +825,7 @@ if($('#packFinder')){
 ;(()=>{
  const variant=new URLSearchParams(location.search).get('form')
  if(/^[1-6]$/.test(variant)&&$('#order'))$('#order').dataset.variant=variant
- $('#tender20')?.addEventListener('click',()=>{
+ for(const btn of $$('#tender20,.tenderLink22'))btn.addEventListener('click',()=>{
    const sample=window.getPuffDesign?.()
    const note=sample&&(sample.changed||$('#puffOrder')?.dataset.chosen)?tender18():''
    openLead20('Нужно КП для тендера. Прошу указать аренду, изготовление, монтаж и доставку отдельными строками. Пришлю ТЗ и срок подачи.'+(note?'\n'+note:''))
@@ -877,4 +955,36 @@ if($('#packFinder')){
 document.querySelector('.showGrid20')?.addEventListener('click',()=>{
  const filter=topGroup
  stack(()=>show(filter?popularLabels[filter]:'Чаще всего заказывают','<div class="grid reviewGrid20">'+popular20(filter).map(k=>product(k)).join('')+'</div>',true))
+})
+
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('.batch22 button')
+ if(!btn)return
+ const controls=btn.parentElement,grid=controls.previousElementSibling
+ const ids=controls.dataset.next?controls.dataset.next.split(',').map(Number):[]
+ const add=ids.splice(0,btn.classList.contains('every22')?ids.length:6)
+ let from=grid.children.length
+ if(grid.id==='kits'){
+  if(!grid.classList.contains('grid22')){
+   const edge=grid.getBoundingClientRect().right
+   const firstHidden=Array.from(grid.children).findIndex(el=>el.getBoundingClientRect().right>edge+1)
+   if(firstHidden>=0)from=firstHidden
+   else if(!ids.length&&!add.length)from=0
+  }
+  grid.classList.add('grid22')
+  grid.scrollLeft=0
+ }
+ grid.insertAdjacentHTML('beforeend',add.map(i=>relatedCard22(i,controls.dataset.key)).join(''))
+ if(!ids.length)controls.remove()
+ else{
+  controls.dataset.next=ids.join(',')
+  controls.querySelector('.grow22').innerHTML='Показать ещё '+packCount20(Math.min(ids.length,6))+' '+I('down')
+  if(ids.length<=6)controls.querySelector('.every22')?.remove()
+ }
+ if(grid.id==='kits')updateArrows()
+ const added=grid.children[from]
+ if(added){
+  added.querySelector('a')?.focus({preventScroll:true})
+  added.scrollIntoView({block:'start',behavior:'instant'})
+ }
 })

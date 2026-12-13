@@ -64,7 +64,7 @@ if($('.seatDetail')){
   const rate=unitRate21(k,count)
   if(k===whiteBar21)stage.querySelector('.rate strong').textContent=valid?'от '+price(rate):'…'
   sum.textContent=valid?price(count*rate):''
-  $('#quoteText').textContent=k===whiteBar21&&valid?db[k][0]+extra18(k)+' · '+barEstimate21(count):db[k][0]+(valid?' · '+count+(db[k][2]===15?' чел. от ':' шт. от ')+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
+  $('#quoteText').textContent=k===whiteBar21&&valid?db[k][0]+extra18(k)+' · '+barEstimate21(count):db[k][0]+(valid?' · '+count+amount22(k)+' от '+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
   $$('[data-act^="batch:"]').forEach(b=>b.classList.toggle('chosen',b.dataset.act==='batch:'+qty.value))
  }
  qty.oninput=recalc
@@ -134,6 +134,7 @@ if($('.seatDetail')){
      if(selected)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')
     }
     stage.dataset.key=key
+    $('.barKit20').dispatchEvent(new CustomEvent('color22',{detail:pick('.barKit20 [data-bar-item]')}))
     document.title=doc.title
     for(const s of ['meta[name="description"]','meta[property="og:title"]','meta[property="og:description"]','meta[property="og:image"]','link[rel="canonical"]','meta[property="og:url"]','script[type="application/ld+json"]']){
      if($(s)&&pick(s))$(s).replaceWith(pick(s).cloneNode(true))

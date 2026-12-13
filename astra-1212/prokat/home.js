@@ -27,7 +27,7 @@ function add(ids){
   const id=canonicalKey(key17)
   const [name,p]=db[id],r=cart.find(x=>x.id===id)
   if(r){r.qty+=q;if(hasBrand18(id))r.brand=true}else cart.push({id,name,price:p,qty:q,brand:hasBrand18(id)})
-  if(id===whiteBar21)cartRate21(r||cart.at(-1))
+  cartRate21(r||cart.at(-1))
   if(hasBrand18(id)&&$('#brand18')?.dataset.print)cart.find(x=>x.id===id).print=$('#brand18').dataset.print
  }
  save('prokat-smeta',cart);sync()
@@ -111,16 +111,21 @@ function renderPacks(slug,guests='',scroll=false){
  mode=slug;nGuests=guests
  $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы'
  reasonsBar()
- let ids=slug==='pick'?starter.slice():packs.map((p,i)=>i).filter(i=>slug==='any'||packs[i][8]===slug).sort((a,b)=>packs[a][6]-packs[b][6])
+ let ids=slug==='pick'?starter.slice():packs.map((p,i)=>i).filter(i=>slug==='any'||packs[i][8]===slug||occasion22.get(i)===slug).sort((a,b)=>packs[a][6]-packs[b][6])
  const hints=[]
  if(slug!=='pick')hints.push(slug==='any'?'Все поводы':'')
  if(guests){
   hints.push(word(+guests,'гость','гостя','гостей'))
   const hit=ids.filter(i=>packs[i][2]>=+guests).sort((a,b)=>packs[a][2]-packs[b][2]||packs[a][6]-packs[b][6])
-  if(hit.length)ids=hit.slice(0,12)
+  if(hit.length)ids=hit
   else{ids=[];hints.push('Готового набора такой вместимости нет')}
  }
- $('#kits').innerHTML=ids.length?ids.map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('toOrder','Заказать подбор','btn ink')+'</div>'
+ $('#sets .batch22')?.remove()
+ $('#kits').classList.remove('grid22')
+ const options=slug==='pick'&&!guests?start22:ids
+ const shown=slug==='any'?6:ids.length
+ $('#kits').innerHTML=ids.length?ids.slice(0,shown).map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('toOrder','Заказать подбор','btn ink')+'</div>'
+ $('#kits').insertAdjacentHTML('afterend',batch22(options,'',shown,slug!=='pick'&&slug!=='any'))
  $('#pickInfo').hidden=!hints.length
  if(hints.length)$('#pickInfo').innerHTML=(genitive[slug]?L(occHref(slug),'Открыть страницу события '+I('out'),'eventMore'):'')+safe(hints.filter(Boolean).join(' · '))+' '+B('reason:pick','Показать все подборки','reset')
  $('#kits').scrollLeft=0;updateArrows()
@@ -132,20 +137,16 @@ function picker(){
 const why='Стоимость доставки и монтажа менеджер рассчитает отдельно. Наличие на выбранную дату нужно подтвердить.'
 const sharing=url=>B('share:'+url,I('copy')+'Скопировать ссылку','textLink full')
 function related(k){
- const linked=packs.map((v,i)=>[v,i]).filter(([v])=>v[7][k])
- if(!linked.length)return ''
- return '<div class="examples"><h3>В готовых наборах</h3>'+linked.slice(0,3).map(([v,i])=>{
-  const n=v[7][k]
-  return L(kitHref(i),pic(v[5])+'<span>'+safe(v[0])+'<small>'+n+' × '+price(db[k][1])+' = '+price(n*db[k][1])+'</small><small>Весь набор '+price(v[6])+'</small></span>'+I('next'),'piece','pack:'+i)
- }).join('')+'</div>'
+ const ids=packs.flatMap((p,i)=>Object.keys(p[7]).some(id=>canonicalKey(id)===k)?[i]:[])
+ return ids.length?'<div class="examples"><h3>'+(profiles22[k]?'Готовые программы '+profiles22[k][0]:'В готовых наборах')+'</h3>'+related22(ids)+'</div>':''
 }
 function detail(k){
  const [title,p,c,src,period,spec,subcat]=db[k]
- show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">от '+price(p)+' <small>за '+safe(period)+'</small></div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+'<div class="chooseQty"><input type="number" id="quickUnits" aria-label="Количество" min="1" step="1" max="99999" required value="1" inputmode="numeric">'+B('purchase:'+k,'В корзину · '+price(p),'btn ink')+'</div>'+B('orderOne:'+k,'Заказать '+I('arrow'),'btn ink full')+related(k)+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
+ show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">от '+price(p)+' <small>за '+safe(tariff22(k).slice(3))+'</small></div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+'<div class="chooseQty"><input type="number" id="quickUnits" aria-label="Количество" min="1" step="1" max="99999" required value="1" inputmode="numeric">'+B('purchase:'+k,'В корзину · '+price(p),'btn ink')+'</div>'+B('orderOne:'+k,'Заказать '+I('arrow'),'btn ink full')+related(k)+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
  const qty=$('#quickUnits'),purchase=$('.chooseQty button')
  const record=panels.at(-1)
  qty.value=record.count||1
- qty.oninput=()=>{record.count=qty.value;const rate=unitRate21(k,qty.valueAsNumber);if(k===whiteBar21)$('dialog .total').textContent=qty.validity.valid?price(rate)+' за штуку в сутки, ориентировочно':'…';purchase.textContent=qty.validity.valid?'В корзину · '+price(rate*Number(qty.value)):'В корзину'}
+ qty.oninput=()=>{record.count=qty.value;const rate=unitRate21(k,qty.valueAsNumber);purchase.textContent=qty.validity.valid?'В корзину · '+price(rate*Number(qty.value)):'В корзину'}
  qty.oninput()
  const el=$('#galleryRail')
  if(k===whiteBar21){el.innerHTML=ph18[k].slice(0,2).map((u,i)=>B('photo:'+i,pic(u),'thumbnail','Фото '+(i+1))).join('');return}
@@ -163,7 +164,7 @@ const dateField=()=>'<label>Дата мероприятия<input type="date" id
 const checkoutList=()=>cart.map(({id,name,price:p,qty},i)=>{
  const art=ph18[id]?'<div class="phbox18">'+front18(id)+'</div>':db[id]?pic(db[id][3],name):I('cart16')
  const visual=db[id]?L(itemHref(id),art,'thumb19'):art
- return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(id===whiteBar21?'за штуку в сутки, ориентировочно':db[id]?'за '+safe(unit(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
+ return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(db[id]?safe(tariff22(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
 }).join('')
 function refreshCart(){
  if(!cart.length)return show('Корзина','<div class="empty">Выберите оборудование в каталоге или добавьте готовый набор.'+B('build','Каталог проката','btn ink full')+L('gotovye-nabory/','Готовые наборы','soft full')+'</div>')
@@ -197,7 +198,7 @@ function updateArrows(){
  for(const id of ['kits','popularItems','holidayStrip']){
   const rail=$('#'+id),buttons=rail.closest('section').querySelector('.arrows')
   const space=rail.scrollWidth-rail.clientWidth
-  buttons.hidden=space<=2
+  buttons.hidden=space<=2||rail.classList.contains('grid22')
   buttons.firstElementChild.disabled=rail.scrollLeft<2
   buttons.lastElementChild.disabled=rail.scrollLeft>=space-2
  }
@@ -310,3 +311,14 @@ if(Object.hasOwn(db,requestedItem))location.replace(new URL(itemHref(requestedIt
 
 else if(requestedKit>=0)document.addEventListener('DOMContentLoaded',()=>stack(()=>kit(requestedKit)),{once:true})
 if(deep.has('item')||deep.has('kit'))modal.addEventListener('close',()=>{deep.delete('item');deep.delete('kit');history.replaceState(null,'',location.pathname+(deep.size?'?'+deep:'')+location.hash)},{once:true})
+
+;(function(){
+ const chosen=new URLSearchParams(location.search).get('search')
+ if(chosen==='plain'||chosen==='frame')document.documentElement.dataset.search=chosen
+ if(document.getElementById('mainSearch')&&window.parent!==window){
+   window.addEventListener('message',e=>{
+    if(e.origin!==location.origin||e.source!==window.parent||!['plain','frame'].includes(e.data?.search22))return
+    document.documentElement.dataset.search=e.data.search22
+   })
+ }
+})()
