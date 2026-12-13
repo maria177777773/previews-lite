@@ -1,22 +1,28 @@
 if($('#seatFilters')){
- const grid=$('.seatGrid'),cards=[...grid.children]
- let selected=0
- function apply(){
+ const grid=$('.seatGrid'),cards=[...grid.children],queryState=new URLSearchParams(location.search)
+ let selected=queryState.get('for')||'all'
+ const controls=$$('#seatFilters button')
+ function apply(saveState=false){
+  if(!controls.some(b=>b.dataset.filter===selected))selected='all'
   const direction=Number($('#seatSort').value)
   const list=cards.slice().sort((a,b)=>direction*(a.dataset.price-b.dataset.price))
   grid.replaceChildren(...list)
-  for(const a of cards)a.hidden=!!selected&&Number(a.dataset.group)!==selected
+  for(const a of cards)a.hidden=selected!=='all'&&!a.dataset.types.split(' ').includes(selected)
+  for(const b of controls){b.classList.toggle('on',b.dataset.filter===selected);b.setAttribute('aria-pressed',String(b.dataset.filter===selected))}
   $('#seatCount').textContent=cards.filter(a=>!a.hidden).length
+  if(saveState){
+   const u=new URL(location.href)
+   if(selected==='all')u.searchParams.delete('for');else u.searchParams.set('for',selected)
+   if(direction)u.searchParams.set('sort',direction);else u.searchParams.delete('sort')
+   history.replaceState(null,'',u)
+  }
  }
- $('#seatFilters').onclick=e=>{
-  const b=e.target.closest('button')
-  if(!b)return
-  selected=Number(b.dataset.act.split(':')[1])
-  for(const t of $('#seatFilters').children){t.classList.toggle('on',b===t);t.setAttribute('aria-pressed',String(t===b))}
-  apply()
- }
- $('#seatSort').onchange=apply
+ if(['1','-1'].includes(queryState.get('sort')))$('#seatSort').value=queryState.get('sort')
+ $('#seatFilters').onclick=e=>{const b=e.target.closest('button[data-filter]');if(!b)return;selected=b.dataset.filter;apply(true)}
+ $('#seatSort').onchange=()=>apply(true)
+ apply()
 }
+
 if($('.seatDetail')){
  const stage=$('.seatDetail'),qty=$('#units'),sum=$('#sumSeat'),main=$('.mainPhoto')
  const recalc=()=>{
@@ -73,7 +79,7 @@ if($('.seatDetail')){
     const doc=await getPage(key)
     if(sequence!==ticket)return
     const pick=s=>doc.querySelector(s)
-    const selectors=['.crumbs span','.filmstrip','.measure','.rate','.seatActions .fav','.shareLink','.modelExtras']
+    const selectors=['.crumbs span','.filmstrip','.measure','.rate','.seatActions .fav','.shareLink','.modelExtras','.seatIntro','.seatInfo h1']
     const nodes=selectors.map(s=>[$(s),pick(s)])
     if(nodes.some(([a,b])=>!a||!b))throw Error('missing')
     const img=main.querySelector('img'),next=pick('.mainPhoto img')
@@ -87,7 +93,7 @@ if($('.seatDetail')){
     }
     stage.dataset.key=key
     document.title=doc.title
-    for(const s of ['meta[name="description"]','meta[property="og:title"]','meta[property="og:description"]','meta[property="og:image"]','script[type="application/ld+json"]']){
+    for(const s of ['meta[name="description"]','meta[property="og:title"]','meta[property="og:description"]','meta[property="og:image"]','link[rel="canonical"]','meta[property="og:url"]','script[type="application/ld+json"]']){
      if($(s)&&pick(s))$(s).replaceWith(pick(s).cloneNode(true))
     }
     if(push)history.pushState({color:key},'',new URL(itemHref(key),document.baseURI))
