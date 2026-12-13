@@ -82,11 +82,11 @@ function pageOrder(){
  const k=$('.seatDetail')?.dataset.key
  if(k){
   const count=Number($('#units').value)
-  return [db[k][0]+', '+count+' шт. за '+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
+  return [db[k][0]+extra18(k)+', '+count+' шт. за '+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
  }
  const event=$('[data-event]')?.dataset.event||mode
  const what=occName(event)||$('main[data-topic]')?.dataset.topic
- return [what?'Интересует '+what+'.':'Подберите оборудование для мероприятия.',cart.length?orderText().replace('Здравствуйте! ',''):'',location.href.split('?')[0]].filter(Boolean).join('\n')
+ return [what?'Интересует '+what+'.':'Подберите оборудование для мероприятия.',tender18(),cart.length?orderText().replace('Здравствуйте! ',''):'',location.href.split('?')[0]].filter(Boolean).join('\n')
 }
 function connectChat(root,makeText){
  for(const link of root.querySelectorAll('.channel'))link.onclick=e=>{
@@ -397,4 +397,91 @@ if($('#packFinder')){
  more.addEventListener('click',all)
  document.addEventListener('pointerdown',e=>{if(!form.contains(e.target))close()})
  form.addEventListener('focusout',e=>{if(e.relatedTarget&&!form.contains(e.relatedTarget))close()})
+})()
+
+;;(()=>{
+ const variant=new URLSearchParams(location.search).get('layout')
+ if(/^[1-6]$/.test(variant)){
+   document.documentElement.dataset.layout=variant
+   document.getElementById('order')?.setAttribute('data-form18',variant)
+ }
+ const input=document.getElementById('mainQuery')
+ if(!input)return
+ const initial=input.placeholder
+ const updateHint=()=>{input.placeholder=document.documentElement.dataset.layout==='6'?'Что вы хотите взять напрокат?':initial}
+ updateHint()
+ if(window!==window.top)new MutationObserver(updateHint).observe(document.documentElement,{attributeFilter:['data-layout']})
+ document.querySelectorAll('[data-example18]').forEach(button=>button.onclick=()=>{
+   input.value=button.textContent
+   input.focus({preventScroll:true})
+   input.dispatchEvent(new Event('input',{bubbles:true}))
+ })
+ const reveal=()=>{
+   if(!input.value)return
+   const top=input.getBoundingClientRect().top
+   if(innerHeight-top<Math.min(508,innerHeight*.65)||top<100){
+    input.scrollIntoView({block:'start',behavior:'instant'})
+   }
+ }
+ input.addEventListener('focus',reveal)
+ input.addEventListener('input',reveal)
+})()
+
+;;(()=>{
+ const b=document.getElementById('brand18')
+ if(b){
+  const k=$('.seatDetail').dataset.key
+  const toggle=active=>{
+   b.setAttribute('aria-pressed',String(active))
+   b.querySelector('b').textContent=active?'Брендинг добавлен':'Добавить брендинг'
+   b.querySelector('span').innerHTML=active?'✓':I('add')
+   $('#units').dispatchEvent(new Event('input',{bubbles:true}))
+  }
+  toggle(cart.some(r=>r.id===k&&r.brand))
+  b.addEventListener('click',()=>{
+   const active=!hasBrand18(k)
+   toggle(active)
+   const r=cart.find(x=>x.id===k)
+   if(r){r.brand=active;save('prokat-smeta',cart)}
+   if(ph18[k][3]!=='other')document.querySelector('[data-act="frame:'+(active?'1':'0')+'"]')?.click()
+  })
+ }
+ const update=()=>{
+  const text=tender18(),el=$('#quoteText')
+  if(!el)return
+  el.hidden=!text;el.textContent=text
+ }
+ $('#puffOrder')?.addEventListener('click',e=>{e.currentTarget.dataset.chosen='1';update()})
+ document.addEventListener('puffchange',update)
+ $('#askTender')?.addEventListener('change',update)
+ document.addEventListener('error',e=>{
+  if(e.target.matches?.('img.live18'))e.target.parentElement.classList.add('still18')
+ },true)
+})()
+;(()=>{
+ for(const link of document.querySelectorAll('a[href*="#"]')){
+   const dest=new URL(link.href)
+   if(dest.origin===location.origin&&dest.pathname===location.pathname&&dest.hash&&location.search) {
+     dest.search=location.search
+     link.href=dest.href
+   }
+ }
+})()
+
+;;(()=>{
+ const hero=document.querySelector('.hero15.brending .heroPhoto,.brandPage18 .chairArt:has(img[src$="race.webp"])')
+ if(!hero)return
+ const photo=hero.querySelector('img')
+ const variants=[['Фестиваль','event','Оформление фестиваля «Сцена», визуализация шатра, стойки и пуфов'],['Забег','race','Зона выдачи стартовых номеров, визуализация стойки и тента']]
+ const row=document.createElement('div')
+ row.className='moods18';row.setAttribute('role','group');row.setAttribute('aria-label','Идеи оформления')
+ const pick=i=>{
+   const [,src,alt]=variants[i]
+   photo.src='media/v18/'+src+'.webp';photo.alt=alt
+   Array.from(row.children).forEach((el,j)=>el.setAttribute('aria-pressed',String(j===i)))
+ }
+ variants.forEach(([label],i)=>{
+  let b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>pick(i);row.append(b)
+ })
+ hero.append(row);pick(photo.src.endsWith('race.webp')?1:0)
 })()

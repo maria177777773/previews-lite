@@ -62,7 +62,7 @@ if($('.seatDetail')){
   const k=stage.dataset.key
   const valid=qty.validity.valid, count=Number(qty.value)
   sum.textContent=valid?price(count*db[k][1]):''
-  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+' шт. от '+price(count*db[k][1])+' за '+db[k][4]:'')
+  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+' шт. от '+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
   $$('[data-act^="batch:"]').forEach(b=>b.classList.toggle('chosen',b.dataset.act==='batch:'+qty.value))
  }
  qty.oninput=recalc
@@ -79,6 +79,13 @@ if($('.seatDetail')){
    case 'frame':{
     const img=main.querySelector('img')
     img.className=v==='0'&&seatPage(k)?'cutout':''
+    if(ph18[k]){
+     img.className=v==='0'?'ph18 '+k:'scene18'
+     img.alt=v==='0'?db[k][0]:b.querySelector('img').alt
+     const caption=main.querySelector('.tag18')
+     caption.hidden=v!=='1'||ph18[k][2]==='exact'
+     caption.textContent=b.getAttribute('aria-label')
+    }
     img.src=b.querySelector('img').src
     $$('.filmstrip .frame').forEach(t=>t.classList.toggle('active',t===b))
     animate();break

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Поиск и заявка · Прокат Столица</title>
+<style>
+@font-face{font-family:Rubik;src:url(media/rubik.woff2) format('woff2');font-weight:300 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;font:500 15px Rubik,Arial,sans-serif;background:#111;color:#fff;height:100dvh;display:grid;grid-template-rows:auto 1fr}
+header,nav,button,header>div,#numbers,span{display:flex;align-items:center}
+header{padding:10px 1.7%;gap:16px;justify-content:space-between;flex-wrap:wrap}
+nav,#numbers,header>div{gap:6px}
+button{justify-content:center;cursor:pointer;background:#2c2c2c;border:0;border-radius:10px;font:inherit;color:inherit;padding:0 15px;min-height:44px;white-space:nowrap}
+button:hover{background:#444}button[aria-pressed=true]{background:white;color:#101010}button:focus-visible{outline:2px solid #00ff96;outline-offset:2px}
+span{background:#2c2c2c;border-radius:10px}span button{padding:0 6px 0 11px;background:transparent;min-width:42px}
+span button+button{font-size:19px;color:#ccc;padding:0;min-width:26px}span:has([aria-pressed=true]){background:white;color:#111}span:has([aria-pressed=true]) button+button{color:#444}
+span button:hover{color:white;background:#444}span button[aria-pressed=true]:hover{color:#111;background:white}#copy{background:#00ff96;color:#111}#copy:hover{background:#99ffd5}
+#description{font-size:14px;color:#ddd;max-width:170px;line-height:1.28;margin:0;text-wrap:balance}
+iframe{width:100%;height:100%;border:0;background:#fff}main{overflow:hidden;position:relative}
+[hidden]{display:none}
+@media(max-width:1260px){header{gap:8px}#description{max-width:142px;font-size:13px}header{padding-inline:1%}button{padding-inline:10px}}
+@media(max-width:1099px){#description{display:none}header{justify-content:center}}
+</style></head>
+<body>
+<header>
+<nav aria-label="Что смотрим"><button data-area="hero">Первый экран</button><button data-area="form">Форма</button></nav>
+<div id="numbers" role="group" aria-label="Варианты"></div>
+<p id="description" aria-live="polite"></p>
+<div><button id="restore" hidden>Вернуть все</button><button id="copy" title="Скопировать выбранные варианты для согласования">Скопировать выбор</button></div>
+</header>
+<main><iframe title="Прокат Столица" id="demo"></iframe></main>
+<script>
+const $=q=>document.querySelector(q),frame=$('#demo'),query=new URLSearchParams(location.search)
+const titles={hero:['Поиск под баннером','Поиск внутри баннера','Поиск с заголовком','На краю баннера','С кнопкой каталога','С примерами запросов'],form:['Голубой купон','Две строки','Чаты над полями','Купон под заголовком','Тёмный купон','Без цветной подложки']}
+let area=location.hash==='#order'||query.get('area')==='form'?'form':'hero'
+let hidden={hero:[],form:[]}
+try{hidden=JSON.parse(localStorage.getItem('prokat-hidden-18'))||hidden}catch{}
+const choice={}
+for(const key of ['hero','form']){
+ const n=Number(query.get(key)||query.get('layout'))
+ if(Number.isInteger(n)&&n>=1&&n<=6)hidden[key]=hidden[key].filter(x=>x!==n)
+ choice[key]=Number.isInteger(n)&&n>=1&&n<=6?n:next(key)
+}
+function next(key){return [1,2,3,4,5,6].find(n=>!hidden[key].includes(n))||1}
+function draw(){
+ const n=choice[area]
+ for(const b of document.querySelectorAll('[data-area]'))b.setAttribute('aria-pressed',String(area===b.dataset.area))
+ $('#description').textContent=titles[area][n-1]
+ $('#numbers').innerHTML=titles[area].map((label,i)=>hidden[area].includes(i+1)?'':'<span><button aria-pressed="'+(i+1===n)+'" data-pick="'+(i+1)+'" title="'+label+'">В'+(i+1)+'</button>'+(hidden[area].length<5?'<button data-hide="'+(i+1)+'" aria-label="Убрать вариант '+(i+1)+'">×</button>':'')+'</span>').join('')
+ $('#restore').hidden=!hidden[area].length
+ try{localStorage.setItem('prokat-hidden-18',JSON.stringify(hidden))}catch{}
+ history.replaceState(null,'','?hero='+choice.hero+'&form='+choice.form+'&area='+area)
+}
+function apply(){
+ draw()
+ const d=frame.contentDocument
+ if(!d)return
+ if(area==='hero'&&!d.getElementById('mainQuery')){frame.src='./?layout='+choice.hero;return}
+ d.documentElement.dataset.layout=choice.hero
+ d.getElementById('order')?.setAttribute('data-form18',choice.form)
+ d.querySelector('dialog[open]')?.close()
+ if(area==='hero')frame.contentWindow.scrollTo({top:0,behavior:'instant'})
+ else d.getElementById('order')?.scrollIntoView({block:'center',behavior:'instant'})
+}
+document.querySelector('header').onclick=e=>{
+ const b=e.target.closest('button')
+ if(!b||b.id==='copy')return
+ if(b.dataset.area)area=b.dataset.area
+ if(b.dataset.pick)choice[area]=Number(b.dataset.pick)
+ if(b.dataset.hide){hidden[area].push(Number(b.dataset.hide));if(hidden[area].includes(choice[area]))choice[area]=next(area)}
+ if(b.id==='restore')hidden[area]=[]
+ apply()
+}
+$('#copy').onclick=async()=>{
+ const txt='Прокат Столица. Выбираю первый экран В'+choice.hero+' и форму В'+choice.form+'.'
+ try{await navigator.clipboard.writeText(txt);$('#copy').textContent='Выбор скопирован';setTimeout(()=>$('#copy').textContent='Скопировать выбор',1700)}
+ catch{window.prompt('Скопируйте выбор',txt)}
+}
+frame.onload=()=>{
+ const d=frame.contentDocument
+ if(!d)return
+ if(d.querySelector('#mainQuery'))apply()
+ else d.getElementById('order')?.setAttribute('data-form18',choice.form)
+ d.addEventListener('click',e=>{if(e.target.closest('[data-act="toOrder"]')){area='form';draw()}})
+}
+draw()
+frame.src='./?layout='+choice.hero
+</script></body></html>
