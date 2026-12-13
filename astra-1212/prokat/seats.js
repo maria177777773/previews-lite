@@ -29,9 +29,9 @@ if($('#quickCount')){
  grid.hidden=true
  function recalcEstimate(){
   const q=input.valueAsNumber,ok=input.validity.valid
-  $('#estimateLabel').textContent=ok?'За '+word(q,'стул','стула','стульев'):'Введите количество'
+  $('#estimateLabel').textContent=ok?'За '+(est.dataset.terms?q+' шт.':word(q,'стул','стула','стульев')):'Введите количество'
   $('#estimateValue').textContent=ok?'от '+price(q*db[rows[0].dataset.model][1]):'…'
-  $('#priceHeading').textContent=ok?q+' шт. в сутки':'На сутки'
+  $('#priceHeading').textContent=ok?q+' шт.'+(est.dataset.terms?'':' в сутки'):'Стоимость'
   for(const row of rows)row.querySelector('.rowTotal').textContent=ok?'от '+price(q*db[row.dataset.model][1]):'…'
   est.querySelector('[data-act="costStep:-1"]').disabled=ok&&q<=1
   est.querySelector('[data-act="costStep:1"]').disabled=ok&&q>=Number(input.max)
@@ -62,7 +62,7 @@ if($('.seatDetail')){
   const k=stage.dataset.key
   const valid=qty.validity.valid, count=Number(qty.value)
   sum.textContent=valid?price(count*db[k][1]):''
-  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+' шт. от '+price(count*db[k][1])+' за сутки':'')
+  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+' шт. от '+price(count*db[k][1])+' за '+db[k][4]:'')
   $$('[data-act^="batch:"]').forEach(b=>b.classList.toggle('chosen',b.dataset.act==='batch:'+qty.value))
  }
  qty.oninput=recalc
@@ -78,7 +78,7 @@ if($('.seatDetail')){
    case 'seatBuy':if(qty.reportValidity()){add({[k]:Number(qty.value)});stack(refreshCart)}break
    case 'frame':{
     const img=main.querySelector('img')
-    img.className=v==='0'?'cutout':''
+    img.className=v==='0'&&seatPage(k)?'cutout':''
     img.src=b.querySelector('img').src
     $$('.filmstrip .frame').forEach(t=>t.classList.toggle('active',t===b))
     animate();break

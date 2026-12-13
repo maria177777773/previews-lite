@@ -23,7 +23,8 @@ function sync(){
  $$('.amount').forEach(el=>el.textContent=price(total()))
 }
 function add(ids){
- for(const [id,q] of Object.entries(ids)){
+ for(const [key17,q] of Object.entries(ids)){
+  const id=canonicalKey(key17)
   const [name,p]=db[id],r=cart.find(x=>x.id===id)
   if(r)r.qty+=q;else cart.push({id,name,price:p,qty:q})
  }
@@ -52,15 +53,11 @@ const matches=(q,s)=>normalized(q).split(/\s+/).every(w=>{
  if(/^\d+x\d+$/.test(w))return new RegExp('(^|[^0-9])'+w+'(?![0-9])').test(v)
  return v.includes(w)||(w.length>=5&&v.includes(w.replace(/[аяыеийуь]$/,'')))
 })
-const aliases=new Map()
-for(const k of catList[14]){
- const v=db[k],primary=Object.keys(db).find(id=>db[id][2]!==14&&[0,1,3,4].every(n=>db[id][n]===v[n]))
- if(primary)aliases.set(k,primary)
-}
+const aliases=dup17
 catList[14]=catList[14].map(k=>aliases.get(k)||k)
 const allIds=Object.keys(db).filter(k=>!aliases.has(k)),lookup=Object.fromEntries(allIds.map(k=>[k,[db[k][0],pastNames[k],categories[db[k][2]],chairTypes[k]?'Кьявари Чивари Кьявари Модель Chiavari '+(k==='ps-817ecafe'?'Кристалл ':'')+chairTypes[k]:'',catList[14].includes(k)?'Диджитал':'',db[k][6],db[k][5]].filter(Boolean).join(' ')]))
 function menu(){show('Меню','<div class="menuList">'+[
- B('catalog','Каталог проката '+I('next')),L('#sets','Готовые наборы '+I('next')),L('#holidays','Актуальные праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
+ B('catalog','Каталог проката '+I('next')),L('gotovye-nabory/','Готовые наборы '+I('next')),L('#holidays','Актуальные праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
  B('cat:15','Персонал '+I('next')),L('brending/','Брендинг '+I('out')),L('ploshchadki/','Подбор площадки '+I('next')),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
 function categoryList(){
  show('Каталог проката',B('search',I('find')+'Поиск по всему каталогу','wideSearch')+'<div class="chooser">'+order.map(i=>category(i,true)).join('')+'</div>'+B('all','Смотреть все позиции '+I('arrow'),'btn ink full'),true)
@@ -167,7 +164,7 @@ async function clipboard(text){
  catch{stack(()=>{show('Скопируйте текст','<textarea rows="7">'+safe(text)+'</textarea>'+chatlinks());$('dialog textarea').select()});return false}
 }
 function about(){
- show('Прокат Столица','<p>Сдаём оборудование для мероприятий в Москве и области. На складе и у партнёров больше 3 000 позиций. Работаем по договору, принимаем оплату по счёту.</p><div class="person">'+pic('../assets/manager.webp','Ирек Мансуров')+'<div><h3>Ирек Мансуров</h3><p>Руководитель компании. Больше 15 лет организует мероприятия. По вопросам качества можно написать ему напрямую.</p>'+chatlinks()+'</div></div>'+B('how','Как заказать '+I('arrow'),'btn ink full'))
+ show('Прокат Столица','<p>Сдаём оборудование для мероприятий в Москве и области. На складе и у партнёров оборудование для частных и корпоративных событий. Работаем по договору, принимаем оплату по счёту.</p><div class="person">'+pic('../assets/manager.webp','Ирек Мансуров')+'<div><h3>Ирек Мансуров</h3><p>Руководитель компании. Больше 15 лет организует мероприятия. По вопросам качества можно написать ему напрямую.</p>'+chatlinks()+'</div></div>'+B('how','Как заказать '+I('arrow'),'btn ink full'))
 }
 function how(){
  show('Как заказать','<ol class="steps">'+['Добавьте готовый набор или отдельные позиции в смету.','Сообщите дату менеджеру и отправьте запрос в Telegram или Max. Менеджер проверит наличие и рассчитает доставку.','Согласуйте смету, подпишите договор и оплатите счёт.','Мы привезём и установим оборудование, а после праздника заберём его.'].map(s=>'<li>'+s+'</li>').join('')+'</ol>'+B(cart.length?'cart':'picker',cart.length?'К смете':'Подобрать набор','btn ink full'))
@@ -204,7 +201,7 @@ document.addEventListener('click',e=>{
  case 'return':return prev()
  case 'catalog':return stack(categoryList)
  case 'build':hide();return stack(categoryList)
- case 'cat':if(i===8||i===15){location.assign(new URL(catURL(i),document.baseURI));return}return catalog(i)
+ case 'cat':if(categories[i])location.assign(new URL(catURL(i),document.baseURI));return
  case 'venues':location.assign(new URL('ploshchadki/',document.baseURI));return
  case 'sofas':return stack(softSeating)
  case 'balloons':return stack(decoration)
@@ -228,7 +225,7 @@ document.addEventListener('click',e=>{
   if(!$('#kits')){location.assign(new URL('?occasion='+slug+'&guests='+encodeURIComponent(g)+'#sets',document.baseURI));return}hide();return renderPacks(slug,g,true)
  }
  case 'pack':return stack(()=>kit(i))
- case 'item':if(seatPage(k)){location.assign(new URL(itemHref(k),document.baseURI));return}return stack(()=>detail(k))
+ case 'item':if(Object.hasOwn(db,k))location.assign(new URL(itemHref(k),document.baseURI));return
  case 'photo':$('.detailImage').src=b.querySelector('img').src;return
  case 'like':
   if(fav.has(k))fav.delete(k);else fav.add(k)
@@ -294,7 +291,7 @@ const deep=new URLSearchParams(location.search),requestedItem=deep.get('item'),r
 if($('#kits') && (reasons.some(([k])=>k===deep.get('occasion'))||deep.get('occasion')==='any')){
  const g=Number(deep.get('guests'));renderPacks(deep.get('occasion'),Number.isInteger(g)&&g>0&&g<=100000?String(g):'',true)
 }
-if(seatPage(requestedItem))location.replace(new URL(itemHref(requestedItem),document.baseURI))
-else if(Object.hasOwn(db,requestedItem))stack(()=>detail(aliases.get(requestedItem)||requestedItem))
+if(Object.hasOwn(db,requestedItem))location.replace(new URL(itemHref(requestedItem),document.baseURI))
+
 else if(requestedKit>=0)document.addEventListener('DOMContentLoaded',()=>stack(()=>kit(requestedKit)),{once:true})
 if(deep.has('item')||deep.has('kit'))modal.addEventListener('close',()=>{deep.delete('item');deep.delete('kit');history.replaceState(null,'',location.pathname+(deep.size?'?'+deep:'')+location.hash)},{once:true})

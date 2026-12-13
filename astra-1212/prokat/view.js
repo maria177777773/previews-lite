@@ -29,14 +29,40 @@ const chairTypes={'ps-817ecafe':'crystal','ps-0bc1a8e5':'smoke','ps-197d9873':'m
 const chairUrl='katalog/stulya/'
 const seatKeys=Object.keys(db).filter(k=>db[k][2]===8&&!/^Подушка/.test(db[k][0]))
 const seatPage=k=>seatKeys.includes(k)
-const itemHref=k=>seatPage(k)?chairUrl+(chairTypes[k]?'chiavari-'+chairTypes[k]:k)+'/':'?item='+encodeURIComponent(k)
+const extra17={'ps-8e6c4d68':7,'ps-c1e5ff17':7,'ps-29b9bfd9':2,'ps-1f0965ba':6,'ps-1c78332e':2,'ps-a31b9d8d':4,'ps-4984762a':4,'ps-01bcd1dd':11,'ps-46206ced':3,'ps-7288229c':4,'ps-6ef8a2fb':4,'ps-3bbc2b92':1,'ps-8cc784e1':6,'ps-bbe7f318':1,'ps-584025f0':1,'ps-980bb4af':0,'ps-284d42fc':1,'ps-03332878':0,'ps-d4a5de57':13,'ps-c24bde8d':9,'ps-b01f0c42':0}
+for(const [k,i] of Object.entries(extra17))if(db[k]?.[2]===-1)db[k][2]=i
+const dup17=new Map(),route17={},identity17=new Map()
+function canonicalKey(k){return dup17.get(k)||k}
+function slug17(label){
+ const letters='а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш щ ъ ы ь э ю я'.split(' ')
+ const latin='a b v g d e e zh z i y k l m n o p r s t u f h ts ch sh sch _ y _ e yu ya'.split(' ')
+ return label.toLowerCase().replace(/(\d)\s*[х×x]\s*(?=\d)/g,'$1x').replace(/[а-яё]/g,t=>latin[letters.indexOf(t)]).replace(/[^a-z0-9]+/g,'-').slice(0,74).replace(/^-+|-+$/g,'')
+}
+const usedRoutes17=new Set()
+for(const [id,a] of Object.entries(db)){
+ const match=[a[0].toLowerCase(),a[1],a[4]].join('|')
+ if(identity17.has(match)){
+  const prev=identity17.get(match)
+  if(id.startsWith('per-')){dup17.set(prev,id);identity17.set(match,id)}
+  else dup17.set(id,prev)
+ }else identity17.set(match,id)
+}
+for(const [id,a] of Object.entries(db)){
+ if(dup17.has(id))continue
+ const part=seatPage(id)?(chairTypes[id]?'chiavari-'+chairTypes[id]:id):slug17(a[0])||id
+ const url=catPath[a[2]]+'/'+part
+ route17[id]=(usedRoutes17.has(url)?url+'-'+id:url)+'/'
+ usedRoutes17.add(url)
+}
+const itemHref=k=>route17[canonicalKey(k)]||'katalog/'
+
 const sofas=['ps-1af8f2f1','ps-1ae78371','ps-24121511']
 for(const k of [...sofas,'ps-ea9ba6bf'])db[k][3]='media/'+k+'.webp'
 const kitHref=i=>packs[i][8]+'/#nabor-'+packs[i][9]
 const catList=categories.map((n,i)=>Object.keys(db).filter(k=>db[k][2]===i))
 
 const order=[0,1,5,9,13,3,4,15,7,8,2,6,12,10,11,14]
-const catURL=i=>i===8?chairUrl:i===15?'personal/':source+catPath[i]+'/'
+const catURL=i=>i===8?chairUrl:i===15?'personal/':catPath[i]+'/'
 const ico=i=>'<span class="icon3" aria-hidden="true" style="--x:'+((i%4)*100/3)+'%;--y:'+Math.floor(i/4)*100/3+'%"></span>'
 const category=(i,brief=false)=>L(catURL(i),ico(i)+'<span>'+categories[i]+'</span>','category','cat:'+i)
 const reasons=[...new Map(packs.slice(0,mainCount).map(p=>[p[8],p[1]])).entries()]
@@ -51,7 +77,7 @@ const spot=(x,y,n,info,act,href)=>{
 }
 const dots=(data,ids,alt=false)=>data.map(([i,x,y])=>{
  const k=ids[i],[n,p]=db[k]
- return spot(x,y,(alt?'В составе · ':'')+n,'от '+price(p)+' за '+db[k][4],'item:'+k,seatPage(k)?itemHref(k):'')
+ return spot(x,y,(alt?'В составе · ':'')+n,'от '+price(p)+' за '+db[k][4],'item:'+k,itemHref(k))
 }).join('')
 const intro=()=>`<section class="party" aria-labelledby="mainTitle"><div class="pitch">
 <h1 id="mainTitle">Всё для<br>праздника<br><em>напрокат</em></h1>
@@ -60,10 +86,11 @@ const intro=()=>`<section class="party" aria-labelledby="mainTitle"><div class="
 <div class="tent">${pic('../assets/tent.webp','Шатёр с барной стойкой, диваном и звуком','',false)}${dots([[0,38,27],[1,9,52],[3,55,59]],heroPins)}${spot(24,80,'Мягкие диваны','от '+price(Math.min(...sofas.map(k=>db[k][1])))+' за сутки','sofas')}${spot(86,18,'Оформление шарами','Подобрать цвета и декор','balloons')}</div></section>
 <div class="trust">${[['pin','Москва и область'],['layers','Готовые наборы'],['truck','Доставка и монтаж'],['shield','Работаем по договору']].map(([ic,t])=>'<span>'+I(ic)+t+'</span>').join('')}</div>`
 const card=i=>sceneCard(i)
-const product=k=>{
+const product=(k,second='')=>{
  const [n,p,c,u,unit]=db[k]
- return `<article class="product"><div class="object${studio[k]?' studio':''}">${L(itemHref(k),studio[k]?studioPic(k)+(liveShots[k]?pic(liveShots[k].src,liveShots[k].scene?n+' на площадке':n+' с другого ракурса','hoverShot'):''):pic(lights[k]?'media/v14/'+lights[k]+'.webp':u,n),'objectPhoto','item:'+k)}${B('like:'+k,I('heart'),'fav','В избранное · '+n)}</div>
- <h3>${L(itemHref(k),safe(n),'','item:'+k)}</h3><div class="footline"><b>от ${price(p)} <small>за ${safe(unit||'сутки')}</small></b>${B('add:'+k,I('add'),'circle ink','В смету · '+n)}</div></article>`
+ if(typeof second!=='string')second=''
+ return `<article class="product"><div class="object${studio[k]?' studio':''}">${L(itemHref(k),studio[k]?studioPic(k)+(liveShots[k]?pic(liveShots[k].src,liveShots[k].scene?n+' на площадке':n+' с другого ракурса','hoverShot'):''):pic(lights[k]?'media/v14/'+lights[k]+'.webp':u,n)+(second?pic(second,n+' · другой ракурс','altImg17'):''),'objectPhoto'+(second?' twice17':''),'item:'+canonicalKey(k))}${B('like:'+canonicalKey(k),I('heart'),'fav','В избранное · '+n)}</div>
+ <h3>${L(itemHref(k),safe(n),'','item:'+canonicalKey(k))}</h3><div class="footline"><b>от ${price(p)} <small>за ${safe(unit||'сутки')}</small></b>${B('add:'+canonicalKey(k),I('add'),'circle ink','В смету · '+n)}</div></article>`
 }
 const tabs=(titles,act,active=0)=>titles.map((t,i)=>B(act+':'+i,t,'tab'+(active===i?' on':''))).join('')
 const browses=(id)=>'<div class="arrows">'+B('slide:'+id+':-1',I('prev'),'circle muted','Назад')+B('slide:'+id+':1',I('next'),'circle muted','Вперёд')+'</div>'
@@ -81,9 +108,9 @@ const faq=[
  ['Какие сроки нужны для бронирования?','Наличие зависит от даты и количества. Отправьте смету, как только знаете дату. Если часть оборудования уже занята, менеджер предложит замену.']]
 const qa=()=>faq.map(([q,a])=>'<details name="question"><summary>'+q+I('add')+'</summary><p>'+a+'</p></details>').join('')
 const links=()=>[
- ['Каталог проката',...[0,1,8,9,4,5,2,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L('katalog/pufy/','Пуфы')],
+ ['Каталог проката',L('katalog/','Все категории'),...[0,1,8,9,4,5,2,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L('katalog/pufy/','Пуфы')],
  ['Мероприятия',L('gotovye-nabory/','Готовые наборы'),L('#holidays','Актуальные праздники'),L('prazdniki/','Все поводы'),L('svadba/','Свадьба'),L('korporativ/','Корпоратив'),L('ploshchadki/','Подбор площадки'),L('brending/','Брендинг'),L('personal/','Персонал')],
- ['Клиентам',L('usloviya/','Условия проката'),B('about','О компании'),B('how','Как заказать'),B('faq','Вопросы и ответы'),L(source+'akcii/','Акции'),L(other+'tendery/','Тендеры и закупки'),L(other+'posuda/','Посуда и текстиль'),B('toOrder','Оставить заявку')]
+ ['Клиентам',L('usloviya/','Условия проката'),B('about','О компании'),B('how','Как заказать'),B('faq','Вопросы и ответы'),L(source+'akcii/','Акции'),L(other+'tendery/','Тендеры и закупки'),L(catURL(3),'Кейтеринг и посуда'),B('toOrder','Оставить заявку')]
 ].map(([title,...a])=>'<details class="footgroup" open><summary>'+title+I('down')+'</summary><div>'+a.join('')+'</div></details>').join('')
 const chatlinks=messageLinks
 const header=()=>`<header><div class="wrap nav">
@@ -91,8 +118,15 @@ ${logo()}${B('catalog',I('grid')+'Каталог','btn ink browse')}
 <nav>${L('gotovye-nabory/','Готовые наборы')}${L('prazdniki/','Праздники')}${L('brending/','Брендинг')}${L('ploshchadki/','Подбор площадки')}${L('personal/','Персонал')}${L('usloviya/#contacts','Контакты','navContact')}</nav>
 <div class="tools">${B('search',I('find'),'action','Поиск')}${B('fav',I('heart')+'<i></i>','action','Избранное')}${B('cart',I('bag')+'<span>Смета</span><strong>0</strong>','bag','Моя смета')}${B('menu',I('menu'),'action hamburger','Меню')}</div>
 </div></header>`
-const footer=()=>`<footer><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Прокат оборудования в Москве и области. Работаем по договору.</p>${companyContacts()}${chatlinks()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>`
+const footer=()=>`<section class="wrap quick quickLinks helpLinks" aria-label="Помощь с заказом">${B('how','Как заказать '+I('arrow'))}${B('faq','Частые вопросы '+I('arrow'))}${B('about','О компании '+I('arrow'))}</section>
+<footer class="blueFoot"><div class="garland" aria-hidden="true">${'<i></i>'.repeat(64)}</div><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Прокат оборудования в Москве и области. Работаем по договору.</p>${companyContacts()}${chatlinks()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>`
 const page=()=>`${header()}<main class="wrap">
+<form id="mainSearch" role="search" autocomplete="off">
+ ${I('find')}<input type="search" id="mainQuery" maxlength="96" role="combobox" aria-label="Поиск по каталогу" aria-autocomplete="list" aria-controls="mainSuggestions" aria-expanded="false" placeholder="Что ищете? Например, стул, шатёр или фотозону">
+ <button class="clearSearch" type="reset" aria-label="Очистить поиск" hidden>${I('x')}</button>
+ <button class="btn ink" type="submit">Найти</button>
+ <div class="searchResults" hidden><div id="mainSuggestions" role="listbox" aria-label="Подсказки"></div><div class="searchInfo" role="status"></div><button class="searchMore" type="button"></button></div>
+</form>
 ${intro()}
 ${holidays()}
 <section id="sets" class="block">
@@ -156,14 +190,14 @@ function holidays(){
  return '<section class="block" id="holidays"><div class="title"><h2>Актуальные праздники</h2><div class="rowActions">'+L('prazdniki/',I('cal')+'Все поводы','textLink calendarLink')+browses('holidayStrip')+'</div></div><div class="holidayList rail" id="holidayStrip">'+holidayList()+'</div></section>'
 }
 function orderBox(k='',hint=''){
- const kind=k?'Заказать стулья':hint||'Подберём всё под ваш бюджет'
- return '<section class="block quoteBox smallOrder" id="order"><div class="invite"><h2>'+safe(kind)+'</h2><p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · 1 шт. от '+price(db[k][1])+' за сутки':'')+'</p><div class="ticket"><strong>−5%</strong><span>Скидка на заказ<small>За заявку через форму и ответ на звонок менеджера.</small></span></div></div>'+quickForm()+'</section>'
+ const kind=k?(seatPage(k)?'Заказать стулья':db[k][2]===15?'Пригласить на событие':'Рассчитать заказ'):hint||'Подберём всё под ваш бюджет'
+ return '<section class="block quoteBox smallOrder" id="order"><div class="invite"><h2>'+safe(kind)+'</h2><p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · 1 шт. от '+price(db[k][1])+' за '+safe(db[k][4]):'')+'</p><div class="ticket"><strong>−5%</strong><span>Скидка на заказ<small>За заявку через форму и ответ на звонок менеджера.</small></span></div></div>'+quickForm()+'</section>'
 }
 function quickForm(){
- return '<form class="quickForm" autocomplete="on"><div class="fields15"><label>Имя<input name="client" autocomplete="given-name" placeholder="Ваше имя" maxlength="70"></label><label>Телефон<input type="tel" inputmode="tel" name="phone" autocomplete="tel" required maxlength="22" placeholder="+7 (___) ___-__-__"></label><label>Событие <small>по желанию</small><input type="text" name="event" placeholder="Свадьба, 50 гостей" maxlength="180"></label></div><div class="orderButtons">'+orderChannel('max','Max',contact.max)+'<button class="btn red" type="submit">Получить скидку 5% '+I('arrow')+'</button>'+orderChannel('telegram','Telegram',contact.tg)+'</div><label class="legal"><input name="consent" type="checkbox" required><span>Я даю согласие на '+L(other+'politika/','обработку данных')+'</span></label></form>'
+ return '<form class="quickForm" autocomplete="on"><div class="fields15"><label>Имя<input name="client" autocomplete="given-name" placeholder="Ваше имя" maxlength="70"></label><label>Телефон<input type="tel" inputmode="tel" name="phone" autocomplete="tel" required maxlength="22" placeholder="+7 (___) ___-__-__"></label><label>Событие <small>по желанию</small><input type="text" name="event" placeholder="Свадьба, 50 гостей" maxlength="180"></label></div><div class="orderButtons">'+orderChannel('telegram','Telegram',contact.tg)+orderChannel('max','Max',contact.max)+'<button class="btn red" type="submit">Получить скидку 5% '+I('arrow')+'</button>'+'</div><label class="legal"><input name="consent" type="checkbox" required><span>Я даю согласие на '+L(other+'politika/','обработку данных')+'</span></label></form>'
 }
 function personStrip(items=['per-01','per-05','per-fo'],title='Люди на ваше мероприятие'){
- return '<section class="block crew"><div class="title"><h2>'+title+'</h2>'+L('personal/','Весь персонал '+I('arrow'),'textLink')+'</div><div class="crewRow">'+items.map(k=>B('item:'+k,pic(db[k][3],db[k][0])+'<span><b>'+safe(db[k][0])+'</b><small>от '+price(db[k][1])+' за '+db[k][4]+'</small></span>'+I('out'),'roleMini')).join('')+'</div></section>'
+ return '<section class="block crew"><div class="title"><h2>'+title+'</h2>'+L('personal/','Весь персонал '+I('arrow'),'textLink')+'</div><div class="crewRow">'+items.map(k=>L(itemHref(k),pic(db[k][3],db[k][0])+'<span><b>'+safe(db[k][0])+'</b><small>от '+price(db[k][1])+' за '+db[k][4]+'</small></span>'+I('out'),'roleMini')).join('')+'</div></section>'
 }
 function serviceNav(){
  return '<nav class="miniServices">'+L('personal/','Персонал '+I('arrow'))+L('ploshchadki/','Подбор площадки '+I('arrow'))+L('brending/','Брендинг '+I('arrow'))+'</nav>'
@@ -172,7 +206,7 @@ function linesOf(content){
  return Object.entries(content).map(([k,q])=>{
   const [name,p,cat,img,u]=db[k]
   const inside=pic(img,name)+'<span>'+safe(name)+'<small>'+q+' × '+price(p)+' за '+safe(u)+'</small></span><b>'+price(q*p)+'</b>'
-  return seatPage(k)?L(itemHref(k),inside,'piece'):B('item:'+k,inside,'piece')
+  return L(itemHref(k),inside,'piece')
  }).join('')
 }
 function eventPaths(slug){
