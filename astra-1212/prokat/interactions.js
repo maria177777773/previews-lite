@@ -12,7 +12,7 @@ if($('#coverPairs')){
  function refreshSelection(persist=false){
   const code=choices.join('')
   for(const el of $$('.choice'))el.setAttribute('aria-pressed',String(choices[el.dataset.index]===el.dataset.pic))
-  $('#showCovers').href=new URL('?v=15&covers='+code+'#holidays',document.baseURI)
+  $('#showCovers').href=new URL('?v=16&covers='+code+'#holidays',document.baseURI)
   if(persist){
    try{localStorage.setItem('ps-covers-v15',code)}catch{}
    const u=new URL(location.href);u.searchParams.set('covers',code);history.replaceState(null,'',u)
@@ -69,10 +69,10 @@ function kit(i){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i]
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
  const photo='<div class="scene popScene">'+pic(url,n,'',false)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div>'
- const actions='<div class="buyKit">'+B('orderKit:'+i,'Заказать '+I('arrow'),'btn red')+B('append:'+i,I('bag')+'В смету','btn ink')+'</div><div class="talkKit"><b>Связаться</b>'+messageLinks()+'</div>'
- show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+sharing(kitHref(i))+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в смете. '+why+'</p></div></div>',true)
+ const actions='<div class="kitRequest"><h3>Заказать набор</h3>'+quickForm()+'</div>'
+ show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в смете. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В смету','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
  modal.classList.add('kitOpen')
- connectChat($('.talkKit'),()=>kitText(i))
+ wireForm($('dialog .quickForm'),()=>kitText(i))
 }
 function kitText(i){
  const v=packs[i]
@@ -160,4 +160,50 @@ if($('#filterPacks')){
   for(const el of $$('#filterPacks button'))el.setAttribute('aria-pressed',String(el===b))
   orig.forEach(x=>x.hidden=val>0&&Number(x.dataset.guests)<val)
  }
+}
+
+if($('#packFinder')){
+ const form=$('#packFinder'),url=new URL(location.href),grid=$('#setResults'),more=$('#further')
+ for (const [key,label,values] of finderGroups){
+  const value=url.searchParams.get(key)
+  if(values.some(entry=>entry[0]===value))form.elements[key].value=value
+ }
+ let filtered=[],end=0
+ const within=(n,range)=>{
+  if(!range)return true
+  const [a,b]=range.split('-')
+  return n>=Number(a)&&(!b||n<=Number(b))
+ }
+ function drawPage(){
+  const next=filtered.slice(end,end+9)
+  grid.insertAdjacentHTML('beforeend',next.map(card).join(''))
+  end+=next.length
+  more.hidden=end>=filtered.length
+  sync()
+ }
+ function refreshFinder(){
+  const {povod,gosti,budget}=Object.fromEntries(new FormData(form))
+  const suffix=povod?' для '+genitive[povod]:''
+  $('#bundleTitle').innerText='Готовые наборы'+suffix
+  $('#eventPath').innerHTML=povod?L(occHref(povod),'Всё для '+genitive[povod]+' '+I('out')):''
+  for(const [name] of finderGroups){
+   const value=form.elements[name].value
+   if(value)url.searchParams.set(name,value);else url.searchParams.delete(name)
+  }
+  if(location.href!==url.href)history.replaceState(null,'',url.href)
+  filtered=[...new Set([...firstSets,...setChoices])].filter(i=>{
+   const p=packs[i]
+   return (!povod||p[8]===povod)&&within(p[2],gosti)&&within(p[6],budget)
+  })
+  if(povod||gosti||budget)filtered.sort((a,b)=>packs[a][6]-packs[b][6])
+  $('#matches').textContent='Найдено наборов · '+filtered.length
+  grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подберём комплект под ваш запрос</h2><p>Попробуйте другой бюджет или оставьте заявку на индивидуальный расчёт.</p>'+B('toOrder','Запросить расчёт '+I('arrow'),'btn red')+'</div>'
+  end=0;drawPage()
+ }
+ form.onchange=refreshFinder
+ form.onreset=e=>{e.preventDefault();for(const [key] of finderGroups)form.elements[key].value='';refreshFinder()}
+ form.onsubmit=e=>{e.preventDefault();refreshFinder()}
+ more.onclick=drawPage
+ if(finderGroups.some(([key])=>form.elements[key].value))refreshFinder()
+ else{filtered=[...new Set([...firstSets,...setChoices])];end=firstSets.length}
 }

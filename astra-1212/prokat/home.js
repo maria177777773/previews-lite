@@ -1,3 +1,4 @@
+document.documentElement.classList.add('app16')
 const $=q=>document.querySelector(q),$$=q=>Array.from(document.querySelectorAll(q)),modal=$('dialog'),toast=$('.toast')
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
@@ -148,18 +149,18 @@ function detail(k){
 function topSet(i){
  topGroup=i
  $('#topTabs').innerHTML=tabs(popularLabels,'top',i)
- $('#popularItems').innerHTML=tens[i].map((k,j)=>product(k,j+1)).join('')
+ $('#popularItems').innerHTML=popular30[i].map((k,j)=>product(k)).join('')
  $('#popularItems').scrollLeft=0;sync();updateArrows()
 }
-function topAll(){show('Чаще всего заказывают · '+popularLabels[topGroup].toLowerCase(),'<div class="grid">'+tens[topGroup].map((k,j)=>product(k,j+1)).join('')+'</div>'+dock(),true)}
+function topAll(){show('Чаще всего заказывают · '+popularLabels[topGroup].toLowerCase(),'<div class="grid">'+popular30[topGroup].map((k,j)=>product(k)).join('')+'</div>'+dock(),true)}
 const dateField=()=>'<label>Дата мероприятия<input type="date" id="when" min="'+new Date(Date.now()+10800000).toISOString().slice(0,10)+'" value="'+safe(eventDate)+'"></label>'
 const checkoutList=()=>cart.map(({id,name,price:p,qty},i)=>'<div class="cartLine"><div class="piece">'+(db[id]?pic(db[id][3]):I('bag'))+'<span>'+safe(name)+'<small>'+price(p)+' '+(db[id]?'за '+safe(unit(id)):'')+'</small></span><b>'+price(qty*p)+'</b></div><div class="adjust"><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить')+'</div>'+B('remove:'+i,I('bin'),'action','Убрать из сметы')+'</div></div>').join('')
 function refreshCart(){
- if(!cart.length)return show('Моя смета','<div class="empty">Пока ничего не выбрано. Соберите заказ из каталога или начните с набора.'+B('build','Каталог проката','btn ink full')+L('#sets','Готовые наборы','soft full')+'</div>')
- show('Моя смета','<div class="cartLines">'+checkoutList()+'</div><div class="total">Итого от <b>'+price(total())+'</b></div><p class="fine">'+why+'</p>'+B('contact','Заказать '+I('arrow'),'btn red full')+B('copy','Скопировать смету '+I('copy'),'soft full')+B('build','Добавить оборудование','textLink full'))
+ if(!cart.length)return show('Моя смета','<div class="empty">Пока ничего не выбрано. Соберите заказ из каталога или начните с набора.'+B('build','Каталог проката','btn ink full')+L('gotovye-nabory/','Готовые наборы','soft full')+'</div>')
+ show('Моя смета','<div class="cartLines">'+checkoutList()+'</div><div class="total">Итого от <b>'+price(total())+'</b></div><p class="fine">'+shipping16(total())+'</p>'+B('contact','Заказать '+I('arrow'),'btn red full')+B('copy','Скопировать смету '+I('copy'),'soft full')+B('build','Добавить оборудование','textLink full'))
 }
 function orderText(){
- return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):'')),cart.length?'Итого от '+price(total())+' без доставки и монтажа.':'',orderComment].filter(Boolean).join('\n')
+ return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
 }
 async function clipboard(text){
  try{await navigator.clipboard.writeText(text);notify('Скопировано');return true}
@@ -252,7 +253,7 @@ document.addEventListener('click',e=>{
  case 'prepare':return stack(contactPanel)
  case 'about':return stack(about)
  case 'how':return stack(how)
- case 'faq':return stack(()=>show('Частые вопросы','<div class="faq">'+qa()+'</div>'))
+ case 'faq':if(modal.open)hide();if($('#questions'))$('#questions').scrollIntoView();else location.href=new URL('./#questions',document.baseURI);return
  case 'expand':{
   const open=$('.cats').classList.toggle('open')
   b.innerHTML=(open?'Свернуть':'Все категории')+I('down')

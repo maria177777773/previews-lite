@@ -6,7 +6,7 @@ const pic=(x,t='',cl='',lazy=true)=>'<img src="'+safe(urls(x))+'" alt="'+safe(t)
 const paths={
  arrow:'M4 12h16m-7-7 7 7-7 7',back:'M20 12H4m7-7-7 7 7 7',next:'M9 5l7 7-7 7',prev:'M15 5l-7 7 7 7',down:'M5 9l7 7 7-7',out:'M6 18 18 6M6 6h12v12',
  menu:'M3 6h18M3 12h18M3 18h18',x:'M5 5l14 14M5 19 19 5',add:'M4 12h16M12 4v16',sub:'M4 12h16',check:'M4 12l5 5 11-11',copy:'M8 8h13v13H8zM15 5V3H3v12h2',
- grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ cart16:'M2 3h3l3 13h11l3-9H6M10 20a1 1 0 1 0-2 0 1 1 0 0 0 2 0M19 20a1 1 0 1 0-2 0 1 1 0 0 0 2 0',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
  find:'M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0ZM16 16l5 5',
  heart:'M12 21 3 12C-2 5 7 0 12 6c5-6 14-1 9 6Z',
  bag:'M4 7h16l1 14H3L4 7ZM8 9V6a4 4 0 0 1 8 0v3',
@@ -56,13 +56,13 @@ const dots=(data,ids,alt=false)=>data.map(([i,x,y])=>{
 const intro=()=>`<section class="party" aria-labelledby="mainTitle"><div class="pitch">
 <h1 id="mainTitle">Всё для<br>праздника<br><em>напрокат</em></h1>
 <p>От пары стульев до целого фестиваля.<br>Выберите готовый набор или соберите свой.</p>
-<div class="actions">${B('toOrder','Заказать '+I('arrow'),'btn red')}${L('#sets','Готовые наборы','btn white')}${B('build','Собрать самому','buildLink')}</div></div>
+<div class="actions">${B('toOrder','Заказать '+I('arrow'),'btn red')}${L('gotovye-nabory/','Готовые наборы','btn white')}${B('build','Собрать самому','buildLink')}</div></div>
 <div class="tent">${pic('../assets/tent.webp','Шатёр с барной стойкой, диваном и звуком','',false)}${dots([[0,38,27],[1,9,52],[3,55,59]],heroPins)}${spot(24,80,'Мягкие диваны','от '+price(Math.min(...sofas.map(k=>db[k][1])))+' за сутки','sofas')}${spot(86,18,'Оформление шарами','Подобрать цвета и декор','balloons')}</div></section>
 <div class="trust">${[['pin','Москва и область'],['layers','Готовые наборы'],['truck','Доставка и монтаж'],['shield','Работаем по договору']].map(([ic,t])=>'<span>'+I(ic)+t+'</span>').join('')}</div>`
 const card=i=>sceneCard(i)
-const product=(k,r=0)=>{
+const product=k=>{
  const [n,p,c,u,unit]=db[k]
- return `<article class="product"><div class="object${studio[k]?' studio':''}">${L(itemHref(k),studio[k]?studioPic(k)+(liveShots[k]?pic(liveShots[k].src,liveShots[k].scene?n+' на площадке':n+' с другого ракурса','hoverShot'):''):pic(lights[k]?'media/v14/'+lights[k]+'.webp':u,n),'objectPhoto','item:'+k)}${r?'<span class="rank">'+r+'</span>':''}${B('like:'+k,I('heart'),'fav','В избранное · '+n)}</div>
+ return `<article class="product"><div class="object${studio[k]?' studio':''}">${L(itemHref(k),studio[k]?studioPic(k)+(liveShots[k]?pic(liveShots[k].src,liveShots[k].scene?n+' на площадке':n+' с другого ракурса','hoverShot'):''):pic(lights[k]?'media/v14/'+lights[k]+'.webp':u,n),'objectPhoto','item:'+k)}${B('like:'+k,I('heart'),'fav','В избранное · '+n)}</div>
  <h3>${L(itemHref(k),safe(n),'','item:'+k)}</h3><div class="footline"><b>от ${price(p)} <small>за ${safe(unit||'сутки')}</small></b>${B('add:'+k,I('add'),'circle ink','В смету · '+n)}</div></article>`
 }
 const tabs=(titles,act,active=0)=>titles.map((t,i)=>B(act+':'+i,t,'tab'+(active===i?' on':''))).join('')
@@ -71,7 +71,7 @@ const serviceCards=[
  ['personal/','Персонал','Ведущие, диджеи, фотографы и команда на площадке','media/v15/helper.webp',''],
  ['ploshchadki/','Подбор площадки','Лофты, банкетные залы и веранды в Москве и области','media/v15/space.webp',''],
  ['brending/','Брендинг','Логотип и фирменные цвета на шатрах, стойках и фотозонах','media/v15/brand.webp','']]
-const services=()=>serviceCards.map(([path,t,d,src,a])=>L(path,'<div class="svcPic">'+pic(src,t)+'</div><div class="svcTitle"><h3>'+t+'</h3>'+I('arrow')+'</div><p>'+d+'</p>','service',a)).join('')
+const services=()=>serviceCards.map(([path,t,d,src,a])=>L(path,'<div class="svcPic">'+pic(src,t)+'</div><div class="svcTitle"><h3>'+t+'</h3>'+I('out')+'</div><p>'+d+'</p>','service',a)).join('')
 const faq=[
  ['Как оформить заказ?','Добавьте в смету набор или отдельные позиции, сообщите менеджеру дату и отправьте список. Он проверит наличие, согласует доставку и монтаж. Затем оформим договор и счёт. В день мероприятия привезём и установим оборудование.'],
  ['Что входит в стоимость аренды?','В каждой карточке указан срок проката. Обычно это сутки, у некоторых позиций цена указана за несколько часов или услугу. Доставку и монтаж менеджер рассчитает по адресу и условиям площадки.'],
@@ -82,21 +82,21 @@ const faq=[
 const qa=()=>faq.map(([q,a])=>'<details name="question"><summary>'+q+I('add')+'</summary><p>'+a+'</p></details>').join('')
 const links=()=>[
  ['Каталог проката',...[0,1,8,9,4,5,2,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L('katalog/pufy/','Пуфы')],
- ['Мероприятия',L('#sets','Готовые наборы'),L('#holidays','Актуальные праздники'),L('prazdniki/','Все поводы'),L('svadba/','Свадьба'),L('korporativ/','Корпоратив'),L('ploshchadki/','Подбор площадки'),L('brending/','Брендинг'),L('personal/','Персонал')],
+ ['Мероприятия',L('gotovye-nabory/','Готовые наборы'),L('#holidays','Актуальные праздники'),L('prazdniki/','Все поводы'),L('svadba/','Свадьба'),L('korporativ/','Корпоратив'),L('ploshchadki/','Подбор площадки'),L('brending/','Брендинг'),L('personal/','Персонал')],
  ['Клиентам',L('usloviya/','Условия проката'),B('about','О компании'),B('how','Как заказать'),B('faq','Вопросы и ответы'),L(source+'akcii/','Акции'),L(other+'tendery/','Тендеры и закупки'),L(other+'posuda/','Посуда и текстиль'),B('toOrder','Оставить заявку')]
 ].map(([title,...a])=>'<details class="footgroup" open><summary>'+title+I('down')+'</summary><div>'+a.join('')+'</div></details>').join('')
 const chatlinks=messageLinks
 const header=()=>`<header><div class="wrap nav">
 ${logo()}${B('catalog',I('grid')+'Каталог','btn ink browse')}
-<nav>${L('#sets','Готовые наборы')}${L('prazdniki/','Праздники')}${L('brending/','Брендинг')}${L('ploshchadki/','Подбор площадки')}${L('personal/','Персонал')}${L('usloviya/#contacts','Контакты','navContact')}</nav>
+<nav>${L('gotovye-nabory/','Готовые наборы')}${L('prazdniki/','Праздники')}${L('brending/','Брендинг')}${L('ploshchadki/','Подбор площадки')}${L('personal/','Персонал')}${L('usloviya/#contacts','Контакты','navContact')}</nav>
 <div class="tools">${B('search',I('find'),'action','Поиск')}${B('fav',I('heart')+'<i></i>','action','Избранное')}${B('cart',I('bag')+'<span>Смета</span><strong>0</strong>','bag','Моя смета')}${B('menu',I('menu'),'action hamburger','Меню')}</div>
 </div></header>`
-const footer=()=>`<footer><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Прокат оборудования в Москве и области. Работаем по договору.</p>${chatlinks()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>`
+const footer=()=>`<footer><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Прокат оборудования в Москве и области. Работаем по договору.</p>${companyContacts()}${chatlinks()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>`
 const page=()=>`${header()}<main class="wrap">
 ${intro()}
 ${holidays()}
 <section id="sets" class="block">
-<div class="title"><h2 id="setsTitle">Готовые наборы</h2>${B('picker',I('tune')+'Подобрать<span> набор</span>','soft')}</div>
+<div class="title"><h2 id="setsTitle">Готовые наборы</h2>${L('gotovye-nabory/',I('tune')+'Все наборы и фильтры','soft')}</div>
 <p id="setExample">В Москве аренда набора ${L(kitHref(0),'«'+packs[0][0]+'»')} на ${packs[0][2]} гостей стоит от ${price(packs[0][6])} за сутки. В него входят ${packs[0][7]['ps-817ecafe']} прозрачных стульев ${L(itemHref('ps-817ecafe'),'Кьявари')}.</p><div class="linebar"><div class="tabs" id="reasons"></div>${browses('kits')}</div>
 <p class="pickInfo" id="pickInfo" hidden></p>
 <div class="rail kits" id="kits">${starter.map(card).join('')}</div>
@@ -107,9 +107,9 @@ ${holidays()}
 ${B('expand','Все категории '+I('down'),'soft expand')}
 </section>
 <section class="block" id="popular">
-<div class="title"><h2>Чаще всего заказывают</h2>${B('showTop','Все 10 '+I('arrow'),'textLink')}</div>
+<div class="title"><h2>Чаще всего заказывают</h2>${B('showTop','Все 30 '+I('arrow'),'textLink')}</div>
 <div class="linebar"><div class="tabs" id="topTabs">${tabs(popularLabels,'top')}</div>${browses('popularItems')}</div>
-<div class="rail popular" id="popularItems">${tens[0].map((k,i)=>product(k,i+1)).join('')}</div>
+<div class="rail popular" id="popularItems">${popular30[0].map(k=>product(k)).join('')}</div>
 </section>
 <section class="block" id="also"><h2>Ещё для вашего события</h2><div class="serviceGrid">${services()}</div></section>
 ${orderBox()}
@@ -160,10 +160,10 @@ function orderBox(k='',hint=''){
  return '<section class="block quoteBox smallOrder" id="order"><div class="invite"><h2>'+safe(kind)+'</h2><p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · 1 шт. от '+price(db[k][1])+' за сутки':'')+'</p><div class="ticket"><strong>−5%</strong><span>Скидка на заказ<small>За заявку через форму и ответ на звонок менеджера.</small></span></div></div>'+quickForm()+'</section>'
 }
 function quickForm(){
- return '<form class="quickForm" autocomplete="on"><div class="fields15"><label>Имя<input name="client" autocomplete="given-name" placeholder="Ваше имя" maxlength="70"></label><label>Телефон<input type="tel" inputmode="tel" name="phone" autocomplete="tel" required maxlength="22" placeholder="+7 (___) ___-__-__"></label><label>Событие <small>по желанию</small><input type="text" name="event" placeholder="Свадьба, 50 гостей" maxlength="180"></label></div><label class="legal"><input name="consent" type="checkbox" required><span>Я даю согласие на '+L(other+'politika/','обработку данных')+'</span></label><div class="orderButtons"><button class="btn red" type="submit">Получить скидку 5% '+I('arrow')+'</button>'+messageLinks()+'</div></form>'
+ return '<form class="quickForm" autocomplete="on"><div class="fields15"><label>Имя<input name="client" autocomplete="given-name" placeholder="Ваше имя" maxlength="70"></label><label>Телефон<input type="tel" inputmode="tel" name="phone" autocomplete="tel" required maxlength="22" placeholder="+7 (___) ___-__-__"></label><label>Событие <small>по желанию</small><input type="text" name="event" placeholder="Свадьба, 50 гостей" maxlength="180"></label></div><div class="orderButtons">'+orderChannel('max','Max',contact.max)+'<button class="btn red" type="submit">Получить скидку 5% '+I('arrow')+'</button>'+orderChannel('telegram','Telegram',contact.tg)+'</div><label class="legal"><input name="consent" type="checkbox" required><span>Я даю согласие на '+L(other+'politika/','обработку данных')+'</span></label></form>'
 }
 function personStrip(items=['per-01','per-05','per-fo'],title='Люди на ваше мероприятие'){
- return '<section class="block crew"><div class="title"><h2>'+title+'</h2>'+L('personal/','Весь персонал '+I('arrow'),'textLink')+'</div><div class="crewRow">'+items.map(k=>B('item:'+k,pic(db[k][3],db[k][0])+'<span><b>'+safe(db[k][0])+'</b><small>от '+price(db[k][1])+' за '+db[k][4]+'</small></span>'+I('next'),'roleMini')).join('')+'</div></section>'
+ return '<section class="block crew"><div class="title"><h2>'+title+'</h2>'+L('personal/','Весь персонал '+I('arrow'),'textLink')+'</div><div class="crewRow">'+items.map(k=>B('item:'+k,pic(db[k][3],db[k][0])+'<span><b>'+safe(db[k][0])+'</b><small>от '+price(db[k][1])+' за '+db[k][4]+'</small></span>'+I('out'),'roleMini')).join('')+'</div></section>'
 }
 function serviceNav(){
  return '<nav class="miniServices">'+L('personal/','Персонал '+I('arrow'))+L('ploshchadki/','Подбор площадки '+I('arrow'))+L('brending/','Брендинг '+I('arrow'))+'</nav>'
@@ -180,7 +180,7 @@ function eventPaths(slug){
 }
 function sceneCard(i,long=false){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i],action='pack:'+i
- return '<article class="kit" '+(long?'id="nabor-'+ref+'"':'')+'><div class="scene">'+L(kitHref(i),pic(url,n),'',action)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div><div class="subline">'+safe(long?[t,pl].filter(Boolean).join(' · '):event+' · '+t)+'</div><h3>'+L(kitHref(i),safe(n),'',action)+'</h3>'+(long?'<p class="sampleItems">'+safe(Object.entries(content).slice(0,2).map(([k,qty])=>db[k][0]+' × '+qty).join(', '))+(Object.keys(content).length>2?' и ещё '+(Object.keys(content).length-2):'')+'</p><details class="contents"><summary>Цены по позициям '+I('down')+'</summary>'+linesOf(content)+'</details>':'')+'<div class="footline"><b>от '+price(p)+'<small>'+(daily(content)?'за сутки':'за набор')+'</small></b>'+B(action,'Состав '+I('arrow'),'soft','Состав набора «'+n+'»')+B('orderKit:'+i,'Заказать','btn red straightBuy','Заказать набор «'+n+'»')+'</div></article>'
+ return '<article class="kit" '+(long?'id="nabor-'+ref+'"':'')+'><div class="scene">'+L(kitHref(i),pic(url,n),'',action)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div><div class="subline">'+safe(long?[t,pl].filter(Boolean).join(' · '):event+' · '+t)+'</div><h3>'+L(kitHref(i),safe(n),'',action)+'</h3>'+(long?'<p class="sampleItems">'+safe(Object.entries(content).slice(0,2).map(([k,qty])=>db[k][0]+' × '+qty).join(', '))+(Object.keys(content).length>2?' и ещё '+(Object.keys(content).length-2):'')+'</p><details class="contents"><summary>Цены по позициям '+I('down')+'</summary>'+linesOf(content)+'</details>':'')+'<div class="footline"><b>от '+price(p)+'<small>'+(daily(content)?'за сутки':'за набор')+'</small></b>'+B(action,'Подробнее '+I('arrow'),'soft moreKit','Подробнее о наборе «'+n+'»')+B('append:'+i,I('cart16'),'addKit','В смету весь набор «'+n+'»')+'</div></article>'
 }
 
 function calendarView(filter=false){
@@ -213,3 +213,46 @@ function calendarView(filter=false){
  const rest=reasons.filter(([k])=>!seasons[k]&&!['den-bankovskogo-rabotnika','den-energetika','rozhdestvo'].includes(k))
  return '<div class="dateTabs"><button type="button" class="selected" aria-pressed="true">'+I('cal')+'Календарь</button><button type="button" aria-pressed="false">'+I('layers')+'По событию</button></div><div class="yearGrid">'+monthCells+'</div><div hidden class="noDate">'+rest.map(([k,t],i)=>L(occHref(k),pic(packs.find(v=>v[8]===k)[5],'')+'<b>'+safe(t)+'</b>'+I('next'),'',filter?'occasion:'+k:'')).join('')+'</div>'
 }
+
+const companyContacts=()=>'<div class="footDirect"><a href="tel:+79911501001">+7 (991) 150-10-01</a><a href="mailto:info@catalystrussia.ru">info@catalystrussia.ru</a></div>'
+function orderChannel(key,title,url){
+ return '<a class="channel '+key+'" target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+messengerIcon(key)+title+I('out')+'</a>'
+}
+const popular30=tens.map((start,group)=>{
+ const scores=new Map()
+ for(const p of packs){
+  const area=[false,p[8]==='korporativ'||p[8]==='den-kompanii',p[8]==='konferenciya-vystavka'&&!/выстав/i.test(p[0]),p[8]==='brending'||/выстав/i.test(p[0]),p[8]==='svadba'][group]
+  for(const id of Object.keys(p[7]))if(db[id]&&db[id][3]&&db[id][1]>0&&db[id][2]!==15)scores.set(id,(scores.get(id)||0)+1+(area?1000:0))
+ }
+ return [...new Set([...start,...[...scores.keys()].sort((a,b)=>scores.get(b)-scores.get(a))])].slice(0,30)
+})
+const guideIcons=[
+ '<path d="M4 13h40v6H4zM7 19v22h34V19M15 13V6h18v7M15 26h18M15 32h10"/>',
+ '<path d="M8 8h32v32H8zM8 32l10-11 9 10 5-6 8 9"/><circle cx="31" cy="16" r="3"/>',
+ '<path d="M4 33V10h24v23H16M4 33h3M28 17h8l8 9v7h-3M28 33h4M36 17v9h8"/><circle cx="11.5" cy="34" r="4.5"/><circle cx="36.5" cy="34" r="4.5"/>'
+]
+function promoPrice(id){
+ const plan=[
+  ['Аренда конструкций','От '+price(packs[id][6])+' за сутки','Для холла берём стойку ресепшен, две стойки с полками и стенд. На полках можно разместить образцы, на стенде показать логотип.'],
+  ['Печать и оформление','По вашему макету','Для расчёта пришлите логотип и укажите, какие стороны стоек увидят гости. От площади печати зависит стоимость оформления.'],
+  ['Доставка и монтаж','По адресу площадки','Сообщите адрес, этаж и время заезда. Уточним, где можно разгрузиться и когда нужно разобрать промозону.']
+ ]
+ return '<section class="block promoParts"><h2>Что входит в стоимость промозоны?</h2><div>'+plan.map(([title,sub,text],i)=>'<article><div><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">'+guideIcons[i]+'</svg><span>0'+(i+1)+'</span></div><h3>'+title+'</h3><strong>'+sub+'</strong><p>'+text+'</p></article>').join('')+'</div></section>'
+}
+const finderGroups=[
+ ['povod','Повод',[['','Все поводы'],...reasons]],
+ ['gosti','Количество гостей',[['','Любое число'],['0-50','До 50 человек'],['51-100','От 51 до 100'],['101-300','От 101 до 300'],['301-500','От 301 до 500'],['501-1000','От 501 до 1 000'],['1001-3000','От 1 001 до 3 000']]],
+ ['budget','Бюджет на набор',[['','Любой бюджет'],['0-100000','До 100 000 ₽'],['100001-500000','Свыше 100 до 500 тыс. ₽'],['500001-1000000','Свыше 500 тыс. до 1 млн ₽'],['1000001-','Свыше 1 млн ₽']]]
+]
+const setChoices=Array.from({length:mainCount},(_,i)=>i)
+const firstSets=[...new Set([...starter,...setChoices])].slice(0,9)
+function finderHTML(){
+ const field=([name,label,opts])=>'<label>'+label+'<span><select name="'+name+'">'+opts.map(([key,title])=>'<option value="'+safe(key)+'">'+safe(title)+'</option>').join('')+'</select>'+I('down')+'</span></label>'
+ return '<section class="finder"><div class="finderHeading"><h1 id="bundleTitle">Готовые наборы</h1>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div><p>Оборудование для мероприятий в Москве и области. Выберите комплект, посмотрите состав и измените его в смете.</p><form id="packFinder">'+finderGroups.map(field).join('')+'<button type="reset">'+I('x')+'Сбросить</button></form><div class="findCount"><b role="status" id="matches">Найдено наборов · '+mainCount+'</b><span id="eventPath"></span></div><div class="fullKits" id="setResults">'+firstSets.map(card).join('')+'</div><div class="finderMore"><button class="btn" type="button" id="further">Показать ещё '+I('down')+'</button></div></section>'
+}
+function moreBundles(matches,k){
+ const rest=matches.slice(3)
+ if(!rest.length)return ''
+ return '<details class="moreCombinations"><summary>Ещё наборы с этой моделью · '+rest.length+I('down')+'</summary><nav>'+rest.map(([v,i])=>L(kitHref(i),'<span>'+safe(v[0])+'<small>'+v[7][k]+' шт. в наборе · от '+price(v[6])+' за комплект</small></span>'+I('out'),'','pack:'+i)).join('')+'</nav></details>'
+}
+const shipping16=sum=>sum>=350000?'Доставка бесплатная. Монтаж рассчитаем отдельно.':'Доставка и монтаж рассчитываются отдельно. При заказе от '+price(350000)+' доставка бесплатная.'

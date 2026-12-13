@@ -23,6 +23,39 @@ if($('#seatFilters')){
  apply()
 }
 
+
+if($('#quickCount')){
+ const input=$('#quickCount'),est=$('#seatRates'),compare=$('.compareSeats'),grid=$('#priceGrid'),rows=$$('#priceGrid tbody tr')
+ grid.hidden=true
+ function recalcEstimate(){
+  const q=input.valueAsNumber,ok=input.validity.valid
+  $('#estimateLabel').textContent=ok?'За '+word(q,'стул','стула','стульев'):'Введите количество'
+  $('#estimateValue').textContent=ok?'от '+price(q*db[rows[0].dataset.model][1]):'…'
+  $('#priceHeading').textContent=ok?q+' шт. в сутки':'На сутки'
+  for(const row of rows)row.querySelector('.rowTotal').textContent=ok?'от '+price(q*db[row.dataset.model][1]):'…'
+  est.querySelector('[data-act="costStep:-1"]').disabled=ok&&q<=1
+  est.querySelector('[data-act="costStep:1"]').disabled=ok&&q>=Number(input.max)
+ }
+ input.addEventListener('input',recalcEstimate)
+ compare.onclick=()=>{
+  grid.hidden=!grid.hidden
+  compare.setAttribute('aria-expanded',String(!grid.hidden))
+  compare.innerHTML=(grid.hidden?'Сравнить цены':'Скрыть цены')+' '+I('down')
+ }
+ est.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-act]')
+  if(!b)return
+  const [action,value]=b.dataset.act.split(':')
+  if(action==='costStep'){
+   input.value=Math.min(Number(input.max),Math.max(1,(Number(input.value)||0)+Number(value)))
+   recalcEstimate()
+  }
+  if(action==='chooseSeat'&&input.reportValidity()){add({[value]:input.valueAsNumber});stack(refreshCart)}
+ })
+ recalcEstimate()
+ if(location.hash==='#seatRates')compare.click()
+}
+
 if($('.seatDetail')){
  const stage=$('.seatDetail'),qty=$('#units'),sum=$('#sumSeat'),main=$('.mainPhoto')
  const recalc=()=>{
