@@ -9,7 +9,7 @@ if($('#seatFilters')){
   grid.replaceChildren(...list)
   for(const a of cards)a.hidden=selected!=='all'&&!a.dataset.types.split(' ').includes(selected)
   for(const b of controls){b.classList.toggle('on',b.dataset.filter===selected);b.setAttribute('aria-pressed',String(b.dataset.filter===selected))}
-  $('#seatCount').textContent=cards.filter(a=>!a.hidden).length
+  $('#seatCount').hidden=selected==='all';$('#seatCount').textContent=cards.filter(a=>!a.hidden).length
   if(saveState){
    const u=new URL(location.href)
    if(selected==='all')u.searchParams.delete('for');else u.searchParams.set('for',selected)
@@ -30,9 +30,9 @@ if($('#quickCount')){
  function recalcEstimate(){
   const q=input.valueAsNumber,ok=input.validity.valid
   $('#estimateLabel').textContent=ok?'За '+(est.dataset.terms?q+' шт.':word(q,'стул','стула','стульев')):'Введите количество'
-  $('#estimateValue').textContent=ok?'от '+price(q*db[rows[0].dataset.model][1]):'…'
+  $('#estimateValue').textContent=ok?'от '+price(q*unitRate21(rows[0].dataset.model,q)):'…'
   $('#priceHeading').textContent=ok?q+' шт.'+(est.dataset.terms?'':' в сутки'):'Стоимость'
-  for(const row of rows)row.querySelector('.rowTotal').textContent=ok?'от '+price(q*db[row.dataset.model][1]):'…'
+  for(const row of rows){const key=row.dataset.model,rate=unitRate21(key,q);if(key===whiteBar21)row.querySelector('td').firstChild.textContent=ok?'от '+price(rate):'…';row.querySelector('.rowTotal').textContent=ok?'от '+price(q*rate):'…'}
   est.querySelector('[data-act="costStep:-1"]').disabled=ok&&q<=1
   est.querySelector('[data-act="costStep:1"]').disabled=ok&&q>=Number(input.max)
  }
@@ -61,8 +61,10 @@ if($('.seatDetail')){
  const recalc=()=>{
   const k=stage.dataset.key
   const valid=qty.validity.valid, count=Number(qty.value)
-  sum.textContent=valid?price(count*db[k][1]):''
-  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+(db[k][2]===15?' чел. от ':' шт. от ')+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
+  const rate=unitRate21(k,count)
+  if(k===whiteBar21)stage.querySelector('.rate strong').textContent=valid?'от '+price(rate):'…'
+  sum.textContent=valid?price(count*rate):''
+  $('#quoteText').textContent=k===whiteBar21&&valid?db[k][0]+extra18(k)+' · '+barEstimate21(count):db[k][0]+(valid?' · '+count+(db[k][2]===15?' чел. от ':' шт. от ')+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
   $$('[data-act^="batch:"]').forEach(b=>b.classList.toggle('chosen',b.dataset.act==='batch:'+qty.value))
  }
  qty.oninput=recalc

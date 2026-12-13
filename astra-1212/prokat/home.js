@@ -2,7 +2,7 @@ document.documentElement.classList.add('app16')
 const $=q=>document.querySelector(q),$$=q=>Array.from(document.querySelectorAll(q)),modal=$('dialog'),toast=$('.toast')
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&Number(r.price)>0&&Number.isInteger(r.qty)&&r.qty>0).map(r=>studio[r.id]?{...r,name:db[r.id][0]}:r):[]}
+const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&Number(r.price)>0&&Number.isInteger(r.qty)&&r.qty>0).map(r=>studio[r.id]?{...r,name:db[r.id][0]}:r).map(cartRate21):[]}
 const logos=Number(new URLSearchParams(location.search).get('logo')??0)
 if(Number.isInteger(logos)&&logos>=0&&logos<=5)$$('.logo img').forEach(im=>im.src='../assets/l'+logos+'.svg')
 let cart=getcart(),fav=new Set(get('ps-heart-v5',[])),topGroup=0,mode='pick',nGuests='',listMode='top',snapshot=[],selCat=-1,query='',sort='default',sub='',maxRows=20
@@ -27,6 +27,7 @@ function add(ids){
   const id=canonicalKey(key17)
   const [name,p]=db[id],r=cart.find(x=>x.id===id)
   if(r){r.qty+=q;if(hasBrand18(id))r.brand=true}else cart.push({id,name,price:p,qty:q,brand:hasBrand18(id)})
+  if(id===whiteBar21)cartRate21(r||cart.at(-1))
   if(hasBrand18(id)&&$('#brand18')?.dataset.print)cart.find(x=>x.id===id).print=$('#brand18').dataset.print
  }
  save('prokat-smeta',cart);sync()
@@ -59,7 +60,7 @@ catList[14]=catList[14].map(k=>aliases.get(k)||k)
 const allIds=Object.keys(db).filter(k=>!aliases.has(k)),lookup=Object.fromEntries(allIds.map(k=>[k,[db[k][0],pastNames[k],categories[db[k][2]],chairTypes[k]?'Кьявари Чивари Кьявари Модель Chiavari '+(k==='ps-817ecafe'?'Кристалл ':'')+chairTypes[k]:'',catList[14].includes(k)?'Диджитал':'',db[k][6],db[k][5]].filter(Boolean).join(' ')]))
 function menu(){show('Меню','<div class="menuList">'+[
  B('catalog','Каталог проката '+I('next')),L('gotovye-nabory/','Готовые наборы '+I('next')),L('#holidays','Ближайшие праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
- L('fankeytering/','Фан-кейтеринг '+I('next')),L('katalog/barnye-stoyki/','Барные стойки '+I('next')),B('cat:15','Персонал '+I('next')),L('brending/','Брендинг '+I('out')),L('ploshchadki/','Подбор площадки '+I('next')),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
+ L('fankeytering/','Кейтеринг '+I('next')),L('katalog/barnye-stoyki/','Барные стойки '+I('next')),B('cat:15','Персонал '+I('next')),L('brending/','Брендинг '+I('out')),L('ploshchadki/','Площадки '+I('next')),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
 function categoryList(){
  show('Каталог проката',B('search',I('find')+'Поиск по всему каталогу','wideSearch')+'<div class="chooser">'+order.map(i=>category(i,true)).join('')+'</div>'+B('all','Смотреть все позиции '+I('arrow'),'btn ink full'),true)
 }
@@ -73,10 +74,15 @@ function catalog(c=-1,faves=false,focus=false,replace=false){
  const listIds=faves?allIds.filter(k=>fav.has(k)):selCat<0?allIds:catList[selCat]
  const subs=[...new Set(listIds.map(k=>db[k][6]).filter(Boolean))]
  const title=faves?'Избранное':selCat>=0?categories[selCat]:'Поиск по каталогу'
- show(title,`<div class="filters"><label class="findInput">${I('find')}<input id="query" type="search" placeholder="Например, шатёр 4х4" aria-label="Поиск по каталогу" value="${safe(query)}"></label>
- ${!faves?select('scope','Раздел',[[-1,'Все разделы'],...order.map(i=>[i,categories[i]])],selCat):''}
- ${select('sort','Порядок',[['default','По умолчанию'],['low','Сначала дешевле'],['high','Сначала дороже']],sort)}</div>
- ${subs.length>1&&selCat>=0?'<div class="miniFilters">'+select('sub','Вид оборудования',[['','Все виды'],...subs.map(n=>[n,n])],sub)+'</div>':''}
+ const menu21=(id,label,arr,val)=>select(id,label,arr,val).replace('<select','<span><select').replace('</select>','</select>'+I('down')+'</span>')
+ const scoped=selCat>=0&&!faves,active=scoped||sort!=='default'
+ const extras21=[
+  !faves?menu21('scope','Раздел',[[-1,'Любой раздел'],...order.map(i=>[i,categories[i]])],selCat):'',
+  scoped&&subs.length>1?menu21('sub','Вид оборудования',[['','Все виды'],...subs.map(n=>[n,n])],sub):'',
+  menu21('sort','Сортировка',[['default','По совпадению'],['low','Сначала дешевле'],['high','Сначала дороже']],sort)
+ ].join('')
+ show(title,`<div class="catalogSearch21"><label class="findInput">${I('find')}<input id="query" type="search" placeholder="Поиск" aria-label="Поиск по каталогу" value="${safe(query)}" autocomplete="off"></label>
+ <details class="options21"${active?' open':''}><summary>${I('tune')}${faves?'Сортировка':'Фильтры и сортировка'}${I('down')}</summary><div class="menuRow21">${extras21}</div></details></div>
  <div id="found"></div><div class="grid" id="results"></div><div id="more"></div>${dock()}`,true)
  const refresh=()=>{
  state={selCat,query,sort,sub,maxRows};let ids=listIds.filter(k=>(!sub||db[k][6]===sub)&&matches(query,lookup[k]))
@@ -93,7 +99,8 @@ function catalog(c=-1,faves=false,focus=false,replace=false){
  if($('#scope'))$('#scope').onchange=e=>{const q=query;selCat=+e.target.value;sub='';maxRows=20;query=q;state=null;panels.at(-1).draw()}
  if($('#sub'))$('#sub').onchange=e=>{sub=e.target.value;maxRows=20;refresh()}
  $('#sort').onchange=e=>{sort=e.target.value;maxRows=20;refresh()}
- refresh();if(focus&&!drawing)$('#query').focus()
+ refresh()
+ if(focus&&!drawing&&selCat<0)$('#query').focus()
  },replace)
 }
 const quickGroups=[['pick','Подборка'],['svadba','Свадьба'],['den-rozhdeniya','День рождения'],['detskij-prazdnik','Детский праздник'],['korporativ','Корпоратив'],['vypusknoj','Выпускной']]
@@ -113,7 +120,7 @@ function renderPacks(slug,guests='',scroll=false){
   if(hit.length)ids=hit.slice(0,12)
   else{ids=[];hints.push('Готового набора такой вместимости нет')}
  }
- $('#kits').innerHTML=ids.length?ids.map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('contact','Запросить подбор','btn ink')+'</div>'
+ $('#kits').innerHTML=ids.length?ids.map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('toOrder','Заказать подбор','btn ink')+'</div>'
  $('#pickInfo').hidden=!hints.length
  if(hints.length)$('#pickInfo').innerHTML=(genitive[slug]?L(occHref(slug),'Открыть страницу события '+I('out'),'eventMore'):'')+safe(hints.filter(Boolean).join(' · '))+' '+B('reason:pick','Показать все подборки','reset')
  $('#kits').scrollLeft=0;updateArrows()
@@ -138,9 +145,10 @@ function detail(k){
  const qty=$('#quickUnits'),purchase=$('.chooseQty button')
  const record=panels.at(-1)
  qty.value=record.count||1
- qty.oninput=()=>{record.count=qty.value;purchase.textContent=qty.validity.valid?'В корзину · '+price(p*Number(qty.value)):'В корзину'}
+ qty.oninput=()=>{record.count=qty.value;const rate=unitRate21(k,qty.valueAsNumber);if(k===whiteBar21)$('dialog .total').textContent=qty.validity.valid?price(rate)+' за штуку в сутки, ориентировочно':'…';purchase.textContent=qty.validity.valid?'В корзину · '+price(rate*Number(qty.value)):'В корзину'}
  qty.oninput()
  const el=$('#galleryRail')
+ if(k===whiteBar21){el.innerHTML=ph18[k].slice(0,2).map((u,i)=>B('photo:'+i,pic(u),'thumbnail','Фото '+(i+1))).join('');return}
  if(!photoData)photoData=fetch(new URL('photos.json',document.baseURI)).then(r=>r.json()).catch(()=>({}))
  photoData.then(d=>{if(el.isConnected&&d[k])el.innerHTML=[src,...d[k]].map((u,i)=>B('photo:'+i,pic(u),'thumbnail','Фото '+(i+1))).join('')})
 }
@@ -155,7 +163,7 @@ const dateField=()=>'<label>Дата мероприятия<input type="date" id
 const checkoutList=()=>cart.map(({id,name,price:p,qty},i)=>{
  const art=ph18[id]?'<div class="phbox18">'+front18(id)+'</div>':db[id]?pic(db[id][3],name):I('cart16')
  const visual=db[id]?L(itemHref(id),art,'thumb19'):art
- return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(db[id]?'за '+safe(unit(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
+ return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(id===whiteBar21?'за штуку в сутки, ориентировочно':db[id]?'за '+safe(unit(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
 }).join('')
 function refreshCart(){
  if(!cart.length)return show('Корзина','<div class="empty">Выберите оборудование в каталоге или добавьте готовый набор.'+B('build','Каталог проката','btn ink full')+L('gotovye-nabory/','Готовые наборы','soft full')+'</div>')
@@ -165,7 +173,7 @@ function refreshCart(){
 }
 
 function orderText(){
- return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' с брендингом':'')+' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):'')+(r.brand?'. Печать отдельно.'+(r.print?' '+r.print:''):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
+ return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' с брендингом':'')+(r.id===whiteBar21?' · '+barEstimate21(r.qty):' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):''))+(r.brand?'. Печать отдельно.'+(r.print?' '+r.print:''):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
 }
 async function clipboard(text){
  try{await navigator.clipboard.writeText(text);notify('Скопировано');return true}
@@ -250,6 +258,7 @@ document.addEventListener('click',e=>{
   if(!cart[i])return
   cart[i].qty+=act==='plus'?1:-1
   if(act==='remove'||!cart[i].qty)cart.splice(i,1)
+  else cartRate21(cart[i])
   save('prokat-smeta',cart);refreshCart();modal.scrollTop=pos;return
  }
  case 'share':clipboard(new URL(k,document.baseURI).href);return
@@ -281,9 +290,6 @@ document.addEventListener('error',e=>{
   img.classList.add('missing');img.removeAttribute('src');img.alt='Фото недоступно'
  }
 },true)
-const compact=matchMedia('(max-width:730px)')
-function foot(){for(const f of $$('.footgroup'))f.open=!compact.matches}
-compact.addEventListener('change',foot);foot()
 window.addEventListener('resize',updateArrows)
 window.addEventListener('scroll',()=>$('header').classList.toggle('raised',scrollY>0),{passive:true})
 $$('.rail').forEach(r=>r.addEventListener('scroll',updateArrows,{passive:true}))

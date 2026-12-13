@@ -79,9 +79,13 @@ function kitText(i){
  return 'Хочу заказать набор «'+v[0]+'» на '+v[2]+' чел. за сумму от '+price(v[6])+'.\n'+new URL(kitHref(i),document.baseURI).href
 }
 function pageOrder(){
+ if(document.getElementById('packFinder')){
+  return ['Помогите подобрать готовый набор.',document.getElementById('packFinder').dataset.request21,tender18(),cart.length?orderText().replace('Здравствуйте! ',''):'',location.href.split('#')[0]].filter(Boolean).join('\n')
+ }
  const k=$('.seatDetail')?.dataset.key
  if(k){
   const count=Number($('#units').value)
+  if(k===whiteBar21)return [db[k][0]+(hasBrand18(k)?' с брендингом':'')+' · '+barEstimate21(count)+' Доставка отдельно.'+(hasBrand18(k)?' Печать по макету. '+($('#brand18').dataset.print||''):''),new URL(itemHref(k),document.baseURI).href].join('\n')
   if(hasBrand18(k))return [db[k][0]+' с брендингом · '+count+' шт. Аренда от '+price(count*db[k][1])+' за '+db[k][4]+' без доставки. Печать по макету. '+($('#brand18').dataset.print||''),new URL(itemHref(k),document.baseURI).href].join('\n')
   return [db[k][0]+extra18(k)+', '+count+(db[k][2]===15?' чел. за ':' шт. за ')+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
  }
@@ -147,7 +151,7 @@ document.addEventListener('click',e=>{
   const field=$('dialog #quickUnits')
   if(field&&!field.reportValidity())return
   const qty=field?Number(field.value):1
-  stack(()=>contactPanel('Хочу заказать «'+db[k][0]+'» × '+qty+'. От '+price(qty*db[k][1])+' за '+unit(k)+'.'))
+  stack(()=>contactPanel(k===whiteBar21?db[k][0]+' · '+barEstimate21(qty):'Хочу заказать «'+db[k][0]+'» × '+qty+'. От '+price(qty*db[k][1])+' за '+unit(k)+'.'))
  }
  if(act==='jump')document.getElementById(k)?.scrollIntoView()
  if(act==='customSet'){
@@ -175,22 +179,34 @@ if($('#filterPacks')){
 
 if($('#packFinder')){
  const form=$('#packFinder'),grid=$('#setResults'),more=$('#further')
- const all=[...new Set([...firstSets,...setChoices])]
  const digits=s=>s.replace(/\D/g,'').replace(/^0+(?=\d)/,'').slice(0,10)
  const number=s=>s?Number(s).toLocaleString('ru-RU'):''
- const limits=new Map()
- const params=new URL(location.href).searchParams
- for(const [key,,opts] of finderGroups){
-  const value=params.get(key)||''
-  if(opts){
-   if(opts.some(([slug])=>slug===value))form.elements[key].value=value
-  }else if(/^\d{1,10}$/.test(value))form.elements[key].value=number(value)
-  else if(/^\d{1,10}-\d{0,10}$/.test(value)){
-   // Accept saved links with the old capacity and budget ranges.
+ const urlParams=new URL(location.href).searchParams
+ const editor=key=>form.querySelector('[data-number21="'+key+'"]')
+ const selectField=key=>form.elements.namedItem(key)
+ function editorMode(key,focus=false){
+  const field=editor(key)
+  if(!field)return
+  const select=selectField(key),editing=select.value==='custom'
+  const title=document.getElementById('label21-'+key)
+  title.textContent=key==='gosti'?'Число гостей':editing?'Бюджет до, ₽':'Бюджет, ₽'
+  select.parentElement.classList.toggle('editing21',editing)
+  field.hidden=!editing
+  field.disabled=!editing
+  if(editing&&focus){field.focus({preventScroll:true});field.select()}
+ }
+ for(const [key,,opts,hint] of finderGroups){
+  const value=urlParams.get(key)||'',select=selectField(key)
+  if(opts.some(([slug])=>slug===value&&slug!=='custom'))select.value=value
+  else if(hint&&/^\d{1,10}$/.test(value)){
+   select.value='custom';editor(key).value=number(value)
+  }else if(hint&&/^\d{1,10}-\d{0,10}$/.test(value)){
    const [lo,hi]=value.split('-')
-   limits.set(key,[+lo,+hi||Infinity])
-   form.elements[key].value=hi?number(lo)+'…'+number(hi):'от '+number(lo)
+   const text=hi?+lo?'От '+number(lo)+' до '+number(hi):'До '+number(hi):'От '+number(lo)
+   select.add(new Option(text,value),select.options.length-1)
+   select.value=value
   }
+  editorMode(key)
  }
  let filtered=[],end=0
  function drawPage(){
@@ -202,46 +218,61 @@ if($('#packFinder')){
   sync()
  }
  function refreshFinder(){
-  const url=new URL(location.href),data={}
-  for(const [key,,opts] of finderGroups){
-   const value=form.elements[key].value
-   data[key]=opts?value:limits.has(key)?params.get(key):digits(value)
-   if(data[key])url.searchParams.set(key,data[key]);else url.searchParams.delete(key)
+  const url=new URL(location.href),data={},brief=[]
+  url.searchParams.delete('sort')
+  for(const [key,label] of finderGroups){
+   const select=selectField(key),custom=select.value==='custom'
+   const value=data[key]=custom?digits(editor(key).value):select.value
+   if(value){
+    url.searchParams.set(key,value)
+    const selection=custom?number(value):select.selectedOptions[0].text
+    const caption=key==='budget'?'Бюджет':label
+    brief.push(caption+' · '+(key==='budget'&&custom?'до ':'')+selection+(key==='budget'?' ₽':''))
+   }else url.searchParams.delete(key)
   }
+  form.dataset.request21=brief.join('\n')
   if(location.href!==url.href)history.replaceState(history.state,'',url.href)
-  const {povod,gosti,place,budget,includes,sort}=data
+  const {povod,gosti,place,budget,includes}=data
   const venues=places20.find(([k])=>k===place)?.[2]
-  const [minGuests,maxGuests]=limits.get('gosti')||[+gosti,Infinity]
-  const [minPrice,maxPrice]=limits.get('budget')||[0,budget?+budget:Infinity]
+  const [minGuests,maxGuests]=gosti.includes('-')?gosti.split('-'):[+gosti,Infinity]
+  const [minPrice,maxPrice]=budget.includes('-')?budget.split('-'):[0,budget||Infinity]
   const title=allEvents20.find(([s])=>s===povod)?.[1]
   $('#eventPath').innerHTML=povod?L(occHref(povod),safe(genitive[povod]?'Всё для '+genitive[povod]:title)+' '+I('out')):''
-  filtered=all.filter(i=>{
+  filtered=setChoices.filter(i=>{
    const p=packs[i]
-   return (!povod||p[8]===povod)&&p[2]>=minGuests&&p[2]<=maxGuests&&p[6]>=minPrice&&p[6]<=maxPrice&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
+   return (!povod||p[8]===povod)&&p[2]>=minGuests&&p[2]<=(maxGuests||Infinity)&&p[6]>=minPrice&&p[6]<=(maxPrice||Infinity)&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
   })
-  if(sort||povod||gosti||place||budget||includes)filtered.sort((a,b)=>{
-   const priceDelta=packs[a][6]-packs[b][6],sizeDelta=packs[a][2]-packs[b][2]
-   return sort==='desc'?-priceDelta:sort==='asc'?priceDelta:sort==='size'||gosti?sizeDelta||priceDelta:priceDelta
-  })
-  $('#matches').textContent=filtered.length===all.length?packCount20(all.length):packCount20(filtered.length)+' из '+all.length
+  $('#matches').textContent=brief.length?packCount20(filtered.length):''
   grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div></div>'
   end=0;drawPage()
  }
- form.onchange=e=>{if(e.target.tagName==='SELECT')refreshFinder()}
+ form.onchange=e=>{
+  if(e.target.tagName!=='SELECT')return
+  editorMode(e.target.name,true)
+  refreshFinder()
+ }
  form.oninput=e=>{
   const field=e.target
-  if(field.tagName!=='INPUT')return
-  const old=field.value,at=field.selectionStart,n=digits(old.slice(0,at)).length
-  field.value=number(digits(old));limits.delete(field.name)
+  if(!field.matches('[data-number21]'))return
+  const old=field.value,n=digits(old.slice(0,field.selectionStart)).length
+  field.value=number(digits(old))
   const pos=n?field.value.match(new RegExp('^(?:\\D*\\d){'+n+'}'))?.[0].length??field.value.length:0
   field.setSelectionRange(pos,pos)
   refreshFinder()
  }
- form.onreset=e=>{e.preventDefault();limits.clear();for(const [key] of finderGroups)form.elements[key].value='';refreshFinder()}
+ form.onreset=e=>{
+  e.preventDefault()
+  for(const [key,,opts,hint] of finderGroups){
+   selectField(key).value=''
+   if(hint)editor(key).value=''
+   editorMode(key)
+  }
+  refreshFinder()
+ }
  form.onsubmit=e=>{e.preventDefault();refreshFinder()}
  more.onclick=drawPage
- if(finderGroups.some(([key])=>form.elements[key].value))refreshFinder()
- else{filtered=all;end=firstSets.length;more.innerHTML='Показать ещё 9 '+I('down')}
+ if(finderGroups.some(([key])=>selectField(key).value)||urlParams.has('sort'))refreshFinder()
+ else{filtered=setChoices;end=firstSets.length;more.innerHTML='Показать ещё 9 '+I('down')}
 }
 
 ;(()=>{
@@ -278,7 +309,7 @@ if($('#packFinder')){
   show.hidden=count<=limit
   show.textContent='Показать ещё '+Math.min(16,Math.max(0,count-limit))
   none.hidden=!!count
-  $('#num17').textContent=count
+  $('#num17').textContent=count;$('#num17').hidden=facet==='0'&&!text
   if(save){
    const here=new URL(location.href)
    for(const [key,value] of Object.entries({q:text,type:facet!=='0'?facet:'',sort:direction!=='0'?direction:'',limit:limit>16?limit:''})){
@@ -584,7 +615,7 @@ if($('#packFinder')){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v20/brand.js?v=20',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=21',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)
@@ -666,7 +697,9 @@ if($('#packFinder')){
    plus.disabled=!!skip||num.valueAsNumber>=99999
    const valid=num.validity.valid
    if(!skip&&!valid)ok=false
-   const amount=skip||!valid?0:num.valueAsNumber*db[id][1]
+   const rate=unitRate21(id,num.valueAsNumber)
+   const amount=skip||!valid?0:num.valueAsNumber*rate
+   row.querySelector('.barName20 small').textContent=valid?price(rate)+' за штуку':'…'
    if(!skip&&valid)items[id]=num.valueAsNumber
    row.querySelector('strong').textContent=skip?'0 ₽':valid?price(amount):'…'
    sum+=amount
@@ -705,7 +738,7 @@ if($('#packFinder')){
  ask.onclick=()=>{
   const {items,sum,ok}=update()
   if(!ok)return
-  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+' × '+n+' шт.').join('\n')
+  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+(k===whiteBar21?' · '+barEstimate21(n):' × '+n+' шт.')).join('\n')
   openLead20('Прошу рассчитать комплект на сутки.\n'+lines+'\nАренда от '+price(sum)+'. Печать, доставка и монтаж отдельно.')
  }
  fromPrimary()
