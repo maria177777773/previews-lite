@@ -2,14 +2,14 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Поиск на главной · Прокат Столица</title>
 <style>@font-face{font-family:Rubik;src:url(media/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
 *{box-sizing:border-box}body{margin:0;color:#191927;font:500 17px Rubik,Arial,sans-serif;display:flex;flex-direction:column;height:100dvh}header,nav{display:flex;align-items:center;gap:12px}header{justify-content:space-between;padding:12px 4%;border-bottom:1px solid #e1e3e7}h1{font-size:22px;letter-spacing:-.03em;margin:0}button,a{font:inherit;border:0;text-decoration:none;cursor:pointer;background:#f2f4f7;color:inherit;padding:12px 20px;min-height:44px;border-radius:14px}button{min-width:145px}button[aria-pressed=true]{background:#007c76;color:white}iframe{width:100%;border:0;flex:1}a{background:#d9f6f5}button:hover,a:hover{box-shadow:0 0 0 2px #007c76}@media(max-width:850px){h1{display:none}header{padding:9px}button,a{font-size:14px;padding:8px;min-width:0}nav{gap:8px}}</style></head>
-<body><header><h1>Поиск на главной</h1><nav aria-label="Варианты поиска"><button data-s="frame" aria-pressed="true">С рамкой</button><button data-s="plain" aria-pressed="false">Без рамки</button></nav><a href="./?v=22&amp;search=frame" target="_blank" rel="noopener">На всю страницу ↗</a></header>
-<iframe title="Главная страница" src="./?v=22&amp;search=frame"></iframe>
+<body><header><h1>Поиск на главной</h1><nav aria-label="Варианты поиска"><button data-s="frame" aria-pressed="true">С рамкой</button><button data-s="plain" aria-pressed="false">Без рамки</button></nav><a href="./?v=23&amp;search=frame" target="_blank" rel="noopener">На всю страницу ↗</a></header>
+<iframe title="Главная страница" src="./?v=23&amp;search=frame"></iframe>
 <script>
 const frame=document.querySelector('iframe'),buttons=document.querySelectorAll('button')
 function choose(v){
  for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.s===v))
  history.replaceState(null,'','#'+v)
- document.querySelector('a').href='./?v=22&search='+v
+ document.querySelector('a').href='./?v=23&search='+v
  frame.contentWindow.postMessage({search22:v},location.origin)
 }
 for(const btn of buttons)btn.onclick=()=>choose(btn.dataset.s)

@@ -95,26 +95,36 @@ function pageOrder(){
  if(branded&&document.getElementById('puff'))return ['Прошу рассчитать оформление.',branded,own&&Object.hasOwn(db,own)&&window.getPuffDesign?.().id===model19(own)?new URL(itemHref(own),document.baseURI).href:''].filter(Boolean).join('\n')
  return [what?'Интересует '+what+'.':'Подберите оборудование для мероприятия.',tender18(),cart.length?orderText().replace('Здравствуйте! ',''):'',location.href.split('?')[0]].filter(Boolean).join('\n')
 }
+function telegramText23(text){
+ const link=new URL(contact.tg)
+ if(link.hostname==='telegram.me')link.hostname='t.me'
+ if(text)link.searchParams.set('text',text)
+ return link.href
+}
 function connectChat(root,makeText){
- for(const link of root.querySelectorAll('.channel'))link.onclick=e=>{
-  if(e.ctrlKey||e.metaKey||e.shiftKey)return
-  const txt=makeText()
-  if(!txt){e.preventDefault();return}
-  if(navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>notify('Заявка скопирована. Вставьте её в чат.')).catch(()=>draftPreview(txt))
-  else{e.preventDefault();draftPreview(txt)}
+ for(const a of root.querySelectorAll('.channel')){
+  if(a.classList.contains('max')){
+   a.href=contact.max
+  }else if(a.classList.contains('telegram')){
+   a.onclick=()=>{
+    const initial=a.href
+    a.href=telegramText23(makeText()||'')
+    setTimeout(()=>{a.href=initial},0)
+   }
+  }
  }
 }
 function draftPreview(text){
- const brandDraft=!!modal.querySelector('.summary22')
  stack(()=>{
-  show('Отправить заявку',(brandDraft?'<p>Проверьте текст заявки. В Max выберите получателя.</p>':'<p>Откройте Telegram или Max и вставьте заявку в чат менеджеру.</p>')+'<textarea class="draft" rows="5" aria-label="Текст заявки">'+safe(text)+'</textarea>'+messageLinks()+B('draft','Скопировать заявку '+I('copy'),'textLink full'))
-  if(brandDraft){ for(const a of $$('.sheet .channel'))linkDraft22(a,()=>$('.draft').value) }else for(const link of $$('.sheet .channel'))link.onclick=()=>{navigator.clipboard?.writeText($('.draft').value).catch(()=>$('.draft').select())}
+  show('Отправить заявку','<textarea class="draft" rows="5" aria-label="Текст заявки">'+safe(text)+'</textarea>'+messageLinks()+B('draft','Скопировать заявку '+I('copy'),'textLink full'))
+  connectChat($('.sheet'),()=>$('.draft').value)
  })
 }
+
 function wireForm(form,info){
  const el=form.elements
  const create=(discount)=>{
-  const phone=el.phone.value.trim(),person=el.client.value.trim(),event=el.event.value.trim()
+  const phone=el.phone.value.trim(),person=el.client.value.trim(),event=''
   const hasData=!!(phone||person||event)
   if(phone){
    const num=phone.replace(/\D/g,'')
@@ -126,25 +136,8 @@ function wireForm(form,info){
  }
  el.phone.oninput=()=>el.phone.setCustomValidity('')
  form.onsubmit=e=>{e.preventDefault();const txt=create(true);if(txt)draftPreview(txt)}
- if(form.closest('.brandLead22')){
-   for(const a of form.querySelectorAll('.channel'))linkDraft22(a,()=>create(false))
- }else connectChat(form,()=>create(false))
-}
-function linkForMessage22(el,text){
- const url=new URL(el.classList.contains('telegram')?contact.tg:'https://max.ru/:share')
- if(url.hostname==='telegram.me')url.hostname='t.me'
- url.searchParams.set('text',text)
- return url.href
-}
-function linkDraft22(el,makeText){
- el.onclick=e=>{
-  const text=makeText()
-  if(!text){e.preventDefault();return}
-  const href=linkForMessage22(el,text)
-  el.href=href
-  // Do not retain client-entered information in the page history or markup.
-  setTimeout(()=>{if(el.href===href)el.href=linkForMessage22(el,el.dataset.baseText||'')},0)
- }
+ connectChat(form,()=>create(false))
+  if(form.closest('.brandLead22'))form.querySelector('.telegram').href=telegramText23(create(false))
 }
 function quoteImage22(){
  const sku=document.querySelector('.seatDetail')?.dataset.key
@@ -167,26 +160,15 @@ function openBranded22(note){
  const name=sku?db[sku][0]:d?.name||'Брендинг'
  let brief=note.replace(/^(Прошу рассчитать оформление\.|С брендингом:)\s*/i,'').replace(/^С брендингом:\s*/i,'')
  const request='Прошу рассчитать стоимость аренды и нанесения логотипа.\n'+brief
- const message='Здравствуйте! '+request
  stack(()=>{
    show('Рассчитать с брендингом','<div class="summary22">'+(mini?'<img alt="'+safe(name)+'" src="'+safe(mini)+'">':'')+'<p class="orderContext">'+safe(brief.replace(/https?:\/\/\S+/g,'').trim())+'</p></div><p class="callback22">Оставьте телефон. Ответим в течение <b>15 минут</b>.</p>'+quickForm(),true)
    modal.classList.add('orderOpen','leadModal20','brandLead22')
    const form=$('dialog .quickForm')
    const row=form.querySelector('.orderButtons')
    row.insertAdjacentHTML('beforebegin','<p class="instead22">Или напишите нам в Telegram или Max</p>')
-   form.insertAdjacentHTML('beforeend','<p class="chooseMax22">В Max выберите получателя или <a target="_blank" rel="noopener noreferrer" href="'+safe(contact.max)+'">откройте чат менеджера</a>.</p>')
    wireForm(form,()=>request)
-   for(const a of form.querySelectorAll('.channel')){
-     a.dataset.baseText=message
-     a.href=linkForMessage22(a,message)
-   }
-   form.querySelector('.chooseMax22 a').onclick=async e=>{
-     if(!navigator.clipboard){e.preventDefault();draftPreview(message);return}
-     try{await navigator.clipboard.writeText(message);notify('Текст скопирован. Вставьте его в чат.')}catch{draftPreview(message)}
-   }
  })
 }
-
 
 function openLead20(note){stack(()=>contactPanel(note))}
 function contactPanel(note){
@@ -270,17 +252,25 @@ if($('#packFinder')){
   editorMode(key)
  }
  let filtered=[],end=0
+ let direction23=['desc','-1','high'].includes(urlParams.get('sort'))?'desc':'asc'
+ const sorts23=$$('[data-sort23]')
+ for(const button of sorts23)button.addEventListener('click',()=>{
+  if(direction23===button.dataset.sort23)return
+  direction23=button.dataset.sort23
+  refreshFinder()
+ })
  function drawPage(limit=9){
   const next=filtered.slice(end,end+limit)
   grid.insertAdjacentHTML('beforeend',next.map(finderCard20).join(''))
   end+=next.length
   more.hidden=end>=filtered.length
-  more.innerHTML='Показать ещё '+Math.min(filtered.length-end,9)+' '+I('down')
+  more.innerHTML='Показать ещё '+I('down')
   sync()
  }
  function refreshFinder(){
   const url=new URL(location.href),data={},brief=[]
-  url.searchParams.delete('sort')
+  if(direction23==='desc'||url.searchParams.has('sort'))url.searchParams.set('sort',direction23)
+  for(const button of sorts23)button.setAttribute('aria-pressed',String(button.dataset.sort23===direction23))
   for(const [key,label] of finderGroups){
    const select=selectField(key),custom=select.value==='custom'
    const value=data[key]=custom?digits(editor(key).value):select.value
@@ -303,6 +293,7 @@ if($('#packFinder')){
    const p=packs[i]
    return (!povod||p[8]===povod||occasion22.get(i)===povod)&&p[2]>=minGuests&&p[2]<=(maxGuests||Infinity)&&p[6]>=minPrice&&p[6]<=(maxPrice||Infinity)&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
   })
+  if(direction23==='desc')filtered.sort((a,b)=>packs[b][6]-packs[a][6]||a-b)
   $('#matches').textContent=packCount20(filtered.length)
   grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div></div>'
   end=0;drawPage();showAllControl()
@@ -335,13 +326,14 @@ if($('#packFinder')){
  all.type='button';all.id='showAll22';all.className='btn'
  more.after(all)
  function showAllControl(){
-  all.hidden=filtered.length-end<=9
-  all.textContent='Показать все '+packCount20(filtered.length)
+  all.hidden=end>=filtered.length
+  more.hidden=filtered.length-end<=9
+  all.textContent=(filtered.length%10===1&&filtered.length%100!==11?'Показать ':'Показать все ')+packCount20(filtered.length)
  }
  all.onclick=()=>{drawPage(filtered.length);showAllControl()}
  more.onclick=()=>{drawPage();showAllControl()}
  if(finderGroups.some(([key])=>selectField(key).value)||urlParams.has('sort'))refreshFinder()
- else{filtered=setChoices;end=firstSets.length;$('#matches').textContent=packCount20(filtered.length);showAllControl();more.innerHTML='Показать ещё 9 '+I('down')}
+ else{filtered=setChoices;end=firstSets.length;$('#matches').textContent=packCount20(filtered.length);showAllControl();more.innerHTML='Показать ещё '+I('down')}
 }
 
 ;(()=>{
@@ -376,7 +368,7 @@ if($('#packFinder')){
    tab.setAttribute('aria-pressed',String(active))
   }
   show.hidden=count<=limit
-  show.textContent='Показать ещё '+Math.min(16,Math.max(0,count-limit))
+  show.textContent='Показать ещё'
   none.hidden=!!count
   $('#num17').textContent=count;$('#num17').hidden=facet==='0'&&!text
   if(save){
@@ -684,7 +676,7 @@ if($('#packFinder')){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v21/brand.js?v=22',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=23',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)
@@ -962,7 +954,7 @@ document.addEventListener('click',e=>{
  if(!btn)return
  const controls=btn.parentElement,grid=controls.previousElementSibling
  const ids=controls.dataset.next?controls.dataset.next.split(',').map(Number):[]
- const add=ids.splice(0,btn.classList.contains('every22')?ids.length:6)
+ const add=ids.splice(0,6)
  let from=grid.children.length
  if(grid.id==='kits'){
   if(!grid.classList.contains('grid22')){
@@ -975,16 +967,106 @@ document.addEventListener('click',e=>{
   grid.scrollLeft=0
  }
  grid.insertAdjacentHTML('beforeend',add.map(i=>relatedCard22(i,controls.dataset.key)).join(''))
- if(!ids.length)controls.remove()
- else{
-  controls.dataset.next=ids.join(',')
-  controls.querySelector('.grow22').innerHTML='Показать ещё '+packCount20(Math.min(ids.length,6))+' '+I('down')
-  if(ids.length<=6)controls.querySelector('.every22')?.remove()
- }
+ controls.dataset.next=ids.join(',')
+ if(!ids.length)btn.remove()
  if(grid.id==='kits')updateArrows()
+ sync()
  const added=grid.children[from]
  if(added){
   added.querySelector('a')?.focus({preventScroll:true})
   added.scrollIntoView({block:'start',behavior:'instant'})
  }
 })
+
+;(()=>{
+ const form=document.querySelector('#shipForm23')
+ if(!form)return
+ const find=id=>document.getElementById(id+'23')
+ const city=find('city'),away=find('away'),addr=find('addr'),km=find('km'),vehicle=find('vehicle'),map=find('map'),mark=find('mark'),hint=find('hint'),math=find('math'),sum=find('sum')
+ const pts=find('ring').getAttribute('points').split(' ').map(p=>p.split(',').map(Number))
+ const outside=form.querySelector('.dist23')
+ const towns=[...find('townList').options]
+ const guide=document.querySelector('.guide20')
+ let ticking=false
+ function avoid(){
+  if(!guide||ticking)return
+  ticking=true
+  requestAnimationFrame(()=>{
+   ticking=false
+   const f=form.getBoundingClientRect(),g=guide.getBoundingClientRect()
+   guide.classList.toggle('overForm23',f.right>g.left&&f.top<g.bottom&&f.bottom>g.top)
+  })
+ }
+ window.addEventListener('scroll',avoid,{passive:true})
+ window.addEventListener('resize',avoid)
+ if('ResizeObserver' in window)new ResizeObserver(avoid).observe(form)
+ avoid()
+ let far=false,estimated=false
+ function render(){
+  const [base,rate]=vehicle.value.split(',').map(Number),distance=far?Number(km.value):0
+  let amount=price(base+rate*distance),details=far?price(base)+' + '+distance+' км × '+price(rate)+'/км':'По Москве в пределах МКАД'
+  if(far&&(!km.value||!km.validity.valid)){amount='Укажите км';details=price(base)+' + '+price(rate)+' за км за МКАД'}
+  else if(total()>=350000){amount='Бесплатно';details='В корзине от 350 000 ₽. Условия выезда уточнит менеджер.'}
+  else if(distance>200){amount='По запросу';details='Для маршрутов дальше 200 км нужен отдельный расчёт.'}
+  sum.textContent=amount
+  math.textContent=details
+ }
+ function zone(isFar){
+  far=isFar
+  city.setAttribute('aria-pressed',String(!far))
+  away.setAttribute('aria-pressed',String(far))
+  form.closest('.ship23').classList.toggle('outside23',far)
+  outside.hidden=km.disabled=!far
+  km.required=far
+  render()
+ }
+ function manual(isFar){
+  mark.style.display='none'
+  hint.textContent='Укажите адрес для менеджера. Зону можно выбрать на карте.'
+  if(estimated)km.value=''
+  estimated=false
+  zone(isFar)
+  if(isFar)km.focus({preventScroll:true})
+ }
+ function locate(x,y){
+  let inside=false,best=Infinity
+  for(let n=1;n<pts.length;n++){
+   const [a,b]=pts[n-1],[c,d]=pts[n],dx=c-a,dy=d-b
+   if((b>y)!==(d>y)&&x<a+dx*(y-b)/dy)inside=!inside
+   const t=Math.max(0,Math.min(1,((x-a)*dx+(y-b)*dy)/(dx*dx+dy*dy||1)))
+   best=Math.min(best,Math.hypot(x-a-dx*t,y-b-dy*t))
+  }
+  mark.setAttribute('transform','translate('+x+' '+(x===320&&y===265?255:y)+')')
+  mark.style.display=''
+  km.value=inside?'':String(Math.max(1,Math.round(best/11.4)))
+  estimated=!inside
+  hint.textContent=inside?'Точка в пределах МКАД. Улицу и дом укажите для менеджера.':'На карте расстояние по прямой. Ниже можно указать пробег по дороге.'
+  zone(!inside)
+ }
+ city.onclick=()=>manual(false)
+ away.onclick=()=>manual(true)
+ map.addEventListener('click',e=>{
+  const town=towns.find(o=>o.value===e.target.textContent&&e.target.closest('.town23'))
+  if(!addr.value.trim()||towns.some(o=>o.value.toLowerCase()===addr.value.trim().toLowerCase()))addr.value=town?.value||''
+  if(town){locate(...town.dataset.p.split(',').map(Number));return}
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(map.getScreenCTM().inverse())
+  locate(p.x,p.y)
+ })
+ addr.addEventListener('input',()=>{
+  const text=addr.value.trim().toLowerCase().replace(/^г\.?\s+/,'')
+  const town=towns.find(o=>o.value.toLowerCase()===text)
+  if(town)locate(...town.dataset.p.split(',').map(Number))
+  else hint.textContent=estimated?'Расстояние по прямой. Уточните километры по дороге.':'Зону и расстояние задайте вручную или отметьте точку на карте.'
+ })
+ km.addEventListener('input',()=>{estimated=false;hint.textContent='Используем введённое расстояние по дороге.';render()})
+ vehicle.onchange=render
+ form.addEventListener('submit',e=>{
+  e.preventDefault()
+  render()
+  const note=['Уточните, пожалуйста, стоимость доставки.',addr.value.trim()?'Площадка: '+addr.value.trim():'',far?'За МКАД, '+km.value+' км'+(estimated?' по прямой.':'.'):'В пределах МКАД.', 'Машина: '+vehicle.selectedOptions[0].textContent+'.','Предварительный расчёт: '+sum.textContent+'.',cart.length?orderText().replace(/^Здравствуйте! */,''):''].filter(Boolean).join('\n')
+  openLead20(note)
+ })
+ document.querySelector('dialog')?.addEventListener('close',render)
+ window.addEventListener('pageshow',render)
+ render()
+})()

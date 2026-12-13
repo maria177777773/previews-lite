@@ -91,7 +91,7 @@ function catalog(c=-1,faves=false,focus=false,replace=false){
  let hits=!faves&&selCat===-1&&query.trim()?packs.map((v,i)=>[i,v]).filter(([i,v])=>matches(query,v[0]+' '+v[1])).slice(0,5):[]
  $('#found').innerHTML=(hits.length?'<div class="matchpacks">'+hits.map(([i,v])=>B('pack:'+i,safe(v[0])+' · '+price(v[6])+' '+I('next'))).join('')+'</div>':'')+word(ids.length,'позиция','позиции','позиций')
  $('#results').innerHTML=ids.slice(0,maxRows).map(k=>product(k)).join('')||'<div class="empty">'+(faves&&!fav.size?'Нажмите сердечко на товаре, и он появится здесь.':'Подходящих позиций нет. Попробуйте другое название или раздел.')+B('all','Весь каталог','soft')+'</div>'
- $('#more').innerHTML=ids.length>maxRows?'<button class="soft full">Показать ещё · '+(ids.length-maxRows)+'</button>':''
+ $('#more').innerHTML=ids.length>maxRows?'<button class="soft full">Показать ещё</button>':''
  if($('#more button'))$('#more button').onclick=()=>{maxRows+=20;refresh()}
  sync()
  }
@@ -123,11 +123,11 @@ function renderPacks(slug,guests='',scroll=false){
  $('#sets .batch22')?.remove()
  $('#kits').classList.remove('grid22')
  const options=slug==='pick'&&!guests?start22:ids
- const shown=slug==='any'?6:ids.length
+ const shown=Math.min(6,ids.length)
  $('#kits').innerHTML=ids.length?ids.slice(0,shown).map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('toOrder','Заказать подбор','btn ink')+'</div>'
- $('#kits').insertAdjacentHTML('afterend',batch22(options,'',shown,slug!=='pick'&&slug!=='any'))
+ $('#kits').insertAdjacentHTML('afterend',batch22(options,'',shown,ids.length>3))
  $('#pickInfo').hidden=!hints.length
- if(hints.length)$('#pickInfo').innerHTML=(genitive[slug]?L(occHref(slug),'Открыть страницу события '+I('out'),'eventMore'):'')+safe(hints.filter(Boolean).join(' · '))+' '+B('reason:pick','Показать все подборки','reset')
+ if(hints.length)$('#pickInfo').innerHTML=(genitive[slug]?L(occHref(slug),'Открыть страницу события '+I('out'),'eventMore'):'')+safe(hints.filter(Boolean).join(' · '))+' '+B('reason:pick','Сбросить выбор','reset')
  $('#kits').scrollLeft=0;updateArrows()
  if(scroll)$('#sets').scrollIntoView()
 }
@@ -181,7 +181,7 @@ async function clipboard(text){
  catch{stack(()=>{show('Скопируйте текст','<textarea rows="7">'+safe(text)+'</textarea>'+chatlinks());$('dialog textarea').select()});return false}
 }
 function about(){
- show('Прокат Столица','<p>Сдаём оборудование для мероприятий в Москве и области. На складе и у партнёров оборудование для частных и корпоративных событий. Работаем по договору, принимаем оплату по счёту.</p><div class="person">'+pic('../assets/manager.webp','Ирек Мансуров')+'<div><h3>Ирек Мансуров</h3><p>Руководитель компании. Больше 15 лет организует мероприятия. По вопросам качества можно написать ему напрямую.</p>'+chatlinks()+'</div></div>'+B('how','Как заказать '+I('arrow'),'btn ink full'))
+ show('Прокат Столица','<p>Сдаём оборудование для мероприятий в Москве и области. Работаем по договору, принимаем оплату по счёту.</p>'+companyContacts()+chatlinks()+L('usloviya/#delivery','Рассчитать доставку '+I('arrow'),'btn ink full'))
 }
 function how(){
  show('Как заказать','<ol class="steps">'+['Добавьте готовый набор или отдельные позиции в корзину.','Сообщите дату менеджеру и отправьте запрос в Telegram или Max. Менеджер проверит наличие и рассчитает доставку.','Согласуйте расчёт, подпишите договор и оплатите счёт.','Мы привезём и установим оборудование, а после праздника заберём его.'].map(s=>'<li>'+s+'</li>').join('')+'</ol>'+B(cart.length?'cart':'picker',cart.length?'К корзине':'Подобрать набор','btn ink full'))

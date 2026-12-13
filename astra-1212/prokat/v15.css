@@ -1598,6 +1598,87 @@ body .quickPlan22 p{margin:12px 0;max-width:70ch;font:inherit}
 body .quickPlan22 .textLink{display:inline-flex;align-items:center;min-height:44px;font-size:inherit}
 @media(max-width:700px){body .diagrams22 .two22,body .quickPlan22>div{grid-template-columns:100%;gap:16px}body .diagrams22 .tentTile21>span:first-of-type{font-size:19px}body .quickPlan22 svg.plan21{max-width:240px}}
 
+/* Наборы: порядок цен, догрузка, переходы к каталогу */
+.finder .findCount{align-items:center;margin-bottom:24px;row-gap:14px}
+.finder .resultInfo23{display:flex;align-items:center;gap:6px 24px;flex-wrap:wrap}
+.finder #eventPath:empty{display:none}
+.sortPacks23{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:#edf2f4;border-radius:16px}
+.sortPacks23 button{display:inline-flex;justify-content:center;align-items:center;text-align:center;background:transparent;min-height:46px;color:#364250;border-radius:12px;padding:8px 18px;font:530 17px/1.2 var(--face)}
+.sortPacks23 button:hover{background:#d8e7ea}
+.sortPacks23 button[aria-pressed=true]{background:var(--ink);color:white}
+.sortPacks23 button:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+.finderMore button[hidden]{display:none!important}
+.batch22,.browseAll22{align-items:center;gap:12px 30px}
+.batch22 .packLink23,.browseAll22 .packLink23{background:none;color:#006c67;font:530 17px var(--face);min-height:50px;padding:8px 0;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.batch22 .packLink23:hover,.browseAll22 .packLink23:hover{background:none;text-decoration:underline}
+.packLink23 svg{width:20px;flex:none}
+#packs15{scroll-margin-top:114px}
+@media(max-width:720px){
+ .sortPacks23{width:100%}
+ .sortPacks23 button{font-size:clamp(15px,4.2vw,16px);padding-inline:4px;min-height:50px}
+ .finder .findCount{margin-bottom:20px}
+ .finderMore button:not([hidden]){width:100%;margin-top:0!important;min-width:0}
+ .finderMore:has(button:not([hidden])){margin-top:24px;gap:12px}
+ .batch22{row-gap:4px}
+}
+
+.ship23{margin-top:30px;display:grid;grid-template-columns:1.04fr 1fr;border:1px solid var(--rule);border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 10px 38px #19192708}
+.geo23{display:grid;align-content:center;position:relative;background:#edf5f2;overflow:hidden;isolation:isolate}
+.geo23:before{content:'';display:block;padding-top:95%}
+#map23{position:absolute;inset:0;background:url(media/v23/moskva.svg) center/100% auto no-repeat;width:100%;height:100%;stroke:none;cursor:crosshair;font:530 22px var(--face);fill:var(--ink);overflow:hidden}
+#map23 .town23{text-anchor:middle;paint-order:stroke;stroke:#ffffffef;stroke-width:5px;fill:#3f4a54}
+#map23 .capital{fill:#153032;font-size:34px;font-weight:650;letter-spacing:-.03em}
+#map23 .district{font-size:18px;fill:#506563}
+#ring23{fill:#00a39624;stroke:#007b73;stroke-width:4}
+#outer23{fill:transparent}
+.outside23 #ring23{fill:transparent}
+.outside23 #outer23{fill:#00a39625}
+.geoHint23,.source23{position:absolute;background:#fff;color:var(--ink);border-radius:20px;padding:8px 14px;left:18px;top:12px;font:550 15px var(--body);box-shadow:0 2px 6px #0000000c}
+.source23{font-size:14px;top:auto;bottom:8px;left:auto;right:10px;padding:4px 9px;border-radius:8px}
+#shipForm23{display:grid;gap:16px;align-content:center;padding:clamp(23px,3vw,46px);min-width:0}
+#shipForm23 h2{font-size:clamp(28px,2.4vw,36px);margin-bottom:4px}
+#shipForm23 label{display:grid;gap:7px;font:550 17px/1.3 var(--face);min-width:0}
+#shipForm23 input,#shipForm23 select{font:600 17px var(--body);background:white;min-height:48px}
+.mode23{display:grid;grid-template-columns:1fr 1fr;background:#f2f4f6;padding:4px;border-radius:15px;gap:4px}
+.mode23 button{min-height:46px;text-align:center;border-radius:11px;font:540 16px/1.15 var(--face);padding:4px 6px}
+.mode23 button[aria-pressed=true]{background:var(--teal);color:white}
+.dist23{display:grid;grid-template-columns:1fr 104px;gap:8px;align-items:center}
+#hint23,.note23{font:600 15px/1.4 var(--body);color:#545464}
+#hint23{margin-top:-9px}
+.fare23{padding:18px 20px;background:#e8f8f6;border-radius:17px}
+.fare23>div{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:540 17px/1.2 var(--face)}
+#sum23{font:620 clamp(23px,2vw,30px)/1.16 var(--face);color:#00665f}
+#math23{font:620 16px/1.4 var(--body);margin-top:6px;color:#395757}
+.routeContacts23{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:24px;padding:32px;background:#f4f8f8;border-radius:22px}
+.routeContacts23 .channels,.routeContacts23 .footDirect{margin:0}
+.routeContacts23 .channels{display:flex;flex-wrap:wrap;gap:12px}
+.routeContacts23 .footDirect{display:grid;gap:8px}
+@media(min-width:881px) and (max-width:1160px){.ship23{grid-template-columns:1fr 1.15fr}}
+@media(max-width:880px){
+ .ship23{grid-template-columns:100%;border-radius:20px;margin-top:18px}
+ .geo23{display:block;min-height:330px}
+ .geo23:before{padding-top:96%}
+ #shipForm23{padding:20px;gap:14px}
+ .geoHint23{font-size:13px;left:8px;top:8px;padding:4px 10px}
+ .source23{bottom:4px;right:5px}
+ .routeContacts23{padding:22px;gap:18px}
+}
+@media(max-width:540px){
+ #map23{font-size:24px}
+ #map23 .district{display:none}
+ .mode23 button{font-size:15px}
+ #shipForm23 label{font-size:16px}
+ .fare23{padding:16px}
+ .source23{font-size:14px;padding:2px 5px}
+ #shipForm23{padding:18px 15px}
+}
+
+.guide20.overForm23 .open20[aria-expanded="false"]{visibility:hidden;pointer-events:none}
+#map23 .town23 text{cursor:pointer}
+#map23 .town23 text:hover{fill:#00655f}
+.geoHint23,#mark23{pointer-events:none}
+
+
 /* Верхний поиск, общая геометрия для двух состояний */
 html:not([data-search="plain"])[data-layout="2"] .find18 #mainSearch:not(:focus-within){box-shadow:0 0 0 2px #138e86,0 5px 13px #006a6710}
 html[data-layout="2"] .find18 #mainSearch:focus-within{outline:3px solid #007972;outline-offset:1px}
@@ -1637,8 +1718,6 @@ dialog.brandLead22 .summary22 img{width:174px;height:130px;flex-shrink:0;object-
 dialog.brandLead22 .summary22 .orderContext{font:500 18px/1.45 var(--body);margin:0;padding:0;border:none;background:none;overflow-wrap:anywhere;white-space:pre-line}
 dialog.brandLead22 .callback22{font-size:19px;line-height:1.38;margin:21px 0 15px}
 dialog.brandLead22 .instead22{margin:4px 0 -6px;font-size:18px;font-weight:530}
-dialog.brandLead22 .chooseMax22{margin:0;font-size:15px;line-height:1.3;color:#465258}
-dialog.brandLead22 .chooseMax22 a{font-weight:520;color:#006863;text-decoration:underline;text-underline-offset:3px}
 dialog.brandLead22 .brief19{padding:22px 26px;gap:13px}
 dialog.brandLead22 .brief19>button.btn{min-height:54px}
 dialog.brandLead22 .brief19 .orderButtons .channel{min-height:54px}
