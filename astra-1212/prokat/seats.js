@@ -62,7 +62,7 @@ if($('.seatDetail')){
   const k=stage.dataset.key
   const valid=qty.validity.valid, count=Number(qty.value)
   sum.textContent=valid?price(count*db[k][1]):''
-  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+' шт. от '+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
+  $('#quoteText').textContent=db[k][0]+(valid?' · '+count+(db[k][2]===15?' чел. от ':' шт. от ')+price(count*db[k][1])+' за '+db[k][4]+extra18(k):'')
   $$('[data-act^="batch:"]').forEach(b=>b.classList.toggle('chosen',b.dataset.act==='batch:'+qty.value))
  }
  qty.oninput=recalc

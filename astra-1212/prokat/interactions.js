@@ -70,7 +70,7 @@ function kit(i){
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
  const photo='<div class="scene popScene">'+pic(url,n,'',false)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div>'
  const actions='<div class="kitRequest"><h3>Заказать набор</h3>'+quickForm()+'</div>'
- show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в смете. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В смету','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
+ show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в корзине. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В корзину','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
  modal.classList.add('kitOpen')
  wireForm($('dialog .quickForm'),()=>kitText(i))
 }
@@ -82,10 +82,12 @@ function pageOrder(){
  const k=$('.seatDetail')?.dataset.key
  if(k){
   const count=Number($('#units').value)
-  return [db[k][0]+extra18(k)+', '+count+' шт. за '+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
+  return [db[k][0]+extra18(k)+', '+count+(db[k][2]===15?' чел. за ':' шт. за ')+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
  }
  const event=$('[data-event]')?.dataset.event||mode
  const what=occName(event)||$('main[data-topic]')?.dataset.topic
+ const branded=tender18(),own=new URLSearchParams(location.search).get('sku')
+ if(branded&&document.getElementById('puff'))return ['Прошу рассчитать оформление.',branded,own&&Object.hasOwn(db,own)&&window.getPuffDesign?.().id===model19(own)?new URL(itemHref(own),document.baseURI).href:''].filter(Boolean).join('\n')
  return [what?'Интересует '+what+'.':'Подберите оборудование для мероприятия.',tender18(),cart.length?orderText().replace('Здравствуйте! ',''):'',location.href.split('?')[0]].filter(Boolean).join('\n')
 }
 function connectChat(root,makeText){
@@ -114,7 +116,7 @@ function wireForm(form,info){
   }
   if(discount&&!form.reportValidity()||hasData&&(!el.consent.reportValidity()||phone&&!el.phone.reportValidity()))return ''
   if(!modal.open&&$('#units')&&!$('#units').reportValidity())return ''
-  return ['Здравствуйте!'+(person?' Меня зовут '+person+'.':''),info(),event?'Событие: '+event:'',phone?'Телефон: '+phone:'',discount?'Хочу получить скидку 5% за заявку и звонок менеджера.':''].filter(Boolean).join('\n')
+  return ['Здравствуйте!'+(person?' Меня зовут '+person+'.':''),info(),event?'Событие: '+event:'',phone?'Телефон: '+phone:'',discount?'Хочу получить скидку 5% на заказ через форму.':''].filter(Boolean).join('\n')
  }
  el.phone.oninput=()=>el.phone.setCustomValidity('')
  form.onsubmit=e=>{e.preventDefault();const txt=create(true);if(txt)draftPreview(txt)}
@@ -403,7 +405,7 @@ if($('#packFinder')){
  const variant=new URLSearchParams(location.search).get('layout')
  if(/^[1-6]$/.test(variant)){
    document.documentElement.dataset.layout=variant
-   document.getElementById('order')?.setAttribute('data-form18',variant)
+
  }
  const input=document.getElementById('mainQuery')
  if(!input)return
@@ -443,7 +445,7 @@ if($('#packFinder')){
    toggle(active)
    const r=cart.find(x=>x.id===k)
    if(r){r.brand=active;save('prokat-smeta',cart)}
-   if(ph18[k][3]!=='other')document.querySelector('[data-act="frame:'+(active?'1':'0')+'"]')?.click()
+   if(['stoyki','shatry','puff'].includes(ph18[k][3]))document.querySelector('[data-act="frame:'+(active?'1':'0')+'"]')?.click()
   })
  }
  const update=()=>{
@@ -461,7 +463,7 @@ if($('#packFinder')){
 ;(()=>{
  for(const link of document.querySelectorAll('a[href*="#"]')){
    const dest=new URL(link.href)
-   if(dest.origin===location.origin&&dest.pathname===location.pathname&&dest.hash&&location.search) {
+   if(dest.origin===location.origin&&dest.pathname===location.pathname&&dest.hash&&!dest.search&&location.search) {
      dest.search=location.search
      link.href=dest.href
    }
@@ -469,19 +471,67 @@ if($('#packFinder')){
 })()
 
 ;;(()=>{
- const hero=document.querySelector('.hero15.brending .heroPhoto,.brandPage18 .chairArt:has(img[src$="race.webp"])')
+ const hero=document.querySelector('.hero15.brending .heroPhoto, .brandPage18 .chairArt')
  if(!hero)return
  const photo=hero.querySelector('img')
- const variants=[['Фестиваль','event','Оформление фестиваля «Сцена», визуализация шатра, стойки и пуфов'],['Забег','race','Зона выдачи стартовых номеров, визуализация стойки и тента']]
+  const addSpots19=key=>{
+  hero.querySelectorAll('.spot').forEach(el=>el.remove())
+  const entries={
+   event:[[61,27,'Шатёр Пагода','pagoda'],[78,76,'Промостойка','counter'],[31,85,'Пуф','puff']],
+   race:[[59,21,'Шатёр с логотипом','tent'],[78,67,'Промостойка','counter'],[60,84,'Пуф','puff']],
+   desk:[[53,69,'Промостойка','counter'],[47,34,'Оформление стенда','wall']]
+  }
+  hero.insertAdjacentHTML('beforeend',entries[key].map(([x,y,name,id])=>spot(x,y,name,id==='wall'?'Уточнить стоимость':'Примерить в 3D','try19:'+id)).join(''))
+ }
+ hero.classList.add('brandCover19')
+ hero.addEventListener('click',e=>{
+  const btn=e.target.closest('.spot')
+  if(!btn)return
+  const id=btn.dataset.act.split(':')[1]
+  if(id==='wall'){
+    const field=document.querySelector('#order [name="event"]')
+    if(!field.value)field.value='Оформление стенда'
+    document.getElementById('order').scrollIntoView({block:'center'})
+    return
+  }
+  window.selectBrandItem?.(id)
+  document.getElementById('puff3d').scrollIntoView({block:'start'})
+ })
+ if(!/\/(event|race)\.webp$/.test(photo.src)){addSpots19('desk');return}
+
+ const variants=[['Фестиваль','event','Оформление фестиваля «Сцена», пример оформления шатра, стойки и пуфов'],['Забег','race','Зона выдачи стартовых номеров, пример оформления стойки и тента']]
  const row=document.createElement('div')
  row.className='moods18';row.setAttribute('role','group');row.setAttribute('aria-label','Идеи оформления')
  const pick=i=>{
    const [,src,alt]=variants[i]
-   photo.src='media/v18/'+src+'.webp';photo.alt=alt
+   addSpots19(src);photo.src='media/v18/'+src+'.webp';photo.alt=alt
    Array.from(row.children).forEach((el,j)=>el.setAttribute('aria-pressed',String(j===i)))
  }
  variants.forEach(([label],i)=>{
   let b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>pick(i);row.append(b)
  })
  hero.append(row);pick(photo.src.endsWith('race.webp')?1:0)
+})()
+
+;(()=>{
+ const qty=$('#units'),sku=$('.seatDetail')?.dataset.key,link=$('.designLink19')
+ if(qty&&link&&model19(sku)){
+   const syncLink=()=>{
+    const url=new URL(link.href)
+    url.searchParams.set('qty',qty.validity.valid?qty.value:'1')
+    link.href=url.href
+   }
+   qty.addEventListener('input',syncLink)
+   document.addEventListener('click',e=>{if(e.target.closest('.checkout19 button'))syncLink()})
+   syncLink()
+ }
+ const designer=$('#puff')
+ if(!designer)return
+ const orderLink=$('#puffOrder')
+ orderLink.href=location.pathname+location.search+'#order'
+ const note=$('#quoteText')
+ const refresh=()=>{const t=tender18();note.textContent=t;note.hidden=!t}
+ window.addEventListener('load',refresh,{once:true})
+ document.addEventListener('puffchange',refresh)
+ orderLink.addEventListener('click',refresh)
 })()

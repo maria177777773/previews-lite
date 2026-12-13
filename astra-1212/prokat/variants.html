@@ -30,13 +30,13 @@ iframe{width:100%;height:100%;border:0;background:#fff}main{overflow:hidden;posi
 <main><iframe title="Прокат Столица" id="demo"></iframe></main>
 <script>
 const $=q=>document.querySelector(q),frame=$('#demo'),query=new URLSearchParams(location.search)
-const titles={hero:['Поиск под баннером','Поиск внутри баннера','Поиск с заголовком','На краю баннера','С кнопкой каталога','С примерами запросов'],form:['Голубой купон','Две строки','Чаты над полями','Купон под заголовком','Тёмный купон','Без цветной подложки']}
+const titles={hero:['Поиск под баннером','Поиск внутри баннера','Поиск с заголовком','На краю баннера','С кнопкой каталога','С примерами запросов'],form:['Связь с менеджером и скидка 5%']}
 let area=location.hash==='#order'||query.get('area')==='form'?'form':'hero'
 let hidden={hero:[],form:[]}
-try{hidden=JSON.parse(localStorage.getItem('prokat-hidden-18'))||hidden}catch{}
+try{hidden=JSON.parse(localStorage.getItem('prokat-hidden-19'))||hidden}catch{}
 const choice={}
 for(const key of ['hero','form']){
- const n=Number(query.get(key)||query.get('layout'))
+ const n=key==='form'?1:Number(query.get(key)||query.get('layout')||2)
  if(Number.isInteger(n)&&n>=1&&n<=6)hidden[key]=hidden[key].filter(x=>x!==n)
  choice[key]=Number.isInteger(n)&&n>=1&&n<=6?n:next(key)
 }
@@ -45,9 +45,9 @@ function draw(){
  const n=choice[area]
  for(const b of document.querySelectorAll('[data-area]'))b.setAttribute('aria-pressed',String(area===b.dataset.area))
  $('#description').textContent=titles[area][n-1]
- $('#numbers').innerHTML=titles[area].map((label,i)=>hidden[area].includes(i+1)?'':'<span><button aria-pressed="'+(i+1===n)+'" data-pick="'+(i+1)+'" title="'+label+'">В'+(i+1)+'</button>'+(hidden[area].length<5?'<button data-hide="'+(i+1)+'" aria-label="Убрать вариант '+(i+1)+'">×</button>':'')+'</span>').join('')
+ $('#numbers').innerHTML=area==='form'?'':titles[area].map((label,i)=>hidden[area].includes(i+1)?'':'<span><button aria-pressed="'+(i+1===n)+'" data-pick="'+(i+1)+'" title="'+label+'">В'+(i+1)+'</button>'+(hidden[area].length<5?'<button data-hide="'+(i+1)+'" aria-label="Убрать вариант '+(i+1)+'">×</button>':'')+'</span>').join('')
  $('#restore').hidden=!hidden[area].length
- try{localStorage.setItem('prokat-hidden-18',JSON.stringify(hidden))}catch{}
+ try{localStorage.setItem('prokat-hidden-19',JSON.stringify(hidden))}catch{}
  history.replaceState(null,'','?hero='+choice.hero+'&form='+choice.form+'&area='+area)
 }
 function apply(){
@@ -71,7 +71,7 @@ document.querySelector('header').onclick=e=>{
  apply()
 }
 $('#copy').onclick=async()=>{
- const txt='Прокат Столица. Выбираю первый экран В'+choice.hero+' и форму В'+choice.form+'.'
+ const txt='Прокат Столица. Выбираю первый экран В'+choice.hero+' и новую форму.'
  try{await navigator.clipboard.writeText(txt);$('#copy').textContent='Выбор скопирован';setTimeout(()=>$('#copy').textContent='Скопировать выбор',1700)}
  catch{window.prompt('Скопируйте выбор',txt)}
 }
