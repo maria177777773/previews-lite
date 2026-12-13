@@ -27,9 +27,9 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{area=b.dataset
 function update(){
  if(!Number.isInteger(num)||num<1||num>6)num=1
  const goods=area==='goods'
- const url=(goods?'katalog/shatry/':'./')+'?v=23&'+area+'='+num+'#'+(goods?'goods17':'order')
+ const url=(goods?'katalog/shatry/':'./')+'?v=24&'+area+'='+num+'#'+(goods?'goods17':'order')
  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n?Number(b.dataset.n)===num:b.dataset.area===area)))
- history.replaceState(null,'','?v=23&area='+area+'&n='+num)
+ history.replaceState(null,'','?v=24&area='+area+'&n='+num)
  document.querySelector('#visit').href=url
  frame.onload=async()=>{
   const d=frame.contentDocument

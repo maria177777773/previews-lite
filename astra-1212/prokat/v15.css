@@ -1755,3 +1755,8 @@ dialog.brandLead22 .brief19 .orderButtons .channel{min-height:54px}
 }
 @media(max-width:375px){dialog .brief19 .orderButtons{gap:6px}dialog.orderOpen .brief19 .orderButtons .channel{font-size:14px}dialog .brief19 .channel img{width:18px;height:18px}}
 .fullKits .kit>.footline,.relatedKits.list22 .kit>.footline,#kits .kit>.footline{margin-top:auto}
+
+.checkout19 .basis24{font-size:16px;line-height:1.45;margin:12px 0 6px;color:#444d60;max-width:48em}
+.cart19 .linePrice19{white-space:normal}
+.cart19 .receipt19 .total b{max-width:64%;text-align:right}
+@media(max-width:600px){.cart19 .total{flex-wrap:wrap}.cart19 .receipt19 .total b{max-width:100%}.checkout19 .basis24{font-size:15px}}

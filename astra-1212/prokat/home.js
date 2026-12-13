@@ -2,25 +2,29 @@ document.documentElement.classList.add('app16')
 const $=q=>document.querySelector(q),$$=q=>Array.from(document.querySelectorAll(q)),modal=$('dialog'),toast=$('.toast')
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&Number(r.price)>0&&Number.isInteger(r.qty)&&r.qty>0).map(r=>studio[r.id]?{...r,name:db[r.id][0]}:r).map(cartRate21):[]}
+const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&(Number(r.price)>0||quote24(r.id))&&Number.isInteger(r.qty)&&r.qty>0).map(r=>studio[r.id]?{...r,name:db[r.id][0]}:r).map(cartRate21):[]}
 const logos=Number(new URLSearchParams(location.search).get('logo')??0)
 if(Number.isInteger(logos)&&logos>=0&&logos<=5)$$('.logo img').forEach(im=>im.src='../assets/l'+logos+'.svg')
 let cart=getcart(),fav=new Set(get('ps-heart-v5',[])),topGroup=0,mode='pick',nGuests='',listMode='top',snapshot=[],selCat=-1,query='',sort='default',sub='',maxRows=20
 let eventDate='',noteTimer,panels=[],drawing=false,photoData,orderComment=''
 const nf=n=>new Intl.PluralRules('ru').select(n)
 const word=(n,a,b,c)=>n+' '+({one:a,few:b,many:c}[nf(n)]||c)
-const total=()=>cart.reduce((s,r)=>s+r.qty*r.price,0)
+const total=()=>cart.reduce((s,r)=>s+(db[r.id]?(amountFor24(r.id,r.qty)??0):r.qty*r.price),0)
+const someQuote24=()=>cart.some(r=>quote24(r.id))
+const cartSum24=()=>someQuote24()?(total()?price(total())+' + по запросу':req24):price(total())
+const summary24=()=>someQuote24()?(total()?'Без позиций по запросу':'Итого'):'Итого от'
+
 const unit=k=>db[k]?.[4]||'по тарифу'
 const fullDate=d=>d?d.split('-').reverse().join('.'):''
 function notify(t){(modal.open?modal:document.body).append(toast);toast.textContent=t;toast.classList.add('visible');clearTimeout(noteTimer);noteTimer=setTimeout(()=>toast.classList.remove('visible'),2400)}
 function sync(){
  const n=cart.reduce((s,r)=>s+r.qty,0)
  $('.bag').classList.toggle('filled',n>0);$('.bag strong').textContent=n;$('.bag span').textContent='Корзина'
- $('.bag').setAttribute('aria-label','Корзина · '+price(total()))
+ $('.bag').setAttribute('aria-label','Корзина · '+cartSum24())
  $('.action[data-act="fav"]').classList.toggle('has',!!fav.size)
  $$('[data-act^="like:"]').forEach(b=>{let yes=fav.has(b.dataset.act.split(':')[1]);b.classList.toggle('liked',yes);b.setAttribute('aria-pressed',String(yes))})
  $$('[data-act^="add:"]').forEach(b=>{let r=cart.find(x=>x.id===b.dataset.act.split(':')[1]);b.classList.toggle('has',!!r);b.innerHTML=r?r.qty:I('add')})
- $$('.amount').forEach(el=>el.textContent=price(total()))
+ $$('.amount').forEach(el=>el.textContent=cartSum24())
 }
 function add(ids){
  for(const [key17,q] of Object.entries(ids)){
@@ -65,7 +69,7 @@ function categoryList(){
  show('Каталог проката',B('search',I('find')+'Поиск по всему каталогу','wideSearch')+'<div class="chooser">'+order.map(i=>category(i,true)).join('')+'</div>'+B('all','Смотреть все позиции '+I('arrow'),'btn ink full'),true)
 }
 const select=(id,label,arr,val)=>'<label>'+label+'<select id="'+id+'">'+arr.map(([k,t])=>'<option value="'+safe(k)+'" '+(k==val?'selected':'')+'>'+safe(t)+'</option>').join('')+'</select></label>'
-const dock=()=>'<div class="dock">'+B('cart',I('cart16')+'Корзина <span class="amount">'+price(total())+'</span>','btn ink')+'</div>'
+const dock=()=>'<div class="dock">'+B('cart',I('cart16')+'Корзина <span class="amount">'+cartSum24()+'</span>','btn ink')+'</div>'
 function catalog(c=-1,faves=false,focus=false,replace=false){
  selCat=c;query='';sort='default';sub='';maxRows=20
  let state=null
@@ -86,7 +90,7 @@ function catalog(c=-1,faves=false,focus=false,replace=false){
  <div id="found"></div><div class="grid" id="results"></div><div id="more"></div>${dock()}`,true)
  const refresh=()=>{
  state={selCat,query,sort,sub,maxRows};let ids=listIds.filter(k=>(!sub||db[k][6]===sub)&&matches(query,lookup[k]))
- if(sort!=='default')ids.sort((a,b)=>(sort==='low'?1:-1)*(db[a][1]-db[b][1]))
+ if(sort!=='default')ids.sort((a,b)=>orderCost24(db[a][1],db[b][1],sort==='low'?1:-1))
  else if(query.trim())ids.sort((a,b)=>Number(matches(query,db[b][0]))-Number(matches(query,db[a][0])))
  let hits=!faves&&selCat===-1&&query.trim()?packs.map((v,i)=>[i,v]).filter(([i,v])=>matches(query,v[0]+' '+v[1])).slice(0,5):[]
  $('#found').innerHTML=(hits.length?'<div class="matchpacks">'+hits.map(([i,v])=>B('pack:'+i,safe(v[0])+' · '+price(v[6])+' '+I('next'))).join('')+'</div>':'')+word(ids.length,'позиция','позиции','позиций')
@@ -142,11 +146,11 @@ function related(k){
 }
 function detail(k){
  const [title,p,c,src,period,spec,subcat]=db[k]
- show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">от '+price(p)+' <small>за '+safe(tariff22(k).slice(3))+'</small></div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+'<div class="chooseQty"><input type="number" id="quickUnits" aria-label="Количество" min="1" step="1" max="99999" required value="1" inputmode="numeric">'+B('purchase:'+k,'В корзину · '+price(p),'btn ink')+'</div>'+B('orderOne:'+k,'Заказать '+I('arrow'),'btn ink full')+related(k)+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
+ show(title,'<div class="gallery">'+pic(src,title,'detailImage',false)+'</div><div id="galleryRail"></div><div class="total">'+cardRate24(k)+'</div><p class="desc">'+safe([subcat,spec].filter(Boolean).join(' · '))+'</p><p class="fine">'+why+'</p>'+'<div class="chooseQty"><input type="number" id="quickUnits" aria-label="Количество" min="1" step="1" max="99999" required value="1" inputmode="numeric">'+B('purchase:'+k,'В корзину · '+price(p),'btn ink')+'</div>'+B('orderOne:'+k,'Заказать '+I('arrow'),'btn ink full')+related(k)+(c>=0?B('cat:'+c,'В раздел «'+categories[c]+'»','soft full'):'')+sharing(itemHref(k)))
  const qty=$('#quickUnits'),purchase=$('.chooseQty button')
  const record=panels.at(-1)
  qty.value=record.count||1
- qty.oninput=()=>{record.count=qty.value;const rate=unitRate21(k,qty.valueAsNumber);purchase.textContent=qty.validity.valid?'В корзину · '+price(rate*Number(qty.value)):'В корзину'}
+ qty.oninput=()=>{record.count=qty.value;const rate=unitRate21(k,qty.valueAsNumber);purchase.textContent=qty.validity.valid?'В корзину · '+price(amountFor24(k,Number(qty.value))):'В корзину'}
  qty.oninput()
  const el=$('#galleryRail')
  if(k===whiteBar21){el.innerHTML=ph18[k].slice(0,2).map((u,i)=>B('photo:'+i,pic(u),'thumbnail','Фото '+(i+1))).join('');return}
@@ -164,17 +168,17 @@ const dateField=()=>'<label>Дата мероприятия<input type="date" id
 const checkoutList=()=>cart.map(({id,name,price:p,qty},i)=>{
  const art=ph18[id]?'<div class="phbox18">'+front18(id)+'</div>':db[id]?pic(db[id][3],name):I('cart16')
  const visual=db[id]?L(itemHref(id),art,'thumb19'):art
- return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(db[id]?safe(tariff22(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
+ return '<div class="cartLine">'+visual+'<div class="productCart19">'+(db[id]?L(itemHref(id),safe(name)):safe(name))+'<small>'+price(p)+' '+(db[id]?safe(tariff22(id)):'')+'</small>'+cartBrand18(cart[i],i)+'</div><div class="qty">'+B('minus:'+i,I('sub'),'','Уменьшить количество')+'<b>'+qty+'</b>'+B('plus:'+i,I('add'),'','Увеличить количество')+'</div><b class="linePrice19">'+price(db[id]?amountFor24(id,qty):qty*p)+'</b>'+B('remove:'+i,I('bin'),'action','Убрать из корзины')+'</div>'
 }).join('')
 function refreshCart(){
  if(!cart.length)return show('Корзина','<div class="empty">Выберите оборудование в каталоге или добавьте готовый набор.'+B('build','Каталог проката','btn ink full')+L('gotovye-nabory/','Готовые наборы','soft full')+'</div>')
- show('Корзина','<div class="cartLines">'+checkoutList()+'</div><div class="receipt19"><div class="total">Итого от <b>'+price(total())+'</b></div><p>'+shipping16(total())+(cart.some(x=>x.brand)?' Печать рассчитаем отдельно.':'')+'</p>'+
+ show('Корзина','<div class="cartLines">'+checkoutList()+'</div><div class="receipt19"><div class="total">'+summary24()+' <b>'+(someQuote24()&&!total()?req24:price(total()))+'</b></div><p>'+shipping16(total())+(cart.some(x=>x.brand)?' Печать рассчитаем отдельно.':'')+'</p>'+
  '<div class="finish19">'+B('build',I('add')+'Добавить ещё','btn white')+B('contact','Оформить заказ '+I('arrow'),'btn ink')+'</div></div>'+B('copy',I('copy')+'Скопировать заказ','textLink full'),true)
  modal.classList.add('cart19')
 }
 
 function orderText(){
- return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' с брендингом':'')+(r.id===whiteBar21?' · '+barEstimate21(r.qty):' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):''))+(r.brand?'. Печать отдельно.'+(r.print?' '+r.print:''):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
+ return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' с брендингом':'')+(r.id===whiteBar21?' · '+barEstimate21(r.qty):' × '+r.qty+' = '+price(db[r.id]?amountFor24(r.id,r.qty):r.price*r.qty)+(db[r.id]&&!quote24(r.id)&&!qtyPrice24[r.id]?' за '+unit(r.id):''))+(r.brand?'. Печать отдельно.'+(r.print?' '+r.print:''):'')),cart.length?(someQuote24()?'Стоимость ':'Итого от ')+cartSum24()+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
 }
 async function clipboard(text){
  try{await navigator.clipboard.writeText(text);notify('Скопировано');return true}
@@ -249,7 +253,7 @@ document.addEventListener('click',e=>{
   save('ps-heart-v5',[...fav]);sync()
   if($('#panelTitle')?.textContent==='Избранное')panels.at(-1).draw()
   return
- case 'add':add({[k]:1});return notify('В корзине · '+price(total()))
+ case 'add':add({[k]:1});return notify('В корзине · '+cartSum24())
  case 'purchase':if(!$('#quickUnits').reportValidity())return;add({[k]:Number($('#quickUnits').value)});return stack(refreshCart,true)
  case 'append':add(packs[i][7]);return stack(refreshCart,true)
  case 'cartBrand':{const r=cart[i];if(!r)return;const y=modal.scrollTop;r.brand=!r.brand;save('prokat-smeta',cart);refreshCart();modal.scrollTop=y;const b18=$('#brand18');if(b18&&$('.seatDetail').dataset.key===r.id&&hasBrand18(r.id)!==r.brand)b18.click();return}

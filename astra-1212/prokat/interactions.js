@@ -85,6 +85,7 @@ function pageOrder(){
  const k=$('.seatDetail')?.dataset.key
  if(k){
   const count=Number($('#units').value)
+  if(notes24[k])return [db[k][0]+extra18(k)+", "+askText24(k,count)+". "+notes24[k],new URL(itemHref(k),document.baseURI).href].join("\n")
   if(k===whiteBar21)return [db[k][0]+(hasBrand18(k)?' с брендингом':'')+' · '+barEstimate21(count)+' Доставка отдельно.'+(hasBrand18(k)?' Печать по макету. '+($('#brand18').dataset.print||''):''),new URL(itemHref(k),document.baseURI).href].join('\n')
   if(hasBrand18(k))return [db[k][0]+' с брендингом · '+count+' шт. Аренда от '+price(count*db[k][1])+' за '+db[k][4]+' без доставки. Печать по макету. '+($('#brand18').dataset.print||''),new URL(itemHref(k),document.baseURI).href].join('\n')
   return [db[k][0]+extra18(k)+', '+count+amount22(k)+' за '+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
@@ -194,7 +195,7 @@ document.addEventListener('click',e=>{
   const field=$('dialog #quickUnits')
   if(field&&!field.reportValidity())return
   const qty=field?Number(field.value):1
-  stack(()=>contactPanel(k===whiteBar21?db[k][0]+' · '+barEstimate21(qty):'Хочу заказать «'+db[k][0]+'» × '+qty+'. От '+price(qty*db[k][1])+' за '+unit(k)+'.'))
+  stack(()=>contactPanel(k===whiteBar21?db[k][0]+' · '+barEstimate21(qty):'Хочу заказать «'+db[k][0]+'». '+askText24(k,qty)+'.'))
  }
  if(act==='jump')document.getElementById(k)?.scrollIntoView()
  if(act==='customSet'){
@@ -352,7 +353,7 @@ if($('#packFinder')){
  function refresh(reset,save=true){
   if(reset)limit=16
   const text=query.value.trim(),parsed=items.slice()
-  if(sort.value!=='0')parsed.sort((a,b)=>Number(sort.value)*(a.fee-b.fee))
+  if(sort.value!=='0')parsed.sort((a,b)=>orderCost24(a.fee,b.fee,Number(sort.value)))
   let count=0
   for(const a of parsed){
    const accept=(facet==='0'||a.el.dataset.facet===facet)&&(!text||matches(text,a.text))
@@ -471,7 +472,7 @@ if($('#packFinder')){
   const options=[...(special?[special]:[]),...cats.slice(0,2),...hits].slice(0,5)
   list.innerHTML=options.map(({i,k,to20,title20},n)=>{
    const href=to20||(k?itemHref(k):catURL(i)),name=title20||(k?db[k][0]:categories[i])
-   const detail=k?'от '+price(db[k][1])+' за '+safe(db[k][4]):'Раздел каталога'
+   const detail=k?rateText24(k):'Раздел каталога'
    const thumb=k?pic(db[k][3]).replace('<img','<img data-category="'+(cats[0]?.i??db[k][2])+'"'):ico(i)
    return '<a '+(k?'data-product ':'')+'tabindex="-1" role="option" aria-selected="false" id="suggest'+n+'" href="'+safe(href)+'">'+thumb+'<span>'+safe(name)+'</span><small>'+detail+'</small>'+I('next')+'</a>'
   }).join('')
@@ -664,7 +665,7 @@ if($('#packFinder')){
  const status=()=>{
    const active=hasBrand18(sku)
    request.hidden=!active
-   $('.checkout19 .total19 span').textContent=active?'Аренда от':'Итого от'
+   $('.checkout19 .total19 span').textContent=quote24(sku)?'Стоимость':active?'Аренда от':'Итого от'
    summary.textContent=active?[(toggle.dataset.print||''),'Печать в цену аренды не входит. Рассчитаем её по макету.'].filter(Boolean).join(' '):'Печать рассчитаем отдельно по макету.'
  }
  status()
@@ -676,7 +677,7 @@ if($('#packFinder')){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v21/brand.js?v=23',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=24',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)
@@ -760,13 +761,13 @@ if($('#packFinder')){
    const valid=num.validity.valid
    if(!skip&&!valid)ok=false
    const rate=unitRate21(id,num.valueAsNumber)
-   const amount=skip||!valid?0:num.valueAsNumber*rate
+   const amount=skip||!valid?0:amountFor24(id,num.valueAsNumber)
    row.querySelector('.barName20 small').textContent=price(rate)+' '+tariff22(id)
    if(!skip&&valid)items[id]=num.valueAsNumber
    row.querySelector('strong').textContent=skip?'0 ₽':valid?price(amount):'…'
-   sum+=amount
+   sum+=amount??0
   }
-  kit.querySelector('.barTotal20 b').textContent=ok?'от '+price(sum):'…'
+  kit.querySelector('.barTotal20 b').textContent=!ok?'…':Object.keys(items).some(quote24)?req24:'от '+price(sum)
   for(const btn of [buy,ask,more])btn.disabled=!ok
   buy.dataset.items=JSON.stringify(items)
   return {items,sum,ok}
@@ -808,8 +809,8 @@ if($('#packFinder')){
  ask.onclick=()=>{
   const {items,sum,ok}=update()
   if(!ok)return
-  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+' × '+n+amount22(k)+' по '+price(db[k][1])+' '+tariff22(k)+' = '+price(n*db[k][1])).join('\n')
-  openLead20('Прошу рассчитать комплект.\n'+lines+'\nИтого от '+price(sum)+'. '+kit.querySelector('.barTotal20 small').textContent)
+  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+' · '+itemText24(k,n)+' · '+price(amountFor24(k,n))).join('\n')
+  openLead20('Прошу рассчитать комплект.\n'+lines+'\nИтого '+(Object.keys(items).some(quote24)?'по запросу':'от '+price(sum))+'. '+kit.querySelector('.barTotal20 small').textContent)
  }
  fromPrimary()
 })()

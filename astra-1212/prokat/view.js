@@ -1,6 +1,6 @@
 const source='https://maria177777773.github.io/previews/prokat-v5-2026-12-01/',other='https://maria177777773.github.io/previews/prokat-sajt/'
 const safe=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
-const price=n=>Number(n).toLocaleString('ru-RU').replaceAll(' ',' ')+' ₽'
+const price=n=>n===null?req24:Number(n).toLocaleString('ru-RU').replaceAll(' ',' ')+' ₽'
 const urls=x=>x.startsWith('/previews/')?'https://maria177777773.github.io'+x:x
 const pic=(x,t='',cl='',lazy=true)=>'<img src="'+safe(urls(x))+'" alt="'+safe(t)+'" class="'+cl+'" '+(lazy?'loading="lazy"':'fetchpriority="high"')+' decoding="async">'
 const paths={
@@ -24,6 +24,36 @@ const L=(url,t,cl='',act='')=>'<a href="'+safe(url)+'" class="'+cl+'"'+(act?' da
 const logo=()=>L('#top','<img src="../assets/l0.svg" alt="Прокат Столица" width="182" height="62">','logo')
 const catPath=['katalog/shatry','katalog/mebel','katalog/svet','katalog/kejtering','katalog/stseny','katalog/zvuk','katalog/ekrany','katalog/stoly','katalog/stulya','katalog/fotozony','katalog/fotobudki','katalog/dekor','katalog/elki','katalog/attrakciony','didzhital','personal']
 for (const v of Object.values(db)) if (v[2]===12 && v[0].includes('мармита')) {v[2]=3;v[6]='Посуда'}
+// Public-facing notes only. Rental totals stay unknown until a quoted item has a confirmed rate.
+const notes24={"ps-5e65bf30":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-0bd543dc":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-07a91e5a":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-8873b400":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-c7500016":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-1002e3bf":"Стоимость аренды за первые сутки. Если нужно несколько дней, рассчитаем продление отдельно.","ps-6c11ccbb":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-a90c7648":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-9f4595a9":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-43f4e97c":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-02274636":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-05f98c41":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-9567a28a":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-93c2123b":"Для расчёта укажите дату и адрес площадки. Уточним способ крепления и стоимость аренды. Оформление считаем отдельно.","ps-e705e4ce":"Один базовый фон, проектор, компьютер и видеокамера. Съёмка без ограничений.","ps-26ca9798":"Фотозона 2 × 2 м с лампочками в виде журавликов. Срок согласуем при заказе.","ps-1f667c7f":"Один комплект фотозоны в стиле Дикого Запада. Размер 2,4 × 3 м.","ps-83291668":"Надувная ёлка 4,7 × 4,7 м для фото снаружи. Вход внутрь закрыт. Срок согласуем при заказе.","ps-11865870":"Фотозона 3 × 2,2 м с комплектом освещения.","ps-f2a365ba":"Аренда одного коктейль-байка без напитков. Срок согласуем при заказе.","ps-dd7ad80b":"Один водный буй с якорем. Срок согласуем при заказе.","ps-a13c9828":"Включена аренда палатки на первые сутки. Напольное покрытие, обогрев и освещение оплачиваются отдельно.","ps-9c0078a1":"До 6 часов игры. Одна сенсорная ладонь, подставка и кольцо.","ps-9442c9ff":"Базовая игра «Лайф» размером 2,8 × 1,5 × 1,5 м. Срок согласуем при заказе.","ps-8760ced6":"До 6 часов игры. Игровое поле и 18 фишек с базовой картинкой.","ps-d49ee7be":"Одна настольная игра с шайбами. Услуги ведущего оплачиваются отдельно.","ps-1922ec22":"Стена из пайеток на каркасе 2,4 × 2,4 м. Аренда до 6 часов.","ps-6af90cce":"Стена из пайеток на каркасе 2,4 × 2,4 м. Аренда до 6 часов.","ps-63a80c04":"Настольный автомат с 600 играми. Включена работа технического специалиста.","ps-00ed2a55":"Один кнопочный автомат «Слот-машина» с тумбой.","ps-9f95091e":"Стол-труба 1,5 м без разделителя, две ракетки и два мяча.","ps-0abb194a":"Стол-труба 1,5 м без разделителя, две ракетки и два мяча. До 6 часов работы.","ps-2ab8b908":"Один комплект игрового оборудования. Дополнительный час стоит 10 000 ₽.","ps-29264d48":"Один комплект игрового оборудования «Лайф» без индивидуального оформления.","ps-4b564db4":"Один игровой автомат «Пинбол» в новогоднем оформлении.","ps-36d04de4":"В базовую цену входят два комплекта. Каждый следующий стоит 10 000 ₽.","ps-4efd29bf":"Один горизонтальный силомер с подставкой. Дополнительный час стоит 8 500 ₽.","ps-86eefec8":"В базовую цену входят два комплекта. Каждый следующий стоит 10 000 ₽.","ps-2deb6f03":"Силомер «Репка» размером 2,5 × 2,5 × 2,5 м. Дополнительный час стоит 8 500 ₽.","ps-28725c4a":"Силомер и боксёрские перчатки. Дополнительный час стоит 8 500 ₽.","ps-01849719":"Дорожка-баннер, 4 чайника, 4 щётки и 4 л спрея для скольжения. Срок согласуем при заказе.","ps-6f24c085":"Комплект «Лайф» без индивидуального оформления. Срок согласуем при заказе.","ps-01d788a0":"Один баскетбольный автомат «Лайф» в новогоднем оформлении.","ps-1e82346e":"60 порций в пробирках. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-a4617bae":"Настойки и коктейли. Количество порций и время работы согласуем.","ps-444f422d":"Коктейли с алкоголем или без. Объём и время работы согласуем.","ps-14397e0a":"Свадебные коктейли. Меню и количество порций согласуем.","ps-f4affb1b":"30 чашек по 200 мл. Эспрессо, американо, латте или капучино. Стойку и бариста согласуем отдельно.","ps-be010055":"Готовые напитки или подача за стойкой. Объём заказа согласуем.","ps-bb4d6b2b":"30 порций смузи по 300 мл. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-c2749f9e":"30 порций по 300 мл. Овощной, фруктовый или молочно-фруктовый коктейль. Стойку и бармена согласуем отдельно.","ps-3bef74a5":"Тематические коктейли. Меню и количество порций согласуем.","ps-72497902":"Коктейли для девичника. Меню и число порций согласуем.","ps-354c8123":"Пивной или коктейльный бар. Объём заказа согласуем.","ps-f899c121":"Порция 200 мл. Яблоко, мультифрукт или вишня. Количество согласуем.","ps-b65f3bc8":"Свежевыжатый сок по 200 мл. Фрукты и число порций согласуем.","ps-4d9e2727":"Коктейли для Хэллоуина. Меню и число порций согласуем.","ps-296c39d1":"Коктейли для корпоратива. Меню и число порций согласуем.","ps-5222621c":"30 порций глинтвейна по 300 мл. Есть безалкогольный вариант. Стойку и бармена согласуем отдельно.","ps-3027286f":"30 чашек по 200 мл. Чёрный, зелёный, фруктовый или травяной чай. Стойку и бармена согласуем отдельно.","ps-58b682c4":"Новогодние коктейли. Меню и число порций согласуем.","ps-05ebef1b":"30 порций коктейлей. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-d48f4b0d":"30 порций коктейлей. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-96c118e4":"Рождественские коктейли. Меню и число порций согласуем.","ps-4da592dd":"Тематические напитки. Меню и число порций согласуем.","ps-d1637f1e":"30 порций детокс-напитков. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-2be91b11":"30 приветственных напитков. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-11dfa806":"30 порций молекулярных коктейлей. Готовим на месте. Стойку и бармена согласуем отдельно.","ps-4d2333d7":"100 порций, три секции железной дороги. Стойку и бармена согласуем отдельно."}
+const qtyPrice24={"ps-36d04de4":10000,"ps-86eefec8":10000}
+const quote24=k=>db[k]?.[1]===null
+function amountFor24(k,n=1){
+ const p=db[k][1]
+ if(p===null)return null
+ return qtyPrice24[k] ? p+Math.max(0,n-2)*qtyPrice24[k] : n*p
+}
+function kitPrice24(list){
+ let sum=0
+ for(const [k,q] of Object.entries(list)){
+  const value=amountFor24(k,q)
+  if(value===null)return null
+  sum+=value
+ }
+ return sum
+}
+const req24='По запросу'
+const rateText24=k=>quote24(k)?req24:'от '+price(db[k][1])+' за '+db[k][4]
+const cardRate24=k=>quote24(k)?req24:'от '+price(db[k][1])+' <small>за '+safe(db[k][4]||'сутки')+'</small>'
+function itemText24(k,n){
+ if(quote24(k))return n+' шт. · цену уточним'
+ if(qtyPrice24[k])return n<=2?'Базовая цена за 2 комплекта':'2 комплекта и ещё '+(n-2)+' по '+price(qtyPrice24[k])
+ return n+' × '+price(db[k][1])+' за '+db[k][4]
+}
+const askText24=(k,n)=>quote24(k)?'Прошу рассчитать стоимость. Количество '+n+' шт.':qtyPrice24[k]?itemText24(k,n)+'. Итого от '+price(amountFor24(k,n)):n+amount22(k)+' от '+price(amountFor24(k,n))+' за '+db[k][4]
+const orderCost24=(a,b,dir=1)=>a===null?Number(b!==null):b===null?-1:dir*(a-b)
+
+
 const daily=content=>Object.keys(content).every(k=>db[k][4]==='сутки')
 const chairTypes={'ps-817ecafe':'crystal','ps-0bc1a8e5':'smoke','ps-197d9873':'mahogany'}
 const chairUrl='katalog/stulya/'
@@ -162,6 +192,10 @@ packs[186][5]="media/v23/p186.webp";pins[186]=[[3,54,67],[0,20,34],[1,85,66]]
 packs[188][5]="media/v23/p188.webp";pins[188]=[[0,76,71],[1,42,55],[2,21,24]]
 packs[189][5]="media/v23/p189.webp";pins[189]=[[0,38,77],[1,51,20],[2,83,27]]
 packs[194][5]="media/v23/p194.webp";pins[194]=[[0,57,62],[1,25,79],[2,83,60]]
+for(const entry of packs){
+ entry[6]=kitPrice24(entry[7])
+ if(entry[6]===null)throw Error('Для набора требуется индивидуальный расчёт')
+}
 const spot=(x,y,n,info,act,href)=>{
  const cls='spot '+(x<35?'right':x>60?'left':'')+(y<45?' below':'')
  const body='<span>'+I('add')+'</span><span class="tip">'+safe(n)+'<b>'+safe(info)+'</b></span>'
@@ -170,7 +204,7 @@ const spot=(x,y,n,info,act,href)=>{
 }
 const dots=(data,ids,alt=false)=>data.map(([i,x,y])=>{
  const extra=typeof i==='string',k=extra?i:ids[i],[n,p]=db[k]
- return spot(x,y,(extra?'Оплачивается отдельно · ':alt?'В составе · ':'')+n,'от '+price(p)+' за '+db[k][4],'item:'+k,itemHref(k))
+ return spot(x,y,(extra?'Оплачивается отдельно · ':alt?'В составе · ':'')+n,rateText24(k),'item:'+k,itemHref(k))
 }).join('')
 const intro=()=>`<section class="party" aria-labelledby="mainTitle"><div class="pitch">
 <h1 id="mainTitle">Всё для<br>праздника<br><em>напрокат</em></h1>
@@ -191,7 +225,7 @@ const product=(k,second='')=>{
  if(typeof second!=='string')second=''
  if(c===15&&rolePhoto21[k])second=rolePhoto21[k]
  return `<article class="product"><div class="object${studio[k]?' studio':''}">${L(itemHref(k),studio[k]?studioPic(k)+(liveShots[k]?pic(liveShots[k].src,liveShots[k].scene?n+' на площадке':n+' с другого ракурса','hoverShot'):''):pic(lights[k]?'media/v14/'+lights[k]+'.webp':u,n)+(second?pic(second,n+' · другой ракурс','altImg17'):''),'objectPhoto'+(second?' twice17':''),'item:'+canonicalKey(k))}${B('like:'+canonicalKey(k),I('heart'),'fav','В избранное · '+n)}</div>
- <h3>${L(itemHref(k),safe(n),'','item:'+canonicalKey(k))}</h3><div class="footline"><b>от ${price(p)} <small>за ${safe(unit||'сутки')}</small></b>${B('add:'+canonicalKey(k),I('add'),'circle ink','В корзину · '+n)}</div></article>`
+ <h3>${L(itemHref(k),safe(n),'','item:'+canonicalKey(k))}</h3><div class="footline"><b>${cardRate24(k)}</b>${B('add:'+canonicalKey(k),I('add'),'circle ink','В корзину · '+n)}</div></article>`
 }
 const tabs=(titles,act,active=0)=>titles.map((t,i)=>B(act+':'+i,t,'tab'+(active===i?' on':''))).join('')
 const browses=(id)=>'<div class="arrows">'+B('slide:'+id+':-1',I('prev'),'circle muted','Назад')+B('slide:'+id+':1',I('next'),'circle muted','Вперёд')+'</div>'
@@ -320,7 +354,7 @@ function orderBox(k='',hint=''){
  return '<section id="order" class="block lead19 lead20 lead22" aria-labelledby="orderTitle19" data-variant="1"><form class="quickForm">'+
  '<div class="connect19"><h2 id="orderTitle19">'+heading+'</h2><p>'+intro+'</p>'+channels19()+agree19()+'</div>'+
  '<div class="apply19">'+coupon20()+
- '<p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · от '+price(db[k][1])+' за '+safe(db[k][4]):'')+'</p>'+
+ '<p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · '+rateText24(k):'')+'</p>'+
  fields19()+'<button class="btn red" type="submit">'+(heading==='Заказать подбор'?'Заказать подбор':'Получить скидку 5%')+' '+I('arrow')+'</button></div></form></section>'
 }
 function help20(){
@@ -361,7 +395,7 @@ function shipping21(){
 function linesOf(content){
  return Object.entries(content).map(([k,q])=>{
   const [name,p,cat,img,u]=db[k]
-  const inside=pic(img,name)+'<span>'+safe(name)+'<small>'+q+' × '+price(p)+' за '+safe(u)+'</small></span><b>'+price(q*p)+'</b>'
+  const inside=pic(img,name)+'<span>'+safe(name)+'<small>'+itemText24(k,q)+'</small></span><b>'+price(amountFor24(k,q))+'</b>'
   return L(itemHref(k),inside,'piece')
  }).join('')
 }
@@ -518,7 +552,7 @@ function front18(k,lazy=true){
 function product18(k){
  const [name,p,i,,u]=db[k],ph=ph18[k],label=ph[2]==='concept'&&ph[3]?'Вариант с логотипом':label18[ph[2]]
  const hover=!ph[1]?'':pic(ph[1],label+' · '+name,'live18')+(ph[2]==='exact'?'':'<span class="tag18">'+label+'</span>')
- return '<article class="product"><div class="object item18">'+L(itemHref(k),front18(k)+hover,hover?'objectPhoto':'objectPhoto still18','item:'+k)+B('like:'+k,I('heart'),'fav','В избранное · '+name)+'</div><h3>'+L(itemHref(k),safe(name),'','item:'+k)+'</h3><div class="footline"><b>от '+price(p)+' <small>за '+safe(u||'сутки')+'</small></b>'+B('add:'+k,I('add'),'circle ink','В корзину · '+name)+'</div></article>'
+ return '<article class="product"><div class="object item18">'+L(itemHref(k),front18(k)+hover,hover?'objectPhoto':'objectPhoto still18','item:'+k)+B('like:'+k,I('heart'),'fav','В избранное · '+name)+'</div><h3>'+L(itemHref(k),safe(name),'','item:'+k)+'</h3><div class="footline"><b>'+cardRate24(k)+'</b>'+B('add:'+k,I('add'),'circle ink','В корзину · '+name)+'</div></article>'
 }
 function gallery18(k,images){
  const ph=ph18[k],name=db[k][0],label=ph[2]==='concept'&&ph[3]?'Пример брендинга':label18[ph[2]]
@@ -538,25 +572,28 @@ function barEstimate21(n){
  return n+' шт. по '+price(db[whiteBar21][1])+' за штуку. Итого от '+price(db[whiteBar21][1]*n)+' за сутки.'
 }
 function tariff22(k){
+ if(quote24(k))return ''
+ if(notes24[k]&&db[k][4]!=='сутки')return 'за '+db[k][4]
  const [,,category,,period]=db[k]
  if(period==='услугу')return 'за услугу'
  if(category===15)return period==='час'?'за человека в час':'за шоу в сутки'
  return 'за штуку '+(period==='сутки'?'в сутки':'на '+period)
 }
 function amount22(k){
+ if(qtyPrice24[k]||db[k][4]==='комплект')return ' компл.'
  return db[k][2]!==15?' шт.':db[k][4]==='час'?' чел.':db[k][4]==='сутки'?' шоу':' усл.'
 }
 function calc19(k,batches,note){
  const [name,p,i,,u]=db[k]
  const person=i===15
- const amt=person?(u==='сутки'?'Количество шоу':u==='час'?'Человек':'Количество услуг'):'Количество'
+ const amt=qtyPrice24[k]?'Комплектов':notes24[k]&&u==='комплект'?'Комплектов':person?(u==='сутки'?'Количество шоу':u==='час'?'Человек':'Количество услуг'):'Количество'
  const fave=B('like:'+k,I('heart'),'fav','Сохранить в избранное')
  const step='<div class="stepper">'+B('less',I('sub'),'','Уменьшить количество')+'<input id="units" type="number" value="1" min="1" step="1" max="99999" required inputmode="numeric" aria-label="'+amt+'">'+B('more',I('add'),'','Увеличить количество')+'</div>'
- const fast='<div class="shortcuts">'+batches.map(n=>B('batch:'+n,n+amount22(k))).join('')+'</div>'
- return '<div class="rentBox checkout19"><div class="calcRow"><div class="rate"><strong>от '+price(p)+'</strong><span>за '+safe(tariff22(k).slice(3))+'</span></div>'+step+'</div>'+
- '<div class="pick19"><label for="units">'+amt+'</label>'+fast+'</div>'+
- '<div class="total19"><span>Итого от</span><strong aria-live="polite" id="sumSeat">'+price(p)+'</strong></div>'+
- '<div class="seatActions">'+B('seatBuy',I('cart16')+'В корзину','btn ink')+B('toOrder','Заказать со скидкой 5%','btn toOrder')+fave+'</div><small>'+note+'</small></div>'
+ const fast='<div class="shortcuts">'+(notes24[k]?[1,2,3,4]:batches).map(n=>B('batch:'+n,(qtyPrice24[k]||u==='комплект')?String(n):n+amount22(k))).join('')+'</div>'
+ return '<div class="rentBox checkout19"><div class="calcRow"><div class="rate"><strong>'+(quote24(k)?req24:'от '+price(p))+'</strong><span>'+safe(tariff22(k))+'</span></div>'+step+'</div>'+
+ (notes24[k]?'<p class="basis24">'+safe(notes24[k])+'</p>':'')+'<div class="pick19"><label for="units">'+amt+'</label>'+fast+'</div>'+
+ '<div class="total19"><span>'+(quote24(k)?'Стоимость':'Итого от')+'</span><strong aria-live="polite" id="sumSeat">'+price(p)+'</strong></div>'+
+ '<div class="seatActions">'+B('seatBuy',I('cart16')+'В корзину','btn ink')+B('toOrder',quote24(k)?'Запросить цену':'Заказать со скидкой 5%','btn toOrder')+fave+'</div><small>'+note+'</small></div>'
 }
 function model19(k){
  const r=ph18[k]
