@@ -1,7 +1,7 @@
 const $=q=>document.querySelector(q),$$=q=>Array.from(document.querySelectorAll(q)),modal=$('dialog'),toast=$('.toast')
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}}
-const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&Number(r.price)>0&&Number.isInteger(r.qty)&&r.qty>0):[]}
+const getcart=()=>{const c=get('prokat-smeta',[]);return Array.isArray(c)?c.filter(r=>r&&typeof r.id==='string'&&typeof r.name==='string'&&Number(r.price)>0&&Number.isInteger(r.qty)&&r.qty>0).map(r=>studio[r.id]?{...r,name:db[r.id][0]}:r):[]}
 const logos=Number(new URLSearchParams(location.search).get('logo')??0)
 if(Number.isInteger(logos)&&logos>=0&&logos<=5)$$('.logo img').forEach(im=>im.src='../assets/l'+logos+'.svg')
 let cart=getcart(),fav=new Set(get('ps-heart-v5',[])),topGroup=0,mode='pick',nGuests='',listMode='top',snapshot=[],selCat=-1,query='',sort='default',sub='',maxRows=20
@@ -57,7 +57,7 @@ for(const k of catList[14]){
  if(primary)aliases.set(k,primary)
 }
 catList[14]=catList[14].map(k=>aliases.get(k)||k)
-const allIds=Object.keys(db).filter(k=>!aliases.has(k)),lookup=Object.fromEntries(allIds.map(k=>[k,[db[k][0],categories[db[k][2]],chairTypes[k]?'Кьявари Chiavari '+(k==='ps-817ecafe'?'Кристалл ':'')+chairTypes[k]:'',catList[14].includes(k)?'Диджитал':'',db[k][6],db[k][5]].filter(Boolean).join(' ')]))
+const allIds=Object.keys(db).filter(k=>!aliases.has(k)),lookup=Object.fromEntries(allIds.map(k=>[k,[db[k][0],pastNames[k],categories[db[k][2]],chairTypes[k]?'Кьявари Чивари Кьявари Модель Chiavari '+(k==='ps-817ecafe'?'Кристалл ':'')+chairTypes[k]:'',catList[14].includes(k)?'Диджитал':'',db[k][6],db[k][5]].filter(Boolean).join(' ')]))
 function menu(){show('Меню','<div class="menuList">'+[
  B('catalog','Каталог проката '+I('next')),L('#sets','Готовые наборы '+I('next')),L('#holidays','Актуальные праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
  B('cat:15','Персонал '+I('next')),L(source+'brending/','Брендинг '+I('out')),L(source+'ploshchadki/','Площадки '+I('next'),'','venues'),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
@@ -119,13 +119,6 @@ function renderPacks(slug,guests='',scroll=false){
  $('#kits').scrollLeft=0;updateArrows()
  if(scroll)$('#sets').scrollIntoView()
 }
-function calendar(){
- const order=upcoming().map(v=>v.slug);const items=[...order.map(k=>reasons.find(([s])=>s===k)),...reasons.filter(([k])=>!order.includes(k))].filter(Boolean)
- show('Все поводы','<div class="events">'+items.map(([slug,name])=>{
- const min=Math.min(...packs.filter(p=>p[8]===slug).map(p=>p[6]))
- return L(source+slug+'/',safe(name)+'<small>от '+price(min)+'</small>','','occasion:'+slug)
- }).join('')+'</div>',true)
-}
 function picker(){
  show('Подобрать набор','<div class="form">'+select('occasion','Что празднуете?',[['any','Все поводы'],...reasons],mode==='pick'?'any':mode)+'<label>Сколько гостей?<input id="guests" type="number" min="1" max="100000" inputmode="numeric" placeholder="Например, 50" value="'+safe(nGuests)+'"></label>'+B('match','Показать наборы '+I('arrow'),'btn red full')+'</div>')
 }
@@ -180,7 +173,7 @@ function contactPanel(){
 }
 function prepare(){
  const t=orderText()
- show('Заявка для менеджера','<p>Скопируйте текст, откройте чат и отправьте сообщение. Менеджер подтвердит дату и цену.</p><textarea class="draft" rows="7">'+safe(t)+'</textarea>'+B('draft','Скопировать текст '+I('copy'),'btn ink full')+'<div class="send">'+L(contact.tg,'Telegram '+I('out'),'soft')+L(contact.max,'Max '+I('out'),'soft')+'</div><p class="fine">До отправки в мессенджере менеджер заявку не получит.</p>')
+ show('Заявка для менеджера','<p>Скопируйте текст, откройте чат и отправьте сообщение. Менеджер подтвердит дату и цену.</p><textarea class="draft" rows="7">'+safe(t)+'</textarea>'+B('draft','Скопировать текст '+I('copy'),'btn ink full')+messageLinks()+'<p class="fine">До отправки в мессенджере менеджер заявку не получит.</p>')
 }
 function about(){
  show('Прокат Столица','<p>Сдаём оборудование для мероприятий в Москве и области. На складе и у партнёров больше 3 000 позиций. Работаем по договору, принимаем оплату по счёту.</p><div class="person">'+pic('../assets/manager.webp','Ирек Мансуров')+'<div><h3>Ирек Мансуров</h3><p>Руководитель компании. Больше 15 лет организует мероприятия. По вопросам качества можно написать ему напрямую.</p>'+chatlinks()+'</div></div>'+B('how','Как заказать '+I('arrow'),'btn ink full'))
@@ -233,6 +226,7 @@ document.addEventListener('click',e=>{
  case 'menu':return stack(menu)
  case 'picker':return stack(picker)
  case 'calendar':return stack(calendar)
+ case 'toOrder':if(modal.open)hide();if($('#order'))$('#order').scrollIntoView();else location.href=new URL('./#order',document.baseURI);return
  case 'top':return topSet(i)
  case 'showTop':return stack(topAll)
  case 'occasion':if(!$('#kits')){location.assign(new URL('?occasion='+k+'#sets',document.baseURI));return}hide();return renderPacks(k,'',true)
