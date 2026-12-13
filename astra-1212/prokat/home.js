@@ -27,6 +27,7 @@ function add(ids){
   const id=canonicalKey(key17)
   const [name,p]=db[id],r=cart.find(x=>x.id===id)
   if(r){r.qty+=q;if(hasBrand18(id))r.brand=true}else cart.push({id,name,price:p,qty:q,brand:hasBrand18(id)})
+  if(hasBrand18(id)&&$('#brand18')?.dataset.print)cart.find(x=>x.id===id).print=$('#brand18').dataset.print
  }
  save('prokat-smeta',cart);sync()
 }
@@ -57,8 +58,8 @@ const aliases=dup17
 catList[14]=catList[14].map(k=>aliases.get(k)||k)
 const allIds=Object.keys(db).filter(k=>!aliases.has(k)),lookup=Object.fromEntries(allIds.map(k=>[k,[db[k][0],pastNames[k],categories[db[k][2]],chairTypes[k]?'Кьявари Чивари Кьявари Модель Chiavari '+(k==='ps-817ecafe'?'Кристалл ':'')+chairTypes[k]:'',catList[14].includes(k)?'Диджитал':'',db[k][6],db[k][5]].filter(Boolean).join(' ')]))
 function menu(){show('Меню','<div class="menuList">'+[
- B('catalog','Каталог проката '+I('next')),L('gotovye-nabory/','Готовые наборы '+I('next')),L('#holidays','Актуальные праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
- B('cat:15','Персонал '+I('next')),L('brending/','Брендинг '+I('out')),L('ploshchadki/','Подбор площадки '+I('next')),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
+ B('catalog','Каталог проката '+I('next')),L('gotovye-nabory/','Готовые наборы '+I('next')),L('#holidays','Ближайшие праздники '+I('next')),B('calendar','Все поводы '+I('next')),L('#popular','Чаще всего заказывают '+I('next')),
+ L('fankeytering/','Фан-кейтеринг '+I('next')),L('katalog/barnye-stoyki/','Барные стойки '+I('next')),B('cat:15','Персонал '+I('next')),L('brending/','Брендинг '+I('out')),L('ploshchadki/','Подбор площадки '+I('next')),B('fav','Избранное '+I('heart')),B('how','Как заказать '+I('next')),B('about','О компании '+I('next')),B('contact','Связаться с нами '+I('chat'))].join('')+'</div>')}
 function categoryList(){
  show('Каталог проката',B('search',I('find')+'Поиск по всему каталогу','wideSearch')+'<div class="chooser">'+order.map(i=>category(i,true)).join('')+'</div>'+B('all','Смотреть все позиции '+I('arrow'),'btn ink full'),true)
 }
@@ -100,7 +101,7 @@ function reasonsBar(){
  $('#reasons').innerHTML=quickGroups.map(([k,t])=>B('reason:'+k,t,'tab'+(mode===k?' on':''))).join('')+B('calendar','Все поводы '+I('down'),'tab'+(mode!=='pick'&&!quickGroups.some(([s])=>s===mode)?' on':''))
 }
 function renderPacks(slug,guests='',scroll=false){
- mode=slug;nGuests=guests;$('#setExample').hidden=slug!=='pick'
+ mode=slug;nGuests=guests
  $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы'
  reasonsBar()
  let ids=slug==='pick'?starter.slice():packs.map((p,i)=>i).filter(i=>slug==='any'||packs[i][8]===slug).sort((a,b)=>packs[a][6]-packs[b][6])
@@ -145,11 +146,11 @@ function detail(k){
 }
 function topSet(i){
  topGroup=i
- $('#topTabs').innerHTML=tabs(popularLabels,'top',i)
- $('#popularItems').innerHTML=popular30[i].map((k,j)=>product(k)).join('')
+ document.querySelectorAll('#topTabs button').forEach((el,j)=>{el.classList.toggle('on',i===j);el.setAttribute('aria-pressed',String(i===j))})
+ $('#popularItems').innerHTML=popular20(i).map((k,j)=>product(k)).join('')
  $('#popularItems').scrollLeft=0;sync();updateArrows()
 }
-function topAll(){show('Чаще всего заказывают · '+popularLabels[topGroup].toLowerCase(),'<div class="grid">'+popular30[topGroup].map((k,j)=>product(k)).join('')+'</div>'+dock(),true)}
+
 const dateField=()=>'<label>Дата мероприятия<input type="date" id="when" min="'+new Date(Date.now()+10800000).toISOString().slice(0,10)+'" value="'+safe(eventDate)+'"></label>'
 const checkoutList=()=>cart.map(({id,name,price:p,qty},i)=>{
  const art=ph18[id]?'<div class="phbox18">'+front18(id)+'</div>':db[id]?pic(db[id][3],name):I('cart16')
@@ -164,7 +165,7 @@ function refreshCart(){
 }
 
 function orderText(){
- return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' (нужен брендинг, стоимость отдельно)':'')+' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
+ return ['Здравствуйте! Хочу '+(cart.length?'уточнить наличие и стоимость аренды.':'подобрать оборудование для мероприятия.'),eventDate?'Дата: '+fullDate(eventDate):'',nGuests?'Гостей: '+nGuests:'',reasons.find(([s])=>s===mode)?.[1]||'',...cart.map(r=>r.name+(r.brand?' с брендингом':'')+' × '+r.qty+' = '+price(r.price*r.qty)+(db[r.id]?' за '+unit(r.id):'')+(r.brand?'. Печать отдельно.'+(r.print?' '+r.print:''):'')),cart.length?'Итого от '+price(total())+'. '+shipping16(total()):'',orderComment].filter(Boolean).join('\n')
 }
 async function clipboard(text){
  try{await navigator.clipboard.writeText(text);notify('Скопировано');return true}
@@ -223,7 +224,7 @@ document.addEventListener('click',e=>{
  case 'calendar':return stack(calendar)
  case 'toOrder':if(modal.open)hide();if($('#order'))$('#order').scrollIntoView({block:'center'});else location.href=new URL('./#order',document.baseURI);return
  case 'top':return topSet(i)
- case 'showTop':return stack(topAll)
+
  case 'occasion':if(!$('#kits')){location.assign(new URL('?occasion='+k+'#sets',document.baseURI));return}hide();return renderPacks(k,'',true)
  case 'reason':return renderPacks(k)
  case 'match':{
@@ -289,7 +290,7 @@ $$('.rail').forEach(r=>r.addEventListener('scroll',updateArrows,{passive:true}))
 if($('#kits')){
  $('.expand').setAttribute('aria-expanded','false')
  $('.holidayList').innerHTML=holidayList()
- reasonsBar();updateArrows()
+ reasonsBar();updateArrows();document.querySelectorAll('#topTabs button').forEach((el,j)=>el.setAttribute('aria-pressed',String(j===0)))
 }
 sync()
 window.addEventListener('pageshow',()=>{cart=getcart();fav=new Set(get('ps-heart-v5',[]));sync()})

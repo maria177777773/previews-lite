@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Формы и карточки товаров · Прокат Столица</title>
+<style>
+@font-face{font-family:Rubik;src:url(media/rubik.woff2) format('woff2');font-weight:300 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;color:#191927;font:500 16px Rubik,Arial,sans-serif;display:flex;flex-direction:column;height:100dvh}
+header,nav,section{display:flex;align-items:center;gap:8px}header{justify-content:space-between;gap:18px;border-bottom:1px solid #e6eaed;padding:14px 3vw;background:#fff;flex-wrap:wrap}
+nav,section{flex-wrap:wrap}a,button{padding:12px 17px;border-radius:12px;color:inherit;white-space:nowrap;cursor:pointer;font:inherit;border:0;text-decoration:none;background:#f2f4f7}
+button:hover,a:hover{background:#d9f6f5}button[aria-pressed=true]{color:white;background:#202036}section button[aria-pressed=true]{background:#007b73}#visit{background:#d9f6f5;color:#005a56}iframe{display:block;width:100%;flex:1;min-height:0;border:0}
+@media(max-width:1110px){header{gap:10px;padding:12px}a,button{padding:11px 12px;font-size:15px}}
+@media(max-width:700px){header{justify-content:center}#visit{display:none}nav,section{gap:6px}a,button{padding:11px 9px}}
+</style></head>
+<body><header><nav aria-label="Что сравнить"><button data-area="form">Форма заказа</button><button data-area="goods">Карточки товаров</button></nav>
+<section aria-label="Выберите вариант"></section><a id="visit" target="_blank" rel="noopener">На странице ↗</a></header><iframe title="Прокат Столица"></iframe>
+<script>
+const params=new URLSearchParams(location.search),frame=document.querySelector('iframe'),variants=document.querySelector('section')
+let area=params.get('area')==='goods'?'goods':'form',num=Number(params.get('n'))||1
+for(let n=1;n<=6;n++){
+ const button=document.createElement('button')
+ button.dataset.n=String(n)
+ button.textContent='В'+n
+ button.onclick=()=>{num=n;update()}
+ variants.append(button)
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{area=b.dataset.area;num=1;update()})
+function update(){
+ if(!Number.isInteger(num)||num<1||num>6)num=1
+ const goods=area==='goods'
+ const url=(goods?'katalog/shatry/':'./')+'?v=20&'+area+'='+num+'#'+(goods?'goods17':'order')
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.n?Number(b.dataset.n)===num:b.dataset.area===area)))
+ history.replaceState(null,'','?v=20&area='+area+'&n='+num)
+ document.querySelector('#visit').href=url
+ frame.onload=async()=>{
+  const d=frame.contentDocument
+  if(!d)return
+  await d.fonts.ready
+  const el=d.querySelector(goods?'#goods17 .goodsGrid':'#order')
+  if(!el)return
+  d.documentElement.style.scrollBehavior='auto'
+  d.documentElement.style.scrollPaddingTop=goods?'126px':'70px'
+  el.scrollIntoView({block:goods?'start':'center',behavior:'instant'})
+ }
+ frame.contentWindow.location.replace(new URL(url,location.href).href)
+}
+update()
+</script></body></html>

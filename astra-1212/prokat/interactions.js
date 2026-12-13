@@ -82,6 +82,7 @@ function pageOrder(){
  const k=$('.seatDetail')?.dataset.key
  if(k){
   const count=Number($('#units').value)
+  if(hasBrand18(k))return [db[k][0]+' с брендингом · '+count+' шт. Аренда от '+price(count*db[k][1])+' за '+db[k][4]+' без доставки. Печать по макету. '+($('#brand18').dataset.print||''),new URL(itemHref(k),document.baseURI).href].join('\n')
   return [db[k][0]+extra18(k)+', '+count+(db[k][2]===15?' чел. за ':' шт. за ')+db[k][4]+'. Сумма от '+price(count*db[k][1])+' без доставки.',new URL(itemHref(k),document.baseURI).href].join('\n')
  }
  const event=$('[data-event]')?.dataset.event||mode
@@ -122,12 +123,20 @@ function wireForm(form,info){
  form.onsubmit=e=>{e.preventDefault();const txt=create(true);if(txt)draftPreview(txt)}
  connectChat(form,()=>create(false))
 }
+function openLead20(note){stack(()=>contactPanel(note))}
 function contactPanel(note){
- const message=typeof note==='string'?note:cart.length?orderText():orderComment||pageOrder()
- show('Заказать','<p class="orderContext">'+safe(message.replace(/^Здравствуйте! /,'').split('\n').slice(0,2).join(' · '))+'</p>'+quickForm()+'<p class="fine">Скидка 5% за заявку и ответ на звонок менеджера.</p>',true)
- modal.classList.add('orderOpen')
- wireForm($('dialog .quickForm'),()=>message.replace(/^Здравствуйте! /,''))
+ const message=String(typeof note==='string'?note:cart.length?orderText():orderComment||pageOrder()).replace(/^Здравствуйте! */,'')
+ const clean=message.replace(/https?:\/\/\S+/g,'').trim()
+ const tender=message.includes('КП для тендера')
+ show(tender?'Запросить КП для тендера':'Связаться с менеджером','<p class="orderContext">'+safe(clean)+'</p>'+quickForm(),true)
+ modal.classList.add('orderOpen','leadModal20')
+ const form=$('dialog .quickForm')
+ if(tender)form.insertAdjacentHTML('afterbegin','<div class="tenderChoices20" role="group" aria-label="Условия закупки"><button type="button" class="soft" aria-pressed="true">По ТЗ</button><button type="button" class="soft" aria-pressed="false">44-ФЗ</button><button type="button" class="soft" aria-pressed="false">223-ФЗ</button></div>')
+ const choices=[...form.querySelectorAll('.tenderChoices20 button')]
+ choices.forEach(b=>b.onclick=()=>choices.forEach(a=>a.setAttribute('aria-pressed',String(a===b))))
+ wireForm(form,()=>message+(tender?'\nУсловия закупки: '+choices.find(b=>b.getAttribute('aria-pressed')==='true').textContent+'.':''))
 }
+
 if($('#order .quickForm'))wireForm($('#order .quickForm'),pageOrder)
 document.addEventListener('click',e=>{
  const b=e.target.closest('[data-act]')
@@ -165,49 +174,74 @@ if($('#filterPacks')){
 }
 
 if($('#packFinder')){
- const form=$('#packFinder'),url=new URL(location.href),grid=$('#setResults'),more=$('#further')
- for (const [key,label,values] of finderGroups){
-  const value=url.searchParams.get(key)
-  if(values.some(entry=>entry[0]===value))form.elements[key].value=value
+ const form=$('#packFinder'),grid=$('#setResults'),more=$('#further')
+ const all=[...new Set([...firstSets,...setChoices])]
+ const digits=s=>s.replace(/\D/g,'').replace(/^0+(?=\d)/,'').slice(0,10)
+ const number=s=>s?Number(s).toLocaleString('ru-RU'):''
+ const limits=new Map()
+ const params=new URL(location.href).searchParams
+ for(const [key,,opts] of finderGroups){
+  const value=params.get(key)||''
+  if(opts){
+   if(opts.some(([slug])=>slug===value))form.elements[key].value=value
+  }else if(/^\d{1,10}$/.test(value))form.elements[key].value=number(value)
+  else if(/^\d{1,10}-\d{0,10}$/.test(value)){
+   // Accept saved links with the old capacity and budget ranges.
+   const [lo,hi]=value.split('-')
+   limits.set(key,[+lo,+hi||Infinity])
+   form.elements[key].value=hi?number(lo)+'…'+number(hi):'от '+number(lo)
+  }
  }
  let filtered=[],end=0
- const within=(n,range)=>{
-  if(!range)return true
-  const [a,b]=range.split('-')
-  return n>=Number(a)&&(!b||n<=Number(b))
- }
  function drawPage(){
   const next=filtered.slice(end,end+9)
-  grid.insertAdjacentHTML('beforeend',next.map(card).join(''))
+  grid.insertAdjacentHTML('beforeend',next.map(finderCard20).join(''))
   end+=next.length
   more.hidden=end>=filtered.length
+  more.innerHTML='Показать ещё '+Math.min(filtered.length-end,9)+' '+I('down')
   sync()
  }
  function refreshFinder(){
-  const {povod,gosti,budget}=Object.fromEntries(new FormData(form))
-  const suffix=povod?' для '+genitive[povod]:''
-  $('#bundleTitle').innerText='Готовые наборы'+suffix
-  $('#eventPath').innerHTML=povod?L(occHref(povod),'Всё для '+genitive[povod]+' '+I('out')):''
-  for(const [name] of finderGroups){
-   const value=form.elements[name].value
-   if(value)url.searchParams.set(name,value);else url.searchParams.delete(name)
+  const url=new URL(location.href),data={}
+  for(const [key,,opts] of finderGroups){
+   const value=form.elements[key].value
+   data[key]=opts?value:limits.has(key)?params.get(key):digits(value)
+   if(data[key])url.searchParams.set(key,data[key]);else url.searchParams.delete(key)
   }
-  if(location.href!==url.href)history.replaceState(null,'',url.href)
-  filtered=[...new Set([...firstSets,...setChoices])].filter(i=>{
+  if(location.href!==url.href)history.replaceState(history.state,'',url.href)
+  const {povod,gosti,place,budget,includes,sort}=data
+  const venues=places20.find(([k])=>k===place)?.[2]
+  const [minGuests,maxGuests]=limits.get('gosti')||[+gosti,Infinity]
+  const [minPrice,maxPrice]=limits.get('budget')||[0,budget?+budget:Infinity]
+  const title=allEvents20.find(([s])=>s===povod)?.[1]
+  $('#eventPath').innerHTML=povod?L(occHref(povod),safe(genitive[povod]?'Всё для '+genitive[povod]:title)+' '+I('out')):''
+  filtered=all.filter(i=>{
    const p=packs[i]
-   return (!povod||p[8]===povod)&&within(p[2],gosti)&&within(p[6],budget)
+   return (!povod||p[8]===povod)&&p[2]>=minGuests&&p[2]<=maxGuests&&p[6]>=minPrice&&p[6]<=maxPrice&&(!venues||venues.includes(p[4]))&&(!includes||Object.keys(p[7]).some(k=>String(db[k][2])===includes))
   })
-  if(povod||gosti||budget)filtered.sort((a,b)=>packs[a][6]-packs[b][6])
-  $('#matches').textContent='Найдено наборов · '+filtered.length
-  grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подберём комплект под ваш запрос</h2><p>Попробуйте другой бюджет или оставьте заявку на индивидуальный расчёт.</p>'+B('toOrder','Запросить расчёт '+I('arrow'),'btn red')+'</div>'
+  if(sort||povod||gosti||place||budget||includes)filtered.sort((a,b)=>{
+   const priceDelta=packs[a][6]-packs[b][6],sizeDelta=packs[a][2]-packs[b][2]
+   return sort==='desc'?-priceDelta:sort==='asc'?priceDelta:sort==='size'||gosti?sizeDelta||priceDelta:priceDelta
+  })
+  $('#matches').textContent=filtered.length===all.length?packCount20(all.length):packCount20(filtered.length)+' из '+all.length
+  grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div></div>'
   end=0;drawPage()
  }
- form.onchange=refreshFinder
- form.onreset=e=>{e.preventDefault();for(const [key] of finderGroups)form.elements[key].value='';refreshFinder()}
+ form.onchange=e=>{if(e.target.tagName==='SELECT')refreshFinder()}
+ form.oninput=e=>{
+  const field=e.target
+  if(field.tagName!=='INPUT')return
+  const old=field.value,at=field.selectionStart,n=digits(old.slice(0,at)).length
+  field.value=number(digits(old));limits.delete(field.name)
+  const pos=n?field.value.match(new RegExp('^(?:\\D*\\d){'+n+'}'))?.[0].length??field.value.length:0
+  field.setSelectionRange(pos,pos)
+  refreshFinder()
+ }
+ form.onreset=e=>{e.preventDefault();limits.clear();for(const [key] of finderGroups)form.elements[key].value='';refreshFinder()}
  form.onsubmit=e=>{e.preventDefault();refreshFinder()}
  more.onclick=drawPage
  if(finderGroups.some(([key])=>form.elements[key].value))refreshFinder()
- else{filtered=[...new Set([...firstSets,...setChoices])];end=firstSets.length}
+ else{filtered=all;end=firstSets.length;more.innerHTML='Показать ещё 9 '+I('down')}
 }
 
 ;(()=>{
@@ -341,9 +375,10 @@ if($('#packFinder')){
    }
   }
   const {cats,hits}=results
-  const options=[...cats.slice(0,2),...hits].slice(0,5)
-  list.innerHTML=options.map(({i,k},n)=>{
-   const href=k?itemHref(k):catURL(i),name=k?db[k][0]:categories[i]
+  const special=/попкорн|поп корн|сахарн.*ват|стрит.?фуд|[еэ]й?теринг|хот.?дог|лимонадн.*бар|бельгийск.*ваф|кукуруз.*грил/.test(q)?{i:3,to20:'fankeytering/'+(/поп.?корн/.test(q)?'?menu=popcorn':'')+'#stations',title20:'Фан-кейтеринг и стритфуд'}:/барн.*стойк|стойк.*барн/.test(q)?{i:3,to20:'katalog/barnye-stoyki/',title20:'Все барные стойки'}:null
+  const options=[...(special?[special]:[]),...cats.slice(0,2),...hits].slice(0,5)
+  list.innerHTML=options.map(({i,k,to20,title20},n)=>{
+   const href=to20||(k?itemHref(k):catURL(i)),name=title20||(k?db[k][0]:categories[i])
    const detail=k?'от '+price(db[k][1])+' за '+safe(db[k][4]):'Раздел каталога'
    const thumb=k?pic(db[k][3]).replace('<img','<img data-category="'+(cats[0]?.i??db[k][2])+'"'):ico(i)
    return '<a '+(k?'data-product ':'')+'tabindex="-1" role="option" aria-selected="false" id="suggest'+n+'" href="'+safe(href)+'">'+thumb+'<span>'+safe(name)+'</span><small>'+detail+'</small>'+I('next')+'</a>'
@@ -387,7 +422,8 @@ if($('#packFinder')){
  form.addEventListener('submit',e=>{
   e.preventDefault()
   if(panel.hidden)draw()
-  if(!term||suggestions.length)all()
+  if(term&&suggestions.length&&['fankeytering/','katalog/barnye-stoyki/'].some(page=>suggestions[0].getAttribute('href').startsWith(page)))suggestions[0].click()
+  else if(!term||suggestions.length)all()
   else input.focus()
  })
  form.addEventListener('reset',e=>{
@@ -439,13 +475,15 @@ if($('#packFinder')){
    b.querySelector('span').innerHTML=active?'✓':I('add')
    $('#units').dispatchEvent(new Event('input',{bubbles:true}))
   }
-  toggle(cart.some(r=>r.id===k&&r.brand))
+  const saved=cart.find(r=>r.id===k)
+  if(saved?.print)b.dataset.print=saved.print
+  toggle(!!saved?.brand)
   b.addEventListener('click',()=>{
    const active=!hasBrand18(k)
    toggle(active)
    const r=cart.find(x=>x.id===k)
-   if(r){r.brand=active;save('prokat-smeta',cart)}
-   if(['stoyki','shatry','puff'].includes(ph18[k][3]))document.querySelector('[data-act="frame:'+(active?'1':'0')+'"]')?.click()
+   if(r){r.brand=active;if(active&&b.dataset.print)r.print=b.dataset.print;save('prokat-smeta',cart)}
+   // Keep the selected product photo while calculating print.
   })
  }
  const update=()=>{
@@ -489,9 +527,7 @@ if($('#packFinder')){
   if(!btn)return
   const id=btn.dataset.act.split(':')[1]
   if(id==='wall'){
-    const field=document.querySelector('#order [name="event"]')
-    if(!field.value)field.value='Оформление стенда'
-    document.getElementById('order').scrollIntoView({block:'center'})
+    openLead20('Прошу рассчитать оформление стенда с брендингом.')
     return
   }
   window.selectBrandItem?.(id)
@@ -515,23 +551,297 @@ if($('#packFinder')){
 
 ;(()=>{
  const qty=$('#units'),sku=$('.seatDetail')?.dataset.key,link=$('.designLink19')
- if(qty&&link&&model19(sku)){
-   const syncLink=()=>{
-    const url=new URL(link.href)
-    url.searchParams.set('qty',qty.validity.valid?qty.value:'1')
-    link.href=url.href
+ const order=$('#puffOrder')
+ if(order){
+   const refresh=()=>{
+     const t=tender18(),note=$('#quoteText')
+     if(note){note.textContent=t;note.hidden=!t}
    }
-   qty.addEventListener('input',syncLink)
-   document.addEventListener('click',e=>{if(e.target.closest('.checkout19 button'))syncLink()})
-   syncLink()
+   window.addEventListener('load',refresh,{once:true})
+   document.addEventListener('puffchange',refresh)
+   order.addEventListener('click',e=>{
+     e.preventDefault()
+     order.dataset.chosen='1'
+     refresh()
+     openLead20(pageOrder())
+   })
  }
- const designer=$('#puff')
- if(!designer)return
- const orderLink=$('#puffOrder')
- orderLink.href=location.pathname+location.search+'#order'
- const note=$('#quoteText')
- const refresh=()=>{const t=tender18();note.textContent=t;note.hidden=!t}
- window.addEventListener('load',refresh,{once:true})
- document.addEventListener('puffchange',refresh)
- orderLink.addEventListener('click',refresh)
+ if(!qty||!sku||!$('#brand18'))return
+ const toggle=$('#brand18'),request=$('#brandQuote20'),model=model19(sku)
+ const summary=$('#brandLine20')
+ const status=()=>{
+   const active=hasBrand18(sku)
+   request.hidden=!active
+   $('.checkout19 .total19 span').textContent=active?'Аренда от':'Итого от'
+   summary.textContent=active?[(toggle.dataset.print||''),'Печать в цену аренды не входит. Рассчитаем её по макету.'].filter(Boolean).join(' '):'Печать рассчитаем отдельно по макету.'
+ }
+ status()
+ toggle.addEventListener('click',status)
+ request.addEventListener('click',()=>{if(qty.reportValidity())openLead20(pageOrder())})
+ if(!link||!model)return
+ let root,loading
+ function loadDesigner(){
+   if(window.mountPuff20)return Promise.resolve()
+   if(!loading)loading=new Promise((resolve,reject)=>{
+     const script=document.createElement('script')
+     script.src=new URL('media/v20/brand.js?v=20',document.baseURI)
+     script.onload=resolve
+     script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
+     document.head.append(script)
+   })
+   return loading
+ }
+ const remember=()=>{
+   const d=window.getPuffDesign?.()
+   if(!d||d.id!==model)return
+   const line=$('#brand18')
+   line.dataset.print='Цвет «'+d.color+'».'+(d.text?' Надпись «'+d.text+'».':'')+(d.hasLogo?' Логотип пришлю отдельным файлом.':'')
+   status()
+   if(!hasBrand18(sku))return
+   const r=cart.find(x=>x.id===sku)
+   if(r){r.print=line.dataset.print;save('prokat-smeta',cart)}
+   qty.dispatchEvent(new Event('input',{bubbles:true}))
+ }
+ function display(){
+   show(db[sku][0]+' · '+qty.value+' шт.','',true)
+   modal.classList.add('design20')
+   if(!root){
+     const tpl=document.createElement('template')
+     tpl.innerHTML="<section id=\"puff\" aria-label=\"Примерка брендинга\"><div class=\"puff-layout\">\n    <div class=\"puff-stage\">\n      <div class=\"puff-caption\"><h3 id=\"puffName\">Шатёр Пагода</h3></div>\n      <canvas id=\"puffCanvas\" tabindex=\"0\" role=\"img\" aria-label=\"Шатёр Пагода. Поворачивайте мышью или стрелками на клавиатуре.\"></canvas>\n      <button id=\"puffPlay\" type=\"button\" class=\"puff-control\" aria-label=\"Остановить вращение\">\n        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14M16 5v14\" stroke-width=\"4\"/></svg>\n        <span>Пауза</span>\n      </button>\n      <div class=\"puff-orbit\">\n        <button type=\"button\" data-spin=\"-1\" aria-label=\"Повернуть влево\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button>\n        <span>Тяните для поворота</span>\n        <button type=\"button\" data-spin=\"1\" aria-label=\"Повернуть вправо\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 5 7 7-7 7\"/></svg></button>\n      </div>\n    </div>\n    <div class=\"puff-options\">\n      <fieldset>\n        <legend>Оформление <span id=\"puffColor\">Индиго</span></legend>\n        <div class=\"puff-modes\">\n          <button type=\"button\" aria-pressed=\"true\" data-pattern=\"print\">Узор</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"solid\">Один цвет</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"gradient\">Градиент</button>\n        </div>\n        <div class=\"puff-row\">\n          <div class=\"puff-swatches\"></div>\n          <label class=\"puff-custom\" title=\"Свой цвет\">\n            Свой цвет\n            <input id=\"puffCustom\" type=\"color\" value=\"#008180\" aria-label=\"Свой цвет\">\n          </label>\n        </div>\n      </fieldset>\n      <label for=\"puffText\">Надпись\n        <input id=\"puffText\" maxlength=\"30\" value=\"СЦЕНА\" placeholder=\"Название события\" autocomplete=\"off\" spellcheck=\"false\">\n      </label>\n      <div class=\"puff-upload\">\n        <input type=\"file\" id=\"puffLogo\" accept=\"image/png,image/jpeg,image/webp\" hidden>\n        <button id=\"puffPick\" type=\"button\" aria-describedby=\"puffNote\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 16V3M6 9l6-6 6 6M3 15v5h18v-5\"/></svg>\n          <span>Добавить логотип</span>\n        </button>\n        <button id=\"puffRemove\" type=\"button\" hidden aria-label=\"Убрать логотип\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n        <p id=\"puffNote\" role=\"status\">PNG, JPG или WebP. Файл останется на вашем устройстве.</p>\n      </div>\n      <button id=\"puffOrder\" class=\"btn red\" type=\"button\">Рассчитать с брендингом <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></button>\n    </div>\n  </div>\n</section>\n"
+     root=tpl.content.firstElementChild
+     root.querySelector('#puffOrder').onclick=e=>{
+       e.preventDefault()
+       if(!hasBrand18(sku))toggle.click()
+       remember()
+       openLead20(pageOrder())
+     }
+   }
+   modal.querySelector('.sheet').append(root)
+   if(!root.dataset.mounted){
+     window.mountPuff20(root,model)
+     root.dataset.mounted='1'
+     document.addEventListener('puffchange',remember)
+   }
+ }
+ link.onclick=async e=>{
+   e.preventDefault()
+   if(!qty.reportValidity()||link.disabled)return
+   link.disabled=true;link.setAttribute('aria-busy','true')
+   try{await loadDesigner()}
+   catch{notify('Не удалось загрузить примерку. Попробуйте ещё раз.');return}
+   finally{link.disabled=false;link.removeAttribute('aria-busy')}
+   if(!modal.open)stack(display)
+ }
 })()
+
+
+;(()=>{
+ const sort=document.getElementById('barSort20')
+ if(sort){
+  const grid=$('.barList20 .goodsGrid')
+  sort.onchange=()=>{
+   const models=Array.from(grid.children)
+   models.sort((a,b)=>{
+    const x=db[a.dataset.barSku],y=db[b.dataset.barSku]
+    return +sort.value?+sort.value*(x[1]-y[1]):x[0].localeCompare(y[0],'ru')
+   })
+   grid.replaceChildren(...models)
+  }
+  sort.onchange()
+ }
+ const kit=$('.barKit20')
+ if(!kit)return
+ const primary=$('#units'),rows=$$('.barKit20 [data-bar-item]'),chosen=rows[0].querySelector('[type=number]')
+ const buy=kit.querySelector('[data-act=customSet]'),ask=$('#barAsk20'),more=$('#barMore20')
+ function update(){
+  let sum=0,ok=true
+  const items={}
+  for(const row of rows){
+   const id=row.dataset.barItem,num=row.querySelector('[type=number]'),check=row.querySelector('[type=checkbox]')
+   const skip=check&&!check.checked
+   row.classList.toggle('skipped',!!skip)
+   num.disabled=!!skip
+   const [minus,plus]=row.querySelectorAll('button')
+   minus.disabled=!!skip||num.valueAsNumber<=1
+   plus.disabled=!!skip||num.valueAsNumber>=99999
+   const valid=num.validity.valid
+   if(!skip&&!valid)ok=false
+   const amount=skip||!valid?0:num.valueAsNumber*db[id][1]
+   if(!skip&&valid)items[id]=num.valueAsNumber
+   row.querySelector('strong').textContent=skip?'0 ₽':valid?price(amount):'…'
+   sum+=amount
+  }
+  kit.querySelector('.barTotal20 b').textContent=ok?'от '+price(sum):'…'
+  for(const btn of [buy,ask,more])btn.disabled=!ok
+  buy.dataset.items=JSON.stringify(items)
+  return {items,sum,ok}
+ }
+ function fromPrimary(){
+  chosen.value=primary.value;update()
+ }
+ primary.addEventListener('input',fromPrimary)
+ document.addEventListener('click',e=>{
+  if(e.target.closest('.seatDetail [data-act="less"],.seatDetail [data-act="more"],.seatDetail [data-act^="batch:"]'))fromPrimary()
+ })
+ kit.addEventListener('input',e=>{
+  if(e.target===chosen){
+   primary.value=chosen.value
+   primary.dispatchEvent(new Event('input',{bubbles:true}))
+  }else update()
+ })
+ kit.addEventListener('click',e=>{
+  const step=e.target.closest('[data-bar-delta]')
+  if(!step)return
+  const field=step.parentElement.querySelector('input')
+  field.value=Math.min(99999,Math.max(1,Math.floor(+field.value)+Number(step.dataset.barDelta)))
+  field.dispatchEvent(new Event('input',{bubbles:true}))
+ })
+ more.onclick=()=>{
+  const {items,ok}=update()
+  if(!ok)return
+  add(items)
+  location.assign(new URL('katalog/',document.baseURI))
+ }
+ ask.onclick=()=>{
+  const {items,sum,ok}=update()
+  if(!ok)return
+  const lines=Object.entries(items).map(([k,n])=>db[k][0]+extra18(k)+' × '+n+' шт.').join('\n')
+  openLead20('Прошу рассчитать комплект на сутки.\n'+lines+'\nАренда от '+price(sum)+'. Печать, доставка и монтаж отдельно.')
+ }
+ fromPrimary()
+})()
+
+;(()=>{
+ const variant=new URLSearchParams(location.search).get('form')
+ if(/^[1-6]$/.test(variant)&&$('#order'))$('#order').dataset.variant=variant
+ $('#tender20')?.addEventListener('click',()=>{
+   const sample=window.getPuffDesign?.()
+   const note=sample&&(sample.changed||$('#puffOrder')?.dataset.chosen)?tender18():''
+   openLead20('Нужно КП для тендера. Прошу указать аренду, изготовление, монтаж и доставку отдельными строками. Пришлю ТЗ и срок подачи.'+(note?'\n'+note:''))
+ })
+ $('#directPromo20')?.addEventListener('click',()=>{
+   const list=JSON.parse($('.proposal19 [data-items]').dataset.items)
+   const sum=Object.entries(list).reduce((a,[k,n])=>a+db[k][1]*n,0)
+   openLead20('Прошу рассчитать промозону на 1 день.\n'+Object.entries(list).map(([k,n])=>db[k][0]+' × '+n).join('\n')+'\nАренда от '+price(sum)+'. Прошу отдельно указать печать, доставку и монтаж.')
+ })
+ if($('#stations.food20')){
+   const chosen=new Set(),guests=$('#guests20')
+   const receipt=()=>chosen.size?dishes20.filter(a=>chosen.has(a[0])).map(a=>a[1]).join(', '):'Поможем составить меню под ваш бюджет'
+   const draw=()=>{
+    for(const b of $$('[data-dish]')){
+      const yes=chosen.has(b.dataset.dish)
+      b.setAttribute('aria-pressed',String(yes))
+      b.innerHTML=yes?'✓ В меню':I('add')+'Добавить'
+    }
+    $('#dishList20').textContent=receipt()
+    const note=$('#quoteText')
+    note.hidden=!chosen.size
+    note.textContent=chosen.size?receipt()+' · '+word(+guests.value,'гость','гостя','гостей'):''
+   }
+   const ask=()=>{if(guests.reportValidity())openLead20('Нужен выездной кейтеринг на '+word(+guests.value,'человека','человека','человек')+'. '+(chosen.size?receipt()+'.':'Помогите подобрать угощения.')+' Рассчитайте меню с персоналом, доставкой и оборудованием.')}
+   $$('[data-dish]').forEach(b=>b.onclick=()=>{const id=b.dataset.dish;if(chosen.has(id))chosen.delete(id);else chosen.add(id);draw()})
+   if(new URLSearchParams(location.search).get('menu')==='popcorn')chosen.add('popcorn')
+   guests.oninput=draw;draw()
+   $('#quoteFood20').onclick=ask
+   const c=$('.hero15 .btn.red')
+   if(c)c.addEventListener('click',e=>{e.stopPropagation();e.preventDefault();ask()})
+   wireForm($('#order .quickForm'),()=>('Выездной кейтеринг, гостей '+(guests.value||'уточним')+'. '+(chosen.size?receipt():'Подберите меню.')))
+ }
+ const root=$('.guide20')
+ if(!root)return
+ const launcher=root.querySelector('.open20'),panel=$('#helpPanel20'),log=root.querySelector('.chat20'),tips=root.querySelector('.tips20'),input=root.querySelector('input')
+ const showChat=on=>{launcher.setAttribute('aria-expanded',String(on));panel.hidden=!on;if(on)input.focus({preventScroll:true});else launcher.focus({preventScroll:true})}
+ let last='',topic='',occasion=''
+ const say=(txt,mine=false)=>{
+  const bubble=document.createElement('p');bubble.className=mine?'client20':'bot20'
+  bubble.textContent=txt;log.append(bubble);log.scrollTop=log.scrollHeight
+ }
+ const actions=entries=>{
+   tips.replaceChildren()
+   for(const [text,act] of entries){
+    const l=document.createElement(act.includes('/')?'a':'button');l.textContent=text;l.className='tip20'
+    if(act.includes('/'))l.href=act
+    else{l.type='button';l.onclick=()=>reply(act==='manager'?'Менеджер':text)}
+    tips.append(l)
+   }
+ }
+ const manager=['Связаться с менеджером','manager']
+ const standard=()=>actions([['Подобрать набор','set'],['Сколько стоит доставка?','address'],['Брендинг','logo'],manager])
+ function reply(text){
+   if(!text.trim())return
+   say(text,true)
+   const t=normalized(text)
+   if(/менедж|живой человек|перезвон|связаться|позвон|оператор/.test(t)){
+     showChat(false)
+     openLead20([pageOrder(),topic,last&&last!==topic?'Мой вопрос: '+last:''].filter(Boolean).join('\n'))
+     return
+   }
+   last=text
+   const guests=t.match(/\b(\d{1,5})\b/)
+   if(/^(привет|добрый день|здравствуйте|добрый вечер|доброе утро)[!. ]*$/.test(t)){
+    say('Здравствуйте! Расскажите, что за событие и сколько гостей ожидаете. Можно сразу выбрать раздел.');standard()
+   }else if(/достав|монтаж|привез|самовывоз/.test(t)){
+    say('Для расчёта нужны адрес, время заезда и условия разгрузки. Уточните, есть ли ступеньки и грузовой лифт.');actions([['Условия проката','usloviya/'],manager])
+   }else if(/бренд|печать|логотип|нанес/.test(t)){
+    say('Какой предмет хотите оформить? Можно загрузить логотип, выбрать цвет и сразу запросить расчёт.');actions([['Шатёр','brending/?model=pagoda#puff3d'],['Стойка','brending/?model=counter#puff3d'],['Пуф','brending/?model=puff#puff3d'],manager])
+   }else if(/персон|ведущ|дидже|бармен|анимат/.test(t)){
+    say('Можно пригласить одного специалиста или команду. Для расчёта укажите программу и сколько часов нужно отработать.');actions([['Специалисты и цены','personal/#team15'],manager])
+   }else if(/фуд|попкорн|кейтер|еда|меню|угощ/.test(t)){
+    say('Выберите станции и число гостей. Менеджер рассчитает угощения, персонал и оборудование.');actions([['Выбрать угощения','fankeytering/#stations'],manager])
+   }else if(/стул|стуль|шатер|шатры|стойк|пуфик|мебель|площадк/.test(t)){
+    const row=/стул|стуль/.test(t)?['Стулья','katalog/stulya/']:/шатер|шатры/.test(t)?['Шатры','katalog/shatry/']:/стойк/.test(t)?['Барные стойки','katalog/barnye-stoyki/']:/площадк/.test(t)?['Подбор площадки','ploshchadki/']:['Мебель','katalog/mebel/']
+    say('Вот подходящий раздел. Если нужна помощь с выбором, передайте менеджеру ваш вопрос.');actions([row,manager])
+   }else if(/скидк/.test(t)){
+    say('За заказ через форму действует скидка 5%. Выберите «Связаться с менеджером», введите телефон и нажмите «Получить скидку 5%».');actions([manager])
+   }else if(/набор|готов|подобр|свадь|праздник|корпоратив|фестиваль/.test(t)||guests){
+    const kind=/свадь/.test(t)?'svadba':/корпоратив/.test(t)?'korporativ':/фестивал/.test(t)?'koncert-festival':''
+    if(kind)occasion=kind
+    topic=guests&&topic&&!kind&&/^\d+/.test(t)?topic+', '+text+' гостей':text
+    if(guests){say('В подборке можно уточнить повод, площадку и бюджет. Учитываю число гостей: '+Number(guests[1])+'.');actions([['Подобрать набор','gotovye-nabory/?gosti='+Number(guests[1])+(occasion?'&povod='+occasion:'')],manager])}
+    else{say('Сколько гостей вы ждёте? Напишите число или выберите готовый набор по поводу и бюджету.');actions([['Все наборы','gotovye-nabory/'],['50 гостей','50'],manager])}
+   }else{
+    say('С таким вопросом поможет менеджер. Могу подготовить текст для него или помочь с выбором раздела.');standard()
+   }
+ }
+ launcher.onclick=()=>{if(panel.hidden&&!log.childNodes.length){say('Привет! Что планируете и сколько будет гостей? Помогу найти оборудование или собрать набор.');standard()}showChat(panel.hidden)}
+ root.querySelector('.close20').onclick=()=>showChat(false)
+ root.querySelector('form').onsubmit=e=>{e.preventDefault();reply(input.value);input.value=''}
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)showChat(false)})
+ document.addEventListener('pointerdown',e=>{if(!panel.hidden&&!root.contains(e.target)){launcher.setAttribute('aria-expanded','false');panel.hidden=true}})
+})()
+
+;(()=>{
+ const form=document.querySelector('#order.lead20')
+ const card=form?.querySelector('.voucher20')
+ if(form&&card){
+   const variant=form.dataset.variant
+   if(variant==='2')form.querySelector('.connect19').append(card)
+   if(['4','6'].includes(variant))form.querySelector('.connect19').prepend(card)
+ }
+ const goods=new URLSearchParams(location.search).get('goods')
+ if(/^[1-6]$/.test(goods))document.documentElement.dataset.goods=goods
+})()
+;(()=>{
+ if(document.documentElement.dataset.goods!=='5')return
+ function pairs20(){
+  for(const a of document.querySelectorAll('.goodsGrid article .objectPhoto')){
+   if(a.parentElement.nextElementSibling?.classList.contains('pair20')||!a.querySelector('.live18'))continue
+   const frame=a.parentElement,group=document.createElement('div')
+   group.className='pair20'
+   const first=document.createElement('button'),second=document.createElement('button')
+   for(const [which,b,label] of [[false,first,'Предмет'],[true,second,a.querySelector('.tag18')?.textContent?.includes('логотип')?'С логотипом':'Ещё фото']]){
+    b.type='button';b.textContent=label;b.setAttribute('aria-pressed',String(!which))
+    b.onclick=()=>{frame.classList.toggle('showLive20',which);first.setAttribute('aria-pressed',String(!which));second.setAttribute('aria-pressed',String(which))}
+    group.append(b)
+   }
+   frame.after(group)
+  }
+ }
+ pairs20()
+ const grid=document.querySelector('.goodsGrid')
+ if(grid)new MutationObserver(pairs20).observe(grid,{childList:true})
+})()
+document.querySelector('.showGrid20')?.addEventListener('click',()=>{
+ const filter=topGroup
+ stack(()=>show(filter?popularLabels[filter]:'Чаще всего заказывают','<div class="grid reviewGrid20">'+popular20(filter).map(k=>product(k)).join('')+'</div>',true))
+})
