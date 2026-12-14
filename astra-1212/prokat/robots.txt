@@ -1,0 +1,4 @@
+# Preview. The HTML pages carry noindex,nofollow. Do not block access to the meta tags.
+# A robots.txt file only takes effect at the host root. No preview sitemap submission.
+User-agent: *
+Disallow:

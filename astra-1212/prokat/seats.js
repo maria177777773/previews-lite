@@ -88,11 +88,11 @@ if($('.seatDetail')){
      caption.hidden=v!=='1'||ph18[k][2]==='exact'
      caption.textContent=b.getAttribute('aria-label')
     }
-    img.src=b.querySelector('img').src
+    img.alt=b.querySelector('img').alt;img.src=b.querySelector('img').src
     $$('.filmstrip .frame').forEach(t=>t.classList.toggle('active',t===b))
     animate();break
    }
-   case 'zoom':stack(()=>show(db[k][0],pic(main.querySelector('img').src,db[k][0],'zoomPhoto',false),true));break
+   case 'zoom':stack(()=>show(db[k][0],pic(main.querySelector('img').src,main.querySelector('img').alt,'zoomPhoto',false),true));break
   }
  })
  if($('.variants')){
@@ -198,89 +198,123 @@ if($('.seatDetail')){
  window.refreshBag26=receipt
  receipt()
  const panel=()=>document.querySelector('.room26')
- let mode=0,n=12
- const qty=()=>$('#units')||$('#quickCount')
+ if(!panel())return
+ const only=panel().hasAttribute('data-tables'),qty=()=>$('#units')||$('#quickCount')
+ let mode=2,n=48,manual=0,columns=0
+ const word=(v,a,b,c)=>v+' '+(v%100>=11&&v%100<=14?c:v%10===1?a:v%10>=2&&v%10<=4?b:c)
+ const countTables=x=>word(x,'стол','стола','столов')
+ const countSeats=x=>word(x,'стул','стула','стульев')
+ const maxSeats=()=>manual||(n<=24?6:n<=80?8:12)
+ const needed=()=>only?Math.ceil(n/maxSeats()):n
+ const clamp=t=>Math.max(1,Math.min(500,Math.round(t)||1))
  function paint(){
-  const root=panel()
-  if(!root)return
-  const num=$('#count26'),chart=$('.draw26'),choose=$('.apply26')
-  num.value=n
+  const root=panel(),num=$('#count26'),chart=$('.draw26'),choose=$('.apply26')
+  if(document.activeElement!==num||num.value!=='')num.value=n
   root.querySelectorAll('[data-move]').forEach(b=>b.disabled=+b.dataset.move<0?n<=1:n>=500)
-  root.querySelectorAll('[data-mode],[data-count]').forEach(b=>b.setAttribute('aria-pressed',String(b.hasAttribute('data-mode')?+b.dataset.mode===mode:+b.dataset.count===n)))
-  const svg=[],gap=1.28
+  const table=mode===2,walk=mode===1,cap=maxSeats(),set=Math.ceil(n/cap)
+  $('.capacity27').hidden=!table
+  $('.columns27').hidden=table
+  root.querySelectorAll('[data-mode],[data-count],[data-cap],[data-col]').forEach(b=>{
+   const d=b.dataset
+   b.setAttribute('aria-pressed',String('mode'in d?+d.mode===mode:'count'in d?+d.count===n:'col'in d?+d.col===columns:+d.cap===manual))
+  })
+  const svg=[],gap=1.6
   const seat=(x,y,r=0)=>svg.push('<use href="#chair26" x="'+x+'" y="'+y+'" transform="rotate('+r+' '+x+' '+y+')"/>')
-  let width,height,legend
-  const table=mode===2,walk=mode===1
-  $('.front26').textContent=table?'Вид сверху':walk?'Арка':'Сцена'
+  let width,height,legend,hint
+  const front=$('.front26')
+  front.textContent=table?'Круглые столы':walk?'Арка':'Сцена'
   if(table){
-   const count=Math.ceil(n/12),cols=Math.ceil(Math.sqrt(count*1.1)),rows=Math.ceil(count/cols)
-   width=cols*7.9;height=rows*4.4
-   for(let j=0;j<count;j++){
-    const m=Math.floor(n/count)+(j<n%count?1:0),x=(j%cols+.5)*7.9,y=(Math.floor(j/cols)+.5)*4.4
-    const l=Math.max(2,Math.ceil(m/2))
-    svg.push('<rect x="'+(x-l/2)+'" y="'+(y-.68)+'" width="'+l+'" height="1.36" rx=".26" fill="#fff" stroke="#90cfc8" stroke-width=".08"/>')
-    for(let i=0;i<m;i++)seat(x+Math.floor(i/2)-(Math.floor((m+(i%2?0:1))/2)-1)/2,y+(i%2?-1.24:1.24),i%2?180:0)
+   const cols=Math.min(set,Math.round(Math.sqrt(set*1.35))),rows=Math.ceil(set/cols)
+   const seats=Math.floor(n/set),extra=n%set,dist=cap===6?1.36:cap===8?1.65:2.17
+   const ww=dist*2+2.35,hh=ww-.25
+   width=cols*ww;height=rows*hh
+   const precision=set>24?1.1:.88
+   for(let j=0;j<set;j++){
+    const m=seats+(j<extra?1:0),row=Math.floor(j/cols),last=Math.min(cols,set-row*cols)
+    const x=(j%cols+.5+(cols-last)/2)*ww,y=(row+.5)*hh
+    svg.push('<circle cx="'+x+'" cy="'+y+'" r="'+(dist-.51)+'" fill="#dbf6f2" stroke="#90d5cd" stroke-width=".046"/><text transform="translate('+x+' '+y+') scale('+(precision/16)+')" text-anchor="middle" dy=".35em" font-size="16" font-weight="650" fill="#0b665e">'+m+'</text>')
+    for(let i=0;i<m;i++){
+     const a=i*2*Math.PI/m
+     seat(x+Math.sin(a)*dist,y-Math.cos(a)*dist,180+i*360/m)
+    }
    }
-   legend=word(count,'стол','стола','столов')+' · '+(n%count?Math.floor(n/count)+' или ':'по ')+word(Math.ceil(n/count),n%count?'место':'месту','места','мест')
-   $('.hint26').textContent='За одним столом до 12 человек, по шесть с длинных сторон. Сверьте длину столов с шириной выбранных стульев.'
+   legend=countTables(set)+' · '+countSeats(n)
+   const lines=extra?countTables(extra)+' по '+(seats+1)+' и '+countTables(set-extra)+' по '+seats:countTables(set)+' по '+seats
+   $('.split27').textContent=lines+' '+(extra?'чел.':(seats===1?'гостю':seats<=4?'гостя':'гостей'))
+   const max=Math.ceil(n/set)
+   hint='За столом диаметром 180 см на одного гостя приходится около '+Math.floor(180*Math.PI/max)+' см по краю. '+(max>10?'Это плотная посадка. Для широких стульев или объёмной сервировки выберите 8 мест.':max<5?'Для небольшой компании можно выбрать стол меньшего диаметра.':'Сравните это расстояние с шириной стула, включая подлокотники.')
   }else{
-   let per=n<=3?n:Math.min(walk?24:30,Math.max(4,Math.round(Math.sqrt(n*(walk?1.12:1.52))/2)*2))
-   let rows=Math.ceil(n/per),blocks=walk&&n>1?2:Math.ceil(per/10)
-   width=per+1+(blocks-1)*gap;height=rows*1.4+.3
+   const per=Math.min(n,columns||Math.min(walk?24:30,Math.max(4,Math.round(Math.sqrt(n*(walk?1.12:1.52))/2)*2)))
+   const rows=Math.ceil(n/per),blocks=walk&&n>1?2:Math.ceil(per/10)
+   width=per+1+(blocks-1)*gap;height=rows*1.45+.35
    for(let j=0;j<rows;j++){
     const size=Math.min(n-j*per,per)
     for(let i=0;i<size;i++){
      let x=(width-size)/2+i+.5
      if(blocks===2)x+=(i<Math.ceil(size/2)?-gap/2:gap/2)-(size%2)/2
      if(blocks===3)x+=i<Math.round(size/3)?-gap:i>=size-Math.round(size/3)?gap:0
-     seat(x,.85+j*1.4)
+     seat(x,.85+j*1.45)
     }
    }
    const rest=n%per
-   legend=word(Math.floor(n/per),'ряд','ряда','рядов')+' по '+per+(rest?' + '+word(rest,'место','места','мест'):'')
-   $('.hint26').textContent=walk?'Оставьте проход к арке. Его ширину согласуйте с парой и фотографом.':'Разверните стулья к выступающему. Проверьте с последнего ряда, видны ли сцена и нижний край экрана.'
+   legend=word(rows,'ряд','ряда','рядов')+' · '+countSeats(n)
+   $('.split27').textContent=word(Math.floor(n/per),'ряд','ряда','рядов')+' по '+per+(rest?' и последний ряд на '+word(rest,'место','места','мест'):'')
+   hint=walk?'Оставьте центральный проход свободным. Сверьте его ширину с площадкой и проверьте, где будет стоять фотограф.':'Проверьте с последнего ряда, видны ли сцена и нижний край экрана. Оставьте свободными проходы к выходам.'
   }
+  $('.hint26').textContent=hint
   chart.setAttribute('viewBox','0 0 '+width+' '+height)
-  chart.setAttribute('aria-label',n+' шт. · '+legend)
-  chart.innerHTML='<defs><g id="chair26" stroke="#096760" stroke-width=".064"><rect x="-.36" y="-.36" width=".72" height=".65" rx=".14" fill="#71d5c9"/><rect x="-.39" y=".15" width=".78" height=".19" rx=".08" fill="#fff"/></g></defs>'+svg.join('')
+  chart.setAttribute('aria-label',legend+'. '+$('.split27').textContent)
+  chart.innerHTML='<defs><g id="chair26" stroke="#096760" stroke-width=".044"><rect x="-.36" y="-.36" width=".72" height=".65" rx=".14" fill="#259890"/><rect x="-.39" y=".15" width=".78" height=".19" rx=".08" fill="#fff"/></g></defs>'+svg.join('')
   $('.caption26').textContent=legend
-  const input=qty(),k=$('.seatDetail')?.dataset.key
+  const input=qty(),k=$('.seatDetail')?.dataset.key,amount=needed()
   choose.hidden=!input || k==='ps-d1f925e6'
-  choose.disabled=!!input&&input.valueAsNumber===n
-  choose.textContent=(choose.disabled?'Выбрано ':'Выбрать ')+n+' шт.'+(k&&!quote24(k)?' · от '+price(amountFor24(k,n)):'')
+  choose.disabled=!!input&&input.valueAsNumber===amount
+  choose.textContent=(choose.disabled?'Выбрано ':'Выбрать ')+amount+' шт.'+(k&&!quote24(k)?' · от '+price(amountFor24(k,amount)):'')
+  const link=$('.related27')
+  link.hidden=!table
+  if(table){
+   const key=only?'ps-197d9873':'ps-874676d2'
+   link.textContent=(only?'Стулья Кьявари, '+n:'Столы Ø 180 см, '+set)+' шт. от '+price(amountFor24(key,only?n:set))+' ↗'
+   link.href=(only?'katalog/stulya/chiavari-mahogany/':'katalog/stoly/banketnyy-stol-180-sm/')+'?v=27&guests='+n+'&cap='+manual+'#plans22'
+  }
  }
  function reflect(){
-  if(!panel())return
-  const q=qty()?.valueAsNumber
-  if(q>=1&&q<=500&&Number.isInteger(q))n=q
+  if(!only){
+   const q=qty()?.valueAsNumber
+   if(Number.isInteger(q)&&q>=1&&q<=500)n=q
+  }
   paint()
  }
  window.fromOrder26=reflect
- const clamp=t=>Math.max(1,Math.min(500,Math.round(t)||1))
  document.addEventListener('click',e=>{
   const b=e.target.closest('.room26 button')
   if(!b)return
-  if(b.matches('[data-count]'))n=+b.dataset.count
-  if(b.matches('[data-mode]'))mode=+b.dataset.mode
-  if(b.matches('[data-move]'))n=clamp(n+Number(b.dataset.move))
+  const d=b.dataset
+  if('count'in d)n=+d.count
+  if('mode'in d)mode=+d.mode
+  if('cap'in d)manual=+d.cap
+  if('col'in d)columns=+d.col
+  if('move'in d)n=clamp(n+Number(d.move))
   if(b.matches('.apply26')){
    const input=qty()
-   input.value=n
+   input.value=needed()
    input.dispatchEvent(new Event('input',{bubbles:true}))
-   notify('Выбрано '+n+' шт. · Цена пересчитана')
+   notify('Выбрано '+needed()+' шт. · Цена пересчитана')
   }
   paint()
  })
  document.addEventListener('input',e=>{
-  if(e.target.id==='count26'&&e.target.value!==''){
-    n=clamp(e.target.valueAsNumber);paint()
-  }
+  if(e.target.id==='count26'&&e.target.value!==''){n=clamp(e.target.valueAsNumber);paint()}
   if(e.target.id==='quickCount')reflect()
  })
- document.addEventListener('focusout',e=>{if(e.target.id==='count26'&&!e.target.value)paint()})
+ document.addEventListener('focusout',e=>{if(e.target.id==='count26')$('#count26').value=n})
+ const init=new URLSearchParams(location.search)
+ if(init.get('guests'))n=clamp(+init.get('guests'))
+ if([6,8,12].includes(+init.get('cap')))manual=+init.get('cap')
  paint()
  if(location.hash==='#plans22'){
   const plan=$('#plans22')
-  if(plan?.matches('details')){plan.open=true;plan.scrollIntoView({block:'center'})}
+  if(plan?.matches('details'))plan.open=true
+  plan?.scrollIntoView({block:'center'})
  }
 })()

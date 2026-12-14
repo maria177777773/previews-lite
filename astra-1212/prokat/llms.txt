@@ -1,0 +1,77 @@
+# Прокат Столица
+
+> Предпросмотр. Страницы закрыты от индексации.
+
+> Аренда оборудования и услуги для мероприятий в Москве и области. Тарифы, сроки и условия указаны на страницах позиций. Наличие на дату нужно уточнить.
+
+## Заказ и подбор
+
+- [Главная](https://maria177777773.github.io/previews-lite/astra-1212/prokat/)
+- [Каталог проката](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/)
+- [Готовые наборы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/gotovye-nabory/)
+- [Все поводы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/prazdniki/)
+- [Аренда и доставка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/usloviya/)
+- [Подбор площадки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/ploshchadki/)
+- [Все готовые наборы по событиям](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/nabory.txt)
+
+## Разделы каталога
+
+- [Аттракционы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/attrakciony.txt) · 579 поз.
+- [Барные стойки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/barnye-stoyki.txt) · 11 поз.
+- [Декор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/dekor.txt) · 72 поз.
+- [Диджитал](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/didzhital.txt) · 34 поз.
+- [Ёлки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/elki.txt) · 17 поз.
+- [Звук](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/zvuk.txt) · 86 поз.
+- [Кейтеринг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/kejtering.txt) · 184 поз.
+- [Мебель](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/mebel.txt) · 170 поз.
+- [Персонал](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/personal.txt) · 12 поз.
+- [Пуфы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/pufy.txt) · 4 поз.
+- [Свет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/svet.txt) · 49 поз.
+- [Столы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stoly.txt) · 50 поз.
+- [Стулья](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stulya.txt) · 67 поз.
+- [Сцены](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stseny.txt) · 23 поз.
+- [Фотобудки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/fotobudki.txt) · 41 поз.
+- [Фотозоны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/fotozony.txt) · 307 поз.
+- [Шатры и тенты](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/shatry.txt) · 138 поз.
+- [Экраны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/ekrany.txt) · 48 поз.
+
+## Поводы и услуги
+
+- [1 Мая](https://maria177777773.github.io/previews-lite/astra-1212/prokat/1-maya/)
+- [1 сентября](https://maria177777773.github.io/previews-lite/astra-1212/prokat/1-sentyabrya/)
+- [14 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/14-fevralya/)
+- [23 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/23-fevralya/)
+- [8 Марта](https://maria177777773.github.io/previews-lite/astra-1212/prokat/8-marta/)
+- [9 Мая](https://maria177777773.github.io/previews-lite/astra-1212/prokat/9-maya/)
+- [Аренда стоек с логотипом](https://maria177777773.github.io/previews-lite/astra-1212/prokat/brending/stoyki/)
+- [Аренда шатров с логотипом](https://maria177777773.github.io/previews-lite/astra-1212/prokat/brending/shatry/)
+- [Брендинг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/brending/)
+- [Выпускной](https://maria177777773.github.io/previews-lite/astra-1212/prokat/vypusknoj/)
+- [Гендер-пати](https://maria177777773.github.io/previews-lite/astra-1212/prokat/gender-pati/)
+- [День банковского работника](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-bankovskogo-rabotnika/)
+- [День города Москвы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-goroda-moskvy/)
+- [День защиты детей](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-zashchity-detej/)
+- [День компании](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-kompanii/)
+- [День космонавтики](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-kosmonavtiki/)
+- [День матери](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-materi/)
+- [День рождения](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-rozhdeniya/)
+- [День учителя](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-uchitelya/)
+- [День энергетика](https://maria177777773.github.io/previews-lite/astra-1212/prokat/den-energetika/)
+- [Детский праздник](https://maria177777773.github.io/previews-lite/astra-1212/prokat/detskij-prazdnik/)
+- [Конференция и выставка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/konferenciya-vystavka/)
+- [Концерт и фестиваль](https://maria177777773.github.io/previews-lite/astra-1212/prokat/koncert-festival/)
+- [Корпоратив](https://maria177777773.github.io/previews-lite/astra-1212/prokat/korporativ/)
+- [Масленица](https://maria177777773.github.io/previews-lite/astra-1212/prokat/maslenitsa/)
+- [Новый год](https://maria177777773.github.io/previews-lite/astra-1212/prokat/novyj-god/)
+- [Праздник на улице](https://maria177777773.github.io/previews-lite/astra-1212/prokat/prazdnik-na-ulice/)
+- [Рождество и детские ёлки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/rozhdestvo/)
+- [Свадьба](https://maria177777773.github.io/previews-lite/astra-1212/prokat/svadba/)
+- [Спортивное мероприятие](https://maria177777773.github.io/previews-lite/astra-1212/prokat/sportivnoe-meropriyatie/)
+- [Татьянин день](https://maria177777773.github.io/previews-lite/astra-1212/prokat/tatyanin-den/)
+- [Тимбилдинг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/timbilding/)
+- [Фан-кейтеринг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/fankeytering/)
+- [Хэллоуин](https://maria177777773.github.io/previews-lite/astra-1212/prokat/hellouin/)
+
+## Optional
+
+- [XML-карта клиентских страниц](https://maria177777773.github.io/previews-lite/astra-1212/prokat/sitemap.xml)

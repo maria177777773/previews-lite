@@ -1,0 +1,617 @@
+# Прокат Столица. Аттракционы
+
+> Предпросмотр. Страницы закрыты от индексации.
+
+> Базовые ставки в рублях. Условия доставки и монтажа уточняйте отдельно.
+
+## Раздел
+
+- [Аттракционы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/)
+- [Аренда и доставка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/usloviya/)
+- [Все разделы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms.txt)
+
+## VR и симуляторы
+
+- [VR «Баскетбол»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-basketbol/) · от 20 000 ₽ за сутки
+- [VR «Головоломки в пространстве»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-golovolomki-v-prostranstve/) · от 39 000 ₽ за сутки
+- [VR «Горизонты вселенной»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-gorizonty-vselennoy/) · от 39 000 ₽ за сутки
+- [VR «Грави-платформа»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-gravi-platforma/) · от 65 000 ₽ за сутки
+- [VR «Грызуны против Дуба»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-gryzuny-protiv-duba/) · от 37 000 ₽ за сутки
+- [VR «Забавные коллективные квесты»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-zabavnye-kollektivnye-kvesty/) · от 40 000 ₽ за сутки
+- [VR «Зомби Хорор: МЕТРО»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-zombi-horor-metro/) · от 41 000 ₽ за сутки
+- [VR «Инопланетное вторжение»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-inoplanetnoe-vtorzhenie/) · от 41 000 ₽ за сутки
+- [VR «Картина масляными красками»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-kartina-maslyanymi-kraskami/) · от 39 000 ₽ за сутки
+- [VR «Космо дуэль»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-kosmo-duel/) · от 79 000 ₽ за сутки
+- [VR «Медитация»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-meditatsiya/) · от 42 000 ₽ за сутки
+- [VR «Новогодние снежки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-novogodnie-snezhki/) · от 39 000 ₽ за сутки
+- [VR «образовательный планетарий»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-obrazovatel-nyy-planetariy/) · от 54 000 ₽ за сутки
+- [VR «Платформа»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-platforma/) · от 74 000 ₽ за сутки
+- [VR «Помощник Санты»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-pomoschnik-santy/) · от 39 000 ₽ за сутки
+- [VR «Путешествие по природе»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-puteshestvie-po-prirode/) · от 36 000 ₽ за сутки
+- [VR «Релакс на Байдарке»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-relaks-na-baydarke/) · от 35 000 ₽ за сутки
+- [VR «Ритуал»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-ritual/) · от 39 000 ₽ за сутки
+- [VR «Саботаж»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-sabotazh/) · от 140 000 ₽ за сутки
+- [VR «Симулятор кота»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-simulyator-kota/) · от 41 000 ₽ за сутки
+- [VR «Симулятор профессий»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-simulyator-professiy/) · от 20 000 ₽ за сутки
+- [VR «Снежная битва»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-snezhnaya-bitva/) · от 21 000 ₽ за сутки
+- [VR «Снежная крепость»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-snezhnaya-krepost/) · от 41 000 ₽ за сутки
+- [VR «Спорт»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-sport/) · от 41 000 ₽ за сутки
+- [VR «Шторм 5D»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-shtorm-5d/) · от 129 000 ₽ за сутки
+- [VR «Экзорцист»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-ekzortsist/) · от 39 000 ₽ за сутки
+- [VR «Эльфийские Лучники»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-el-fiyskie-luchniki/) · от 20 000 ₽ за сутки
+- [VR Авиасимулятор-глайдер 2.0](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-aviasimulyator-glayder-2-0/) · от 80 000 ₽ за 3 часа
+- [VR Граффити](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-graffiti/) · от 43 000 ₽ за сутки
+- [VR игра «Джон Уик»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-igra-dzhon-uik/) · от 20 000 ₽ за сутки
+- [VR Казино](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-kazino/) · от 21 000 ₽ за сутки
+- [VR Медитация: прогулки по природе](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-meditatsiya-progulki-po-prirode/) · от 20 000 ₽ за сутки
+- [VR Прогулки по планете](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-progulki-po-planete/) · от 21 000 ₽ за сутки
+- [VR Симулятор лыж](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-simulyator-lyzh/) · от 20 000 ₽ за сутки
+- [VR Тимбилдинг «Сапёр»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-timbilding-saper/) · от 42 000 ₽ за сутки
+- [VR шаттл VIP](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-shattl-vip/) · от 81 000 ₽ за сутки
+- [VR шаттл красный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-shattl-krasnyy/) · от 65 000 ₽ за сутки
+- [VR шлем](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vr-shlem/) · от 2 700 ₽ за сутки
+- [Xbox 360](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/xbox-360/) · от 11 000 ₽ за сутки
+- [Xbox «Космические игры»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/xbox-kosmicheskie-igry/) · от 10 000 ₽ за сутки
+- [Авиасимулятор VR](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aviasimulyator-vr/) · от 39 000 ₽ за сутки
+- [Автосимулятор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtosimulyator/) · от 26 000 ₽ за 3 часа
+- [Автосимулятор VR](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtosimulyator-vr/) · от 38 000 ₽ за сутки
+- [Виртуальный вратарь](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/virtual-nyy-vratar/) · от 21 000 ₽ за сутки
+- [Виртуальный стрелок](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/virtual-nyy-strelok/) · от 34 000 ₽ за сутки
+- [Живопись VR](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zhivopis-vr/) · от 59 000 ₽ за сутки
+- [Приставка X-Box One и 360](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pristavka-x-box-one-i-360/) · от 11 000 ₽ за сутки
+- [Симулятор горных лыж](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simulyator-gornyh-lyzh/) · от 40 000 ₽ за 6 часов
+- [Симулятор лыж](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simulyator-lyzh/) · от 49 000 ₽ за сутки
+- [Симулятор полета Глайдер VR](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simulyator-poleta-glayder-vr/) · от 80 000 ₽ за сутки
+- [Симулятор скейтборда](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simulyator-skeytborda/) · от 17 000 ₽ за сутки
+- [Симулятор сноуборда](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simulyator-snouborda/) · от 33 000 ₽ за сутки
+- [Футбол VR](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-vr/) · от 23 000 ₽ за сутки
+
+## Батуты и надувные
+
+- [Автодром надувной](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtodrom-naduvnoy/) · от 22 000 ₽ за сутки
+- [Баскетбол надувной](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/basketbol-naduvnoy/) · от 7 000 ₽ за сутки
+- [Батут «Бокс»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-boks/) · от 38 000 ₽ за сутки
+- [Батут «Водный мир»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-vodnyy-mir/) · от 49 000 ₽ за сутки
+- [Батут «Домик Санты»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-domik-santy/) · от 47 500 ₽ за сутки
+- [Батут «Замок Принцессы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-zamok-printsessy/) · от 24 500 ₽ за сутки
+- [Батут «Конфетный домик»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-konfetnyy-domik/) · от 27 500 ₽ за сутки
+- [Батут «Матрешка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-matreshka/) · от 18 000 ₽ за сутки
+- [Батут «Новогодние сани»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-novogodnie-sani/) · от 35 000 ₽ за сутки
+- [Батут «Панда»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-panda/) · от 18 000 ₽ за сутки
+- [Батут «Санта»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-santa/) · от 29 500 ₽ за сутки
+- [Батут «Сафари»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-safari/) · от 18 000 ₽ за сутки
+- [Батут «Танк»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-tank/) · от 44 000 ₽ за сутки
+- [Батут «Футболисты»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-futbolisty/) · от 38 000 ₽ за сутки
+- [Батут Кенгуру «Трамплин»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-kenguru-tramplin/) · от 84 500 ₽ за сутки
+- [Батут Липучка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-lipuchka/) · от 44 000 ₽ за сутки
+- [Батут с горкой «Боксёры»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-boksery/) · от 54 000 ₽ за сутки
+- [Батут с горкой «Губка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-gubka/) · от 29 000 ₽ за сутки
+- [Батут с горкой «Зоопарк»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-zoopark/) · от 38 000 ₽ за сутки
+- [Батут с горкой «Кот в Сапогах»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-kot-v-sapogah/) · от 38 000 ₽ за сутки
+- [Батут с горкой «Локомотив»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-lokomotiv/) · от 17 000 ₽ за сутки
+- [Батут с горкой «Новогодняя сказка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-novogodnyaya-skazka/) · от 29 500 ₽ за сутки
+- [Батут с горкой «Пиратский остров»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-piratskiy-ostrov/) · от 48 000 ₽ за сутки
+- [Батут с горкой «Регби»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-regbi/) · от 44 000 ₽ за сутки
+- [Батут с горкой «Строители»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-stroiteli/) · от 42 000 ₽ за сутки
+- [Батут с горкой и сухим бассейном «Цирк»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-gorkoy-i-suhim-basseynom-tsirk/) · от 54 000 ₽ за сутки
+- [Батут с движущейся пастью «Акуна Матата»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-s-dvizhuscheysya-past-yu-akuna-matata/) · от 74 000 ₽ за сутки
+- [Батут-горка «Бэтмобиль»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-gorka-betmobil/) · от 220 000 ₽ за сутки
+- [Батут-манеж «Веселый художник»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batut-manezh-veselyy-hudozhnik/) · от 22 000 ₽ за сутки
+- [Водная горка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodnaya-gorka/) · от 125 000 ₽ за сутки
+- [Водный батут](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodnyy-batut/) · от 26 000 ₽ за сутки
+- [Ворота надувные](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vorota-naduvnye/) · от 4 300 ₽ за сутки
+- [Горка «Слоник»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gorka-slonik/) · от 14 500 ₽ за сутки
+- [Горка для зорбинга](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gorka-dlya-zorbinga/) · от 350 000 ₽ за сутки
+- [Горка-ледянка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gorka-ledyanka/) · от 104 500 ₽ за сутки
+- [Кони надувные](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/koni-naduvnye/) · от 4 300 ₽ за сутки
+- [Надувная горка «Башня»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-bashnya/) · от 29 000 ₽ за сутки
+- [Надувная горка «Детская»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-detskaya/) · от 24 000 ₽ за сутки
+- [Надувная горка «Зимняя сказка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-zimnyaya-skazka/) · от 104 500 ₽ за сутки
+- [Надувная горка «Змей Горыныч»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-zmey-gorynych/) · от 49 000 ₽ за сутки
+- [Надувная горка «Капитан Крюк»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-kapitan-kryuk/) · от 39 000 ₽ за сутки
+- [Надувная горка «Кукла с орешками»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-kukla-s-oreshkami/) · от 54 500 ₽ за сутки
+- [Надувная горка «Мишка лыжник»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-mishka-lyzhnik/) · от 104 500 ₽ за сутки
+- [Надувная горка «Радуга»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-gorka-raduga/) · от 29 500 ₽ за сутки
+- [Надувная ниндзя-полоса препятствий](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-nindzya-polosa-prepyatstviy/) · от 144 000 ₽ за сутки
+- [Надувная фигура «Петушок»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnaya-figura-petushok/) · от 27 000 ₽ за сутки
+- [Надувной батут «Пчелки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnoy-batut-pchelki/) · от 34 500 ₽ за сутки
+- [Надувной диван](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnoy-divan/) · от 950 ₽ за сутки
+- [Надувной Колокольчик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnoy-kolokol-chik/) · от 22 000 ₽ за сутки
+- [Надувной Пингвин](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnoy-pingvin/) · от 33 000 ₽ за сутки
+- [Надувной шар для воды](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnoy-shar-dlya-vody/) · от 39 000 ₽ за сутки
+- [Надувные водные качели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnye-vodnye-kacheli/) · от 25 000 ₽ за сутки
+- [Надувные качели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naduvnye-kacheli/) · от 44 000 ₽ за сутки
+- [Огромный батут «Акуна Матата»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ogromnyy-batut-akuna-matata/) · от 150 000 ₽ за сутки
+- [Пасхальная горка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pashal-naya-gorka/) · от 11 000 ₽ за сутки
+- [Поло с надувными лодками](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polo-s-naduvnymi-lodkami/) · от 75 000 ₽ за сутки
+- [Прямоугольный гимнастический батут](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pryamougol-nyy-gimnasticheskiy-batut/) · от 17 000 ₽ за сутки
+- [Скалодром горка «Бинокль»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-gorka-binokl/) · от 65 000 ₽ за сутки
+
+## Игровые автоматы
+
+- [Автомат «Баскетбол»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomat-basketbol/) · от 42 000 ₽ за сутки
+- [Автомат Баскетбол новогодний](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomat-basketbol-novogodniy/) · от 42 000 ₽ за 3 часа
+- [Автомат для зарядки телефонов](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomat-dlya-zaryadki-telefonov/) · от 5 500 ₽ за сутки
+- [Автомат с газировкой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomat-s-gazirovkoy/) · от 22 000 ₽ за сутки
+- [Автомат с игрушками](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomat-s-igrushkami/) · от 41 000 ₽ за сутки
+- [Автоматический двусторонний лайтбокс Light Up](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomaticheskiy-dvustoronniy-laytboks-light-up/) · от 8 100 ₽ за сутки
+- [Автоматический лайтбокс «Вспышка» двухсторонний](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomaticheskiy-laytboks-vspyshka-dvuhstoronniy/) · от 8 200 ₽ за сутки
+- [Автоматический тканевый стенд Light Up с односторонней печатью](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avtomaticheskiy-tkanevyy-stend-light-up-s-odnostoronney-pechat-yu/) · от 1 950 ₽ за сутки
+- [Игровой автомат Super Mario](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-super-mario/) · от 43 000 ₽ за 6 часов
+- [Игровой автомат «Конек-горбунок»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-konek-gorbunok/) · от 41 000 ₽ за сутки
+- [Игровой автомат «Мир лотерей»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-mir-loterey/) · от 30 000 ₽ за сутки
+- [Игровой автомат «Мир развлечений»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-mir-razvlecheniy/) · от 15 500 ₽ за сутки
+- [Игровой автомат «Роялти»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-royalti/) · от 20 500 ₽ за сутки
+- [Игровой автомат «Торпедная атака»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-torpednaya-ataka/) · от 91 000 ₽ за сутки
+- [Киоск «Предсказатель»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kiosk-predskazatel/) · от 53 000 ₽ за сутки
+- [Колесо фортуны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/koleso-fortuny/) · от 13 000 ₽ за сутки
+- [Кофемашина автомат двухрожковая](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kofemashina-avtomat-dvuhrozhkovaya/) · от 8 500 ₽ за сутки
+- [Кофемашина автомат зерновая](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kofemashina-avtomat-zernovaya/) · от 2 700 ₽ за сутки
+- [Новогодний Пинбол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodniy-pinbol/) · от 86 000 ₽ за 6 часов
+- [Однорукий бандит «Телефон»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/odnorukiy-bandit-telefon/) · от 49 000 ₽ за сутки
+- [Пинбол винтажный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pinbol-vintazhnyy/) · от 3 500 ₽ за сутки
+- [Пинбол Масленица](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pinbol-maslenitsa/) · от 86 000 ₽ за сутки
+- [Пинбол настольный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pinbol-nastol-nyy/) · от 5 500 ₽ за сутки
+- [Рандомайзер Плинко](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/randomayzer-plinko/) · от 12 000 ₽ за сутки
+- [Ретро-игры](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/retro-igry/) · от 2 200 ₽ за сутки
+- [Фортуна](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/fortuna/) · от 15 000 ₽ за сутки
+
+## Казино и викторины
+
+- [VIP-комплект казино](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vip-komplekt-kazino/) · от 139 000 ₽ за сутки
+- [Баккара](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bakkara/) · от 15 000 ₽ за сутки
+- [Игровой автомат «Рулетка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igrovoy-avtomat-ruletka/) · от 27 000 ₽ за сутки
+- [Индийский покер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/indiyskiy-poker/) · от 16 000 ₽ за сутки
+- [Интеллектуальное казино «Карточные игры»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-kartochnye-igry/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Национальные блюда»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-natsional-nye-blyuda/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Про видеоигры»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-videoigry/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Про виды спорта»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-vidy-sporta/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про военные фильмы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-voennye-fil-my/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про города»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-goroda/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Про исторические события»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-istoricheskie-sobytiya/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про кино»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-kino/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про литературу»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-literaturu/) · от 43 000 ₽ за сутки
+- [Интеллектуальное казино «Про мото»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-moto/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Про музыку»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-muzyku/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про мультфильмы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-mul-tfil-my/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про оружие»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-oruzhie/) · от 35 000 ₽ за сутки
+- [Интеллектуальное казино «Про поговорки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-pogovorki/) · от 43 000 ₽ за сутки
+- [Интеллектуальное казино «Про сериалы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-serialy/) · от 37 000 ₽ за сутки
+- [Интеллектуальное казино «Про стихи»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/intellektual-noe-kazino-pro-stihi/) · от 43 000 ₽ за сутки
+- [Карибский покер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/karibskiy-poker/) · от 15 000 ₽ за сутки
+- [Крэпс](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kreps/) · от 26 000 ₽ за сутки
+- [Малый стол для рулетки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/malyy-stol-dlya-ruletki/) · от 27 000 ₽ за сутки
+- [Покер «Эрудит»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/poker-erudit/) · от 26 000 ₽ за сутки
+- [Профессиональный стол для рулетки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/professional-nyy-stol-dlya-ruletki/) · от 48 000 ₽ за 6 часов
+- [Рулетка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ruletka/) · от 19 000 ₽ за сутки
+- [Стол для игры в крэпс классический](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/stol-dlya-igry-v-kreps-klassicheskiy/) · от 37 000 ₽ за 6 часов
+- [Стол для игры в крэпс малый](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/stol-dlya-igry-v-kreps-malyy/) · от 27 000 ₽ за 6 часов
+- [Техасский холдем](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tehasskiy-holdem/) · от 15 000 ₽ за сутки
+- [Французская рулетка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/frantsuzskaya-ruletka/) · от 18 000 ₽ за сутки
+- [Шок рулетка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shok-ruletka/) · от 38 000 ₽ за сутки
+
+## Настольные игры
+
+- [4 в ряд](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/4-v-ryad/) · от 5 500 ₽ за сутки
+- [La cosa Nostra](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/la-cosa-nostra/) · от 1 900 ₽ за сутки
+- [Аквариум](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/akvarium/) · от 10 000 ₽ за сутки
+- [Активити](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aktiviti/) · от 1 900 ₽ за сутки
+- [Алкопонг (Алкогольный теннис)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/alkopong-alkogol-nyy-tennis/) · от 20 000 ₽ за сутки
+- [Батик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/batik/) · от 5 500 ₽ за сутки
+- [Башня](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bashnya/) · от 10 000 ₽ за сутки
+- [Бейсбол настольный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/beysbol-nastol-nyy/) · от 3 500 ₽ за сутки
+- [Бирпонг (Пивной теннис)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/birpong-pivnoy-tennis/) · от 19 000 ₽ за сутки
+- [Витрина холодильная настольная 110 л 0,187 кВт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vitrina-holodil-naya-nastol-naya-110-l-0-187-kvt/) · от 20 000 ₽ за сутки
+- [Витрина холодильная настольная 120 л 0,23 кВт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vitrina-holodil-naya-nastol-naya-120-l-0-23-kvt/) · от 21 000 ₽ за сутки
+- [Витрина холодильная настольная 140 л 0,4 кВт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vitrina-holodil-naya-nastol-naya-140-l-0-4-kvt/) · от 19 000 ₽ за сутки
+- [Гвозди](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gvozdi/) · от 10 000 ₽ за сутки
+- [Гвоздодёр](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gvozdoder/) · от 10 000 ₽ за сутки
+- [Голландский бильярд](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gollandskiy-bil-yard/) · от 10 000 ₽ за сутки
+- [Головоломка «Вешалки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golovolomka-veshalki/) · от 4 900 ₽ за сутки
+- [Голографический вентилятор настольный квадратный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-nastol-nyy-kvadratnyy/) · от 13 000 ₽ за сутки
+- [Голографический вентилятор настольный шестиугольник](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-nastol-nyy-shestiugol-nik/) · от 15 000 ₽ за сутки
+- [Деньги на бочку](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/den-gi-na-bochku/) · от 10 000 ₽ за сутки
+- [Джакколо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/dzhakkolo/) · от 9 000 ₽ за сутки
+- [Дженга со стульями](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/dzhenga-so-stul-yami/) · от 3 800 ₽ за сутки
+- [Дикий гонщик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/dikiy-gonschik/) · от 9 000 ₽ за сутки
+- [Домино гигантское](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/domino-gigantskoe/) · от 6 500 ₽ за сутки
+- [Доминошки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/dominoshki/) · от 10 000 ₽ за сутки
+- [Игра «Кажется, нащупал»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igra-kazhetsya-naschupal/) · от 13 000 ₽ за сутки
+- [Имаджинариум](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/imadzhinarium/) · от 1 900 ₽ за сутки
+- [Квадефай](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kvadefay/) · от 2 200 ₽ за сутки
+- [Кварто](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kvarto/) · от 2 200 ₽ за сутки
+- [Квиз игра в кино](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kviz-igra-v-kino/) · от 1 100 ₽ за сутки
+- [Квиксо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kvikso/) · от 2 200 ₽ за сутки
+- [Коридор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/koridor/) · от 2 200 ₽ за сутки
+- [Короны и якоря](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/korony-i-yakorya/) · от 10 000 ₽ за сутки
+- [Крокинол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/krokinol/) · от 10 000 ₽ за сутки
+- [Крокодил](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/krokodil/) · от 1 900 ₽ за сутки
+- [Куб Змейка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kub-zmeyka/) · от 1 900 ₽ за сутки
+- [Кубб](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kubb/) · от 1 900 ₽ за сутки
+- [Кубики память](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kubiki-pamyat/) · от 10 000 ₽ за сутки
+- [Кулер для воды настольный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kuler-dlya-vody-nastol-nyy/) · от 340 ₽ за сутки
+- [Кульбит](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kul-bit/) · от 7 500 ₽ за сутки
+- [Лабиринт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/labirint/) · от 4 300 ₽ за сутки
+- [Лабиринт вертикальный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/labirint-vertikal-nyy/) · от 32 000 ₽ за сутки
+- [Мега карандаш](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mega-karandash/) · от 2 700 ₽ за сутки
+- [Мега карты, набор 52](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mega-karty-nabor-52/) · от 19 000 ₽ за сутки
+- [Металлические головоломки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/metallicheskie-golovolomki/) · от 1 900 ₽ за сутки
+- [Мини-кран](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mini-kran/) · от 5 500 ₽ за сутки
+- [Монополия](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/monopoliya/) · от 1 900 ₽ за сутки
+- [Найди пару](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nai-di-paru/) · от 10 000 ₽ за сутки
+- [Настольная зарядная станция Locker 6](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-naya-zaryadnaya-stantsiya-locker-6/) · от 19 000 ₽ за сутки
+- [Настольное белое зеркало Тиснение](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-noe-beloe-zerkalo-tisnenie/) · от 550 ₽ за сутки
+- [Настольное дерби](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-noe-derbi/) · от 6 500 ₽ за сутки
+- [Настольный Автобол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-nyy-avtobol/) · от 27 000 ₽ за сутки
+- [Настольный гольф (S)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-nyy-gol-f-s/) · от 3 500 ₽ за сутки
+- [Настольный зеркальный шар Showtec диаметром 15 см](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-nyy-zerkal-nyy-shar-showtec-diametrom-15-sm/) · от 600 ₽ за сутки
+- [Настольный керлинг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-nyy-kerling/) · от 13 000 ₽ за сутки
+- [Настольный торшер Лаутерс](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nastol-nyy-torsher-lauters/) · от 3 000 ₽ за сутки
+- [Неуловимый мяч](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/neulovimyy-myach/) · от 12 000 ₽ за сутки
+- [Ово](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ovo/) · от 2 200 ₽ за сутки
+- [Ответь за 5 секунд](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/otvet-za-5-sekund/) · от 1 900 ₽ за сутки
+- [Пазл «Форт Боярд»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pazl-fort-boyard/) · от 13 000 ₽ за сутки
+- [Патагон](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/patagon/) · от 2 200 ₽ за сутки
+- [Паутинка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pautinka/) · от 5 500 ₽ за сутки
+- [Пилос](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pilos/) · от 2 200 ₽ за сутки
+- [Пинг-понг линии](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ping-pong-linii/) · от 5 500 ₽ за сутки
+- [Поймай луну](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/poymay-lunu/) · от 4 000 ₽ за сутки
+- [Полипонг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polipong/) · от 13 000 ₽ за сутки
+- [Рошфор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/roshfor/) · от 8 500 ₽ за сутки
+- [Свадебный бирпонг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/svadebnyy-birpong/) · от 25 000 ₽ за сутки
+- [Скибол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skibol/) · от 8 000 ₽ за сутки
+- [Слайп](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/slayp/) · от 5 500 ₽ за сутки
+- [Столик круглый в форме шашки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/stolik-kruglyy-v-forme-shashki/) · от 1 200 ₽ за сутки
+- [Стомпл (крути-топчи) пластик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/stompl-kruti-topchi-plastik/) · от 2 400 ₽ за сутки
+- [Торт в лицо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tort-v-litso/) · от 4 300 ₽ за сутки
+- [Тотализатор «Тараканьи бега»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/totalizator-tarakan-i-bega/) · от 27 000 ₽ за сутки
+- [Уно](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/uno/) · от 1 900 ₽ за сутки
+- [Царь горы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tsar-gory/) · от 10 000 ₽ за сутки
+- [Шаффлборд настольный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shafflbord-nastol-nyy/) · от 10 000 ₽ за сутки
+- [Шахматы гигантские](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shahmaty-gigantskie/) · от 10 000 ₽ за сутки
+- [Шахматы парковые](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shahmaty-parkovye/) · от 4 900 ₽ за сутки
+- [Шашки Гигантские](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shashki-gigantskie/) · от 13 000 ₽ за сутки
+- [Шашки настольные](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shashki-nastol-nye/) · от 550 ₽ за сутки
+- [Эквилибр](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ekvilibr/) · от 5 500 ₽ за сутки
+- [Эластик петанк](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/elastik-petank/) · от 8 500 ₽ за сутки
+- [Эластик тэйбл](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/elastik-teybl/) · от 5 500 ₽ за сутки
+- [Эрудит](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/erudit/) · от 45 000 ₽ за сутки
+- [Этернас](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/eternas/) · от 2 200 ₽ за сутки
+- [Японское лассо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/yaponskoe-lasso/) · от 5 500 ₽ за сутки
+
+## Полосы и скалодромы
+
+- [Battle Race «Крестики-нолики» 28 метров](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/battle-race-krestiki-noliki-28-metrov/) · от 39 000 ₽ за сутки
+- [Водная полоса препятствий](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodnaya-polosa-prepyatstviy/) · от 75 000 ₽ за сутки
+- [Водная полоса препятствий «Трактор»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodnaya-polosa-prepyatstviy-traktor/) · от 144 000 ₽ за сутки
+- [Гигантский скалодром «Покори вершину»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gigantskiy-skalodrom-pokori-vershinu/) · от 94 000 ₽ за сутки
+- [Канатный скалодром](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kanatnyy-skalodrom/) · от 65 000 ₽ за сутки
+- [Полоса препятствий «Армия»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-armiya/) · от 49 000 ₽ за сутки
+- [Полоса препятствий «Блочная»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-blochnaya/) · от 44 000 ₽ за сутки
+- [Полоса препятствий «Богатырь»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-bogatyr/) · от 64 000 ₽ за сутки
+- [Полоса препятствий «Детская»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-detskaya/) · от 39 500 ₽ за сутки
+- [Полоса препятствий «Колосс»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-koloss/) · от 134 500 ₽ за сутки
+- [Полоса препятствий «Олимпийская»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-olimpiyskaya/) · от 64 000 ₽ за сутки
+- [Полоса препятствий «Паровоз»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-parovoz/) · от 124 500 ₽ за сутки
+- [Полоса препятствий «Патриот»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-patriot/) · от 105 000 ₽ за сутки
+- [Полоса препятствий «Паук-лабиринт»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-pauk-labirint/) · от 174 000 ₽ за сутки
+- [Полоса препятствий «Подкова»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-podkova/) · от 94 000 ₽ за сутки
+- [Полоса препятствий «Рубикон»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-rubikon/) · от 44 000 ₽ за сутки
+- [Полоса препятствий «Средневековый вихрь»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-srednevekovyy-vihr/) · от 65 000 ₽ за сутки
+- [Полоса препятствий «Средневековье»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-srednevekov-e/) · от 145 000 ₽ за сутки
+- [Полоса препятствий «Супер Ниндзя»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-super-nindzya/) · от 350 000 ₽ за сутки
+- [Полоса препятствий «Трактор»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-traktor/) · от 74 000 ₽ за сутки
+- [Полоса препятствий «Трубы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-truby/) · от 49 500 ₽ за сутки
+- [Полоса препятствий «Эверест»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/polosa-prepyatstviy-everest/) · от 45 000 ₽ за сутки
+- [Препятствие из шин](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/prepyatstvie-iz-shin/) · от 11 000 ₽ за сутки
+- [Скалодром «4 метра»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-4-metra/) · от 29 000 ₽ за сутки
+- [Скалодром «5 метров»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-5-metrov/) · от 28 000 ₽ за сутки
+- [Скалодром «6 метров»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-6-metrov/) · от 44 000 ₽ за сутки
+- [Скалодром «Альпинист»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-al-pinist/) · от 38 000 ₽ за сутки
+- [Скалодром «Груша»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-grusha/) · от 44 000 ₽ за сутки
+- [Скалодром «Крепость»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-krepost/) · от 64 000 ₽ за сутки
+- [Скалодром «Русич»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-rusich/) · от 37 000 ₽ за сутки
+- [Скалодром командный «Вавилон»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/skalodrom-komandnyy-vavilon/) · от 134 000 ₽ за сутки
+- [Ярмарочный скалодром](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/yarmarochnyy-skalodrom/) · от 9 500 ₽ за сутки
+
+## Спортивные игры
+
+- [Аппарат Гонконгские вафли маленький одинарный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/apparat-gonkongskie-vafli-malen-kiy-odinarnyy/) · от 2 300 ₽ за сутки
+- [Арбалетный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/arbaletnyy-tir/) · от 11 000 ₽ за сутки
+- [Армрестлинг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/armrestling/) · от 5 500 ₽ за сутки
+- [Аэрохоккей](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aerohokkey/) · от 16 000 ₽ за сутки
+- [Аэрохоккей на 14 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aerohokkey-na-14-fevralya/) · от 16 000 ₽ за сутки
+- [Баскетбол СССР](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/basketbol-sssr/) · от 2 200 ₽ за сутки
+- [Баскетбол тройной](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/basketbol-troynoy/) · от 27 000 ₽ за сутки
+- [Богатырская сила](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bogatyrskaya-sila/) · от 17 000 ₽ за сутки
+- [Бокс-хоккей](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/boks-hokkey/) · от 8 500 ₽ за сутки
+- [Боулинг «Пингвины»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bouling-pingviny/) · от 26 000 ₽ за сутки
+- [Боулинг гусарский](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bouling-gusarskiy/) · от 19 000 ₽ за сутки
+- [Боулинг мини](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bouling-mini/) · от 14 000 ₽ за сутки
+- [Боулинг по-русски](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bouling-po-russki/) · от 15 000 ₽ за сутки
+- [Бык Родео](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/byk-rodeo/) · от 65 000 ₽ за сутки
+- [Велооркестр](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/veloorkestr/) · от 32 000 ₽ за сутки
+- [Военный 3D теннис](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/voennyy-3d-tennis/) · от 49 000 ₽ за 6 часов
+- [Гигантские кегли](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gigantskie-kegli/) · от 27 000 ₽ за сутки
+- [Гонки «Мини-Z» (1:24)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gonki-mini-z-1-24/) · от 53 000 ₽ за сутки
+- [Гонки поездов](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gonki-poezdov/) · от 53 000 ₽ за сутки
+- [Дартс](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/darts/) · от 2 700 ₽ за сутки
+- [Дротиковый тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/drotikovyy-tir/) · от 11 000 ₽ за сутки
+- [Женский спортивный манекен бегунья](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zhenskiy-sportivnyy-maneken-begun-ya/) · от 5 500 ₽ за сутки
+- [Закрутиха](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zakrutiha/) · от 5 500 ₽ за сутки
+- [Интерактивный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-tir/) · от 86 000 ₽ за сутки
+- [Карусель Ярмарочная](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/karusel-yarmarochnaya/) · от 65 000 ₽ за сутки
+- [Качели «Богатырь Илья Муромец»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-bogatyr-il-ya-muromets/) · от 104 000 ₽ за сутки
+- [Качели «Матрешка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-matreshka/) · от 104 000 ₽ за сутки
+- [Качели «Самовар палех»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-samovar-paleh/) · от 94 000 ₽ за сутки
+- [Качели «Самовар хохлома»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-samovar-hohloma/) · от 104 500 ₽ за сутки
+- [Качели белого цвета](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-belogo-tsveta/) · от 6 020 ₽ за сутки
+- [Качели маховые](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-mahovye/) · от 27 000 ₽ за сутки
+- [Качели трёхместные Сакура](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kacheli-trehmestnye-sakura/) · от 6 000 ₽ за сутки
+- [Керлинг по-русски](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kerling-po-russki/) · от 25 000 ₽ за комплект
+- [Керлинг с тележками](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kerling-s-telezhkami/) · от 79 000 ₽ за сутки
+- [Кнопочный бой «Ярмарочный»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/knopochnyy-boy-yarmarochnyy/) · от 47 000 ₽ за комплект
+- [Крокет Новогодний](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kroket-novogodniy/) · от 27 000 ₽ за сутки
+- [Лабиринт футбол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/labirint-futbol/) · от 44 000 ₽ за сутки
+- [Ладошки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ladoshki/) · от 5 500 ₽ за сутки
+- [Лазерный Ковбойский тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lazernyy-kovboyskiy-tir/) · от 27 000 ₽ за сутки
+- [Лазерный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lazernyy-tir/) · от 5 000 ₽ за сутки
+- [Лучный тир «Арчери Таг»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/luchnyy-tir-archeri-tag/) · от 45 000 ₽ за сутки
+- [Метание ножей](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/metanie-nozhey/) · от 15 000 ₽ за сутки
+- [Метание сюрикенов](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/metanie-syurikenov/) · от 20 000 ₽ за сутки
+- [Метание топоров](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/metanie-toporov/) · от 24 000 ₽ за сутки
+- [Минер «Силомер 23 февраля»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/miner-silomer-23-fevralya/) · от 27 000 ₽ за сутки
+- [Мини-гольф](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mini-gol-f/) · от 4 600 ₽ за сутки
+- [Новогодний 3D теннис](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodniy-3d-tennis/) · от 49 000 ₽ за 6 часов
+- [Новогодний лазерный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodniy-lazernyy-tir/) · от 27 000 ₽ за сутки
+- [Новогодний мини-гольф](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodniy-mini-gol-f/) · от 14 000 ₽ за сутки
+- [Ноги женские спортивные бегущие](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nogi-zhenskie-sportivnye-beguschie/) · от 3 400 ₽ за сутки
+- [Панна футбол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/panna-futbol/) · от 25 000 ₽ за 6 часов
+- [Призовой тир «Танкист»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/prizovoy-tir-tankist/) · от 32 000 ₽ за сутки
+- [Родео «Баланс»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-balans/) · от 45 000 ₽ за сутки
+- [Родео «Олень»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-olen/) · от 84 000 ₽ за сутки
+- [Родео «Танк»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-tank/) · от 94 500 ₽ за сутки
+- [Родео Банка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-banka/) · от 154 000 ₽ за сутки
+- [Родео Бутылка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-butylka/) · от 164 000 ₽ за сутки
+- [Родео Вертолёт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-vertolet/) · от 180 000 ₽ за сутки
+- [Родео Машинка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-mashinka/) · от 174 000 ₽ за сутки
+- [Родео Серфинг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-serfing/) · от 59 000 ₽ за сутки
+- [Родео Телефон](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-telefon/) · от 180 000 ₽ за сутки
+- [Родео Чупакабра](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-chupakabra/) · от 124 000 ₽ за сутки
+- [Свадебные качели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/svadebnye-kacheli/) · от 5 850 ₽ за сутки
+- [Силомер «Богатырский молот»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-bogatyrskiy-molot/) · от 18 000 ₽ за сутки
+- [Силомер «Взрывной блин»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-vzryvnoy-blin/) · от 45 000 ₽ за 2 комплекта
+- [Силомер «Горизонтальный»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-gorizontal-nyy/) · от 24 000 ₽ за 2 часа
+- [Силомер «Коллективный молот»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-kollektivnyy-molot/) · от 27 000 ₽ за сутки
+- [Силомер «Любовь»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-lyubov/) · от 44 000 ₽ за 2 комплекта
+- [Силомер «Репка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-repka/) · от 55 000 ₽ за 2 часа
+- [Силомер «Рукопашный бой»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/silomer-rukopashnyy-boy/) · от 49 000 ₽ за 2 часа
+- [Спортивный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/sportivnyy-tir/) · от 22 500 ₽ за сутки
+- [Стенка на стенку](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/stenka-na-stenku/) · от 59 000 ₽ за сутки
+- [Тир Летающие Птички](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tir-letayuschie-ptichki/) · от 23 000 ₽ за сутки
+- [Тир Пасхальный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tir-pashal-nyy/) · от 10 000 ₽ за сутки
+- [Тир с подсчетом очков](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tir-s-podschetom-ochkov/) · от 39 000 ₽ за сутки
+- [Тир СССР](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tir-sssr/) · от 53 000 ₽ за сутки
+- [Точный гол 14 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tochnyy-gol-14-fevralya/) · от 18 000 ₽ за сутки
+- [Точный гол 23 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tochnyy-gol-23-fevralya/) · от 18 000 ₽ за сутки
+- [Точный гол 8 марта](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tochnyy-gol-8-marta/) · от 18 000 ₽ за сутки
+- [Точный гол военный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tochnyy-gol-voennyy/) · от 29 000 ₽ за сутки
+- [Футбол на пальцах](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-na-pal-tsah/) · от 4 300 ₽ за сутки
+- [Футбольный бильярд](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-nyy-bil-yard/) · от 20 000 ₽ за сутки
+- [Футбольный дартс «Будильник»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-nyy-darts-budil-nik/) · от 9 500 ₽ за сутки
+- [Футбольный дартс «Ярило»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-nyy-darts-yarilo/) · от 54 500 ₽ за сутки
+- [Футбольный Робошар](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/futbol-nyy-roboshar/) · от 38 000 ₽ за сутки
+- [Хоккей воздушный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/hokkey-vozdushnyy/) · от 10 000 ₽ за сутки
+- [Хоккейная коробка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/hokkeynaya-korobka/) · от 35 000 ₽ за сутки
+- [Цифровой спортивный тир](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tsifrovoy-sportivnyy-tir/) · от 94 000 ₽ за сутки
+
+## Тимбилдинг
+
+- [5 палок](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/5-palok/) · от 4 300 ₽ за сутки
+- [Авоська](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/avos-ka/) · от 3 300 ₽ за сутки
+- [Башенный кран](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bashennyy-kran/) · от 6 000 ₽ за сутки
+- [Вертикальное бревно](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vertikal-noe-brevno/) · от 5 000 ₽ за сутки
+- [Вертикальный пазл](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vertikal-nyy-pazl/) · от 3 000 ₽ за сутки
+- [Водонос](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodonos/) · от 2 200 ₽ за сутки
+- [Вулкан](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vulkan/) · от 5 500 ₽ за сутки
+- [Гигантская гиря](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gigantskaya-girya/) · от 4 300 ₽ за сутки
+- [Зеркала](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zerkala/) · от 7 000 ₽ за сутки
+- [Змея](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zmeya/) · от 3 000 ₽ за сутки
+- [Золотоискатели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zolotoiskateli/) · от 4 000 ₽ за сутки
+- [Игра «Большие гонки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igra-bol-shie-gonki/) · от 1 900 ₽ за сутки
+- [Игра «Большой спорт»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igra-bol-shoy-sport/) · от 2 300 ₽ за сутки
+- [Игра «Весы Ценностей»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igra-vesy-tsennostey/) · от 38 000 ₽ за комплект
+- [Игра «Шародувы»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/igra-sharoduvy/) · от 1 550 ₽ за сутки
+- [Канат «Сосиски»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kanat-sosiski/) · от 9 000 ₽ за сутки
+- [Качающееся бревно «Пропасть»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kachayuscheesya-brevno-propast/) · от 14 000 ₽ за сутки
+- [Китайские палочки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kitayskie-palochki/) · от 3 000 ₽ за сутки
+- [Кладоискатели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kladoiskateli/) · от 10 000 ₽ за сутки
+- [Клетка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kletka/) · от 6 000 ₽ за сутки
+- [Ключи](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/klyuchi/) · от 4 000 ₽ за сутки
+- [Клюшки гигантские](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/klyushki-gigantskie/) · от 10 000 ₽ за сутки
+- [Ковер самолет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kover-samolet/) · от 4 000 ₽ за сутки
+- [Колесо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/koleso/) · от 7 000 ₽ за сутки
+- [Кольцо Эстафетное](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kol-tso-estafetnoe/) · от 4 300 ₽ за сутки
+- [Командная ракета](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-raketa/) · от 6 000 ₽ за сутки
+- [Командная рогатка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-rogatka/) · от 6 000 ₽ за сутки
+- [Командная рыбалка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-rybalka/) · от 5 500 ₽ за сутки
+- [Командная эстафета «Переворот»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-estafeta-perevorot/) · от 48 500 ₽ за сутки
+- [Командная эстафета «Самолеты»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-estafeta-samolety/) · от 74 000 ₽ за сутки
+- [Командная эстафета «Стыковка»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnaya-estafeta-stykovka/) · от 25 000 ₽ за сутки
+- [Командное пальто](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnoe-pal-to/) · от 5 500 ₽ за сутки
+- [Командные ботинки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnye-botinki/) · от 11 000 ₽ за сутки
+- [Командные Весы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnye-vesy/) · от 4 300 ₽ за сутки
+- [Командные носилки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnye-nosilki/) · от 6 000 ₽ за сутки
+- [Командный биатлон](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-biatlon/) · от 11 500 ₽ за сутки
+- [Командный водный Куб](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-vodnyy-kub/) · от 58 500 ₽ за сутки
+- [Командный карандаш](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-karandash/) · от 4 300 ₽ за сутки
+- [Командный кикер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-kiker/) · от 48 000 ₽ за сутки
+- [Командный плот](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-plot/) · от 4 000 ₽ за сутки
+- [Командный плот 2.0](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/komandnyy-plot-2-0/) · от 6 000 ₽ за сутки
+- [Костюм для эстафет «Бревна»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kostyum-dlya-estafet-brevna/) · от 4 300 ₽ за сутки
+- [Кран](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kran/) · от 5 000 ₽ за сутки
+- [Круговорот-скакалка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/krugovorot-skakalka/) · от 3 000 ₽ за сутки
+- [Кувалда](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kuvalda/) · от 10 000 ₽ за сутки
+- [Лабиринт винтовой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/labirint-vintovoy/) · от 5 000 ₽ за сутки
+- [Лазер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lazer/) · от 15 000 ₽ за сутки
+- [Ласты](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lasty/) · от 4 300 ₽ за сутки
+- [Ледник](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lednik/) · от 5 000 ₽ за сутки
+- [Лодочки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lodochki/) · от 6 500 ₽ за сутки
+- [Лыжи командные](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lyzhi-komandnye/) · от 4 300 ₽ за сутки
+- [Минное поле](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/minnoe-pole/) · от 5 500 ₽ за сутки
+- [Мустанг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mustang/) · от 5 500 ₽ за сутки
+- [Мяч гигантский](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/myach-gigantskiy/) · от 1 700 ₽ за сутки
+- [Наблюдатель](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nablyudatel/) · от 4 000 ₽ за сутки
+- [Найди отличия](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/naydi-otlichiya/) · от 14 000 ₽ за сутки
+- [Нога в ногу](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/noga-v-nogu/) · от 2 200 ₽ за сутки
+- [Пазл командный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pazl-komandnyy/) · от 7 000 ₽ за сутки
+- [Пазл на мольберте](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pazl-na-mol-berte/) · от 22 000 ₽ за 6 часов
+- [Памперсы для эстафет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pampersy-dlya-estafet/) · от 4 300 ₽ за сутки
+- [Паутина вертикальная](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pautina-vertikal-naya/) · от 5 500 ₽ за сутки
+- [Паутина горизонтальная](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pautina-gorizontal-naya/) · от 5 500 ₽ за сутки
+- [Перекати-поле](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/perekati-pole/) · от 6 000 ₽ за сутки
+- [Переправа](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pereprava/) · от 6 000 ₽ за сутки
+- [Пит-Стоп Гангстерский](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pit-stop-gangsterskiy/) · от 38 000 ₽ за сутки
+- [Поменяться местами](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/pomenyat-sya-mestami/) · от 2 200 ₽ за сутки
+- [Потешный костюм](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/poteshnyy-kostyum/) · от 9 000 ₽ за сутки
+- [Призовая лестница](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/prizovaya-lestnitsa/) · от 17 000 ₽ за сутки
+- [Пробоина](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/proboina/) · от 4 000 ₽ за сутки
+- [Родео Командный бык](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rodeo-komandnyy-byk/) · от 49 000 ₽ за сутки
+- [Русский автобан](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/russkiy-avtoban/) · от 6 500 ₽ за сутки
+- [Следопыт](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/sledopyt/) · от 2 200 ₽ за сутки
+- [Словострой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/slovostroy/) · от 38 000 ₽ за сутки
+- [Сортировка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/sortirovka/) · от 8 000 ₽ за сутки
+- [Тоннель для эстафет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tonnel-dlya-estafet/) · от 6 000 ₽ за сутки
+- [Трубы-желоба](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/truby-zheloba/) · от 3 300 ₽ за сутки
+- [Ультрафиолетовый кроссворд](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ul-trafioletovyy-krossvord/) · от 18 000 ₽ за сутки
+- [Финальное задание «Сейф»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/final-noe-zadanie-seyf/) · от 43 000 ₽ за сутки
+- [Ханойская башня](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/hanoyskaya-bashnya/) · от 12 500 ₽ за сутки
+- [Шифровка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shifrovka/) · от 6 000 ₽ за сутки
+- [Штаны-ловуны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shtany-lovuny/) · от 2 700 ₽ за сутки
+- [Электронная засечка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/elektronnaya-zasechka/) · от 63 000 ₽ за сутки
+- [Эстафета Колокольчик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/estafeta-kolokol-chik/) · от 3 300 ₽ за сутки
+
+## Шоу и активности
+
+- [Айсберг малый с горкой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aysberg-malyy-s-gorkoy/) · от 32 000 ₽ за сутки
+- [Английский петанк](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/angliyskiy-petank/) · от 10 000 ₽ за сутки
+- [Аппарат «Шоколадки»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/apparat-shokoladki/) · от 80 000 ₽ за сутки
+- [Аппарат Яблоки в карамели](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/apparat-yabloki-v-karameli/) · от 5 000 ₽ за сутки
+- [Арена «Путь лидера»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/arena-put-lidera/) · от 349 000 ₽ за сутки
+- [Армейская палатка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/armeyskaya-palatka/) · от 25 000 ₽ за сутки
+- [Аттракцион «Битва роботов»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/attraktsion-bitva-robotov/) · от 28 000 ₽ за сутки
+- [Аттракцион «Ударный шар»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/attraktsion-udarnyy-shar/) · от 34 000 ₽ за сутки
+- [Аттракцион Водная вышка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/attraktsion-vodnaya-vyshka/) · от 91 000 ₽ за сутки
+- [Аэромен](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aeromen/) · от 10 000 ₽ за сутки
+- [Аэромен Пневмо-робот](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/aeromen-pnevmo-robot/) · от 12 000 ₽ за сутки
+- [Барабан для лотереи](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/baraban-dlya-loterei/) · от 2 200 ₽ за сутки
+- [Бармен-шоу](https://maria177777773.github.io/previews-lite/astra-1212/prokat/personal/barmen-shou/) · от 27 000 ₽ за сутки
+- [Беличье колесо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/belich-e-koleso/) · от 14 000 ₽ за сутки
+- [Беличье колесо X2](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/belich-e-koleso-x2/) · от 34 500 ₽ за сутки
+- [Битва роботов «Живая сталь»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bitva-robotov-zhivaya-stal/) · от 27 000 ₽ за сутки
+- [Бриллиантовая рука](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/brilliantovaya-ruka/) · от 27 000 ₽ за 6 часов
+- [Буй](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/buy/) · от 2 700 ₽ за комплект
+- [Буфет СССР](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/bufet-sssr/) · от 27 000 ₽ за сутки
+- [Ватрушка (Тюбинг)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vatrushka-tyubing/) · от 550 ₽ за сутки
+- [Виндеры (флагшток парусы)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vindery-flagshtok-parusy/) · от 3 500 ₽ за сутки
+- [Водное беличье колесо](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vodnoe-belich-e-koleso/) · от 9 000 ₽ за сутки
+- [Военный Космический Бой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/voennyy-kosmicheskiy-boy/) · от 38 000 ₽ за 2 часа
+- [Выездной музей СССР](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/vyezdnoy-muzey-sssr/) · от 43 000 ₽ за сутки
+- [Галактика](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/galaktika/) · от 7 500 ₽ за сутки
+- [Гироскутер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/giroskuter/) · от 3 800 ₽ за сутки
+- [Гладиаторские бои на бревне](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/gladiatorskie-boi-na-brevne/) · от 38 500 ₽ за сутки
+- [Голографическая витрина 0,7х1,5 для 1 вентилятора](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-vitrina-0-7x1-5-dlya-1-ventilyatora/) · от 49 000 ₽ за сутки
+- [Голографическая Пирамида 105](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-piramida-105/) · от 40 000 ₽ за сутки
+- [Голографическая Пирамида 145](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-piramida-145/) · от 52 000 ₽ за сутки
+- [Голографическая Пирамида 64 И](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-piramida-64-i/) · от 15 000 ₽ за сутки
+- [Голографическая Пирамида 90 И](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-piramida-90-i/) · от 19 000 ₽ за сутки
+- [Голографическая Пирамида 99 И](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-piramida-99-i/) · от 23 000 ₽ за сутки
+- [Голографическая стена 2х2](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-stena-2x2/) · от 22 000 ₽ за сутки
+- [Голографическая стена 3х1](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskaya-stena-3x1/) · от 22 000 ₽ за сутки
+- [Голографический вентилятор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator/) · от 13 000 ₽ за сутки
+- [Голографический вентилятор FAN-100 I](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-100-i/) · от 28 000 ₽ за сутки
+- [Голографический вентилятор FAN-150 W](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-150-w/) · от 37 000 ₽ за сутки
+- [Голографический вентилятор FAN-180 W](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-180-w/) · от 55 000 ₽ за сутки
+- [Голографический вентилятор FAN-30A](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-30a/) · от 5 500 ₽ за сутки
+- [Голографический вентилятор FAN-42ID](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-42id/) · от 6 500 ₽ за сутки
+- [Голографический вентилятор FAN-42W](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-42w/) · от 6 500 ₽ за сутки
+- [Голографический вентилятор FAN-50W](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-50w/) · от 9 500 ₽ за сутки
+- [Голографический вентилятор FAN-65 WH](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-ventilyator-fan-65-wh/) · от 9 500 ₽ за сутки
+- [Голографический стенд 0,7х2 для 3х вентиляторов](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-stend-0-7x2-dlya-3h-ventilyatorov/) · от 65 000 ₽ за сутки
+- [Голографический стенд 1,5х2 для 1 вентилятора](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-stend-1-5x2-dlya-1-ventilyatora/) · от 28 000 ₽ за сутки
+- [Голографический стенд LED 2х1,4 для 6 вентиляторов](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-stend-led-2x1-4-dlya-6-ventilyatorov/) · от 28 000 ₽ за сутки
+- [Голографический стенд широкий 0,8х1,8 для 1 вентилятора](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/golograficheskiy-stend-shirokiy-0-8x1-8-dlya-1-ventilyatora/) · от 65 000 ₽ за сутки
+- [Детский уголок](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/detskiy-ugolok/) · от 24 000 ₽ за сутки
+- [Детское напольное покрытие](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/detskoe-napol-noe-pokrytie/) · от 1 000 ₽ за сутки
+- [Дуйбол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/duybol/) · от 4 000 ₽ за сутки
+- [Жареное мороженое](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zharenoe-morozhenoe/) · от 260 ₽ за сутки
+- [Живое пианино](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zhivoe-pianino/) · от 33 000 ₽ за сутки
+- [Зорб](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/zorb/) · от 81 000 ₽ за сутки
+- [Имитация пламени](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/imitatsiya-plameni/) · от 5 500 ₽ за сутки
+- [Интерактивные ворота](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnye-vorota/) · от 124 500 ₽ за сутки
+- [Интерактивные ужастики](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnye-uzhastiki/) · от 33 000 ₽ за сутки
+- [Интерактивный стол 24 дюйма FHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-24-dyuyma-fhd/) · от 14 000 ₽ за сутки
+- [Интерактивный стол 27 дюйма FHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-27-dyuyma-fhd/) · от 17 000 ₽ за сутки
+- [Интерактивный стол 27 дюймов FHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-27-dyuymov-fhd/) · от 16 000 ₽ за сутки
+- [Интерактивный стол 43 дюйма](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-43-dyuyma/) · от 21 000 ₽ за 6 часов
+- [Интерактивный стол 50 дюймов UHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-50-dyuymov-uhd/) · от 2 800 ₽ за сутки
+- [Интерактивный стол 55 дюймов 4k UHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-55-dyuymov-4k-uhd/) · от 28 000 ₽ за 6 часов
+- [Интерактивный стол-стойка 43 дюйма UHD](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-stol-stoyka-43-dyuyma-uhd/) · от 21 000 ₽ за 6 часов
+- [Интерактивный фитнес «Play Fit»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/interaktivnyy-fitnes-play-fit/) · от 38 000 ₽ за сутки
+- [Карточный домик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kartochnyy-domik/) · от 12 000 ₽ за сутки
+- [Карусель «Гигантские шаги»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/karusel-gigantskie-shagi/) · от 54 000 ₽ за сутки
+- [Качалка «Крокодил»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kachalka-krokodil/) · от 13 000 ₽ за сутки
+- [Качалка «Самолетик»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kachalka-samoletik/) · от 13 000 ₽ за сутки
+- [Качалка «Феррари»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kachalka-ferrari/) · от 20 000 ₽ за сутки
+- [Книжный сомелье «Романтические истории»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/knizhnyy-somel-e-romanticheskie-istorii/) · от 27 000 ₽ за сутки
+- [Кнопочная дуэль](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/knopochnaya-duel/) · от 32 000 ₽ за сутки
+- [Кнопочный бой «Амур»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/knopochnyy-boy-amur/) · от 51 000 ₽ за сутки
+- [Кнопочный бой новогодний](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/knopochnyy-boy-novogodniy/) · от 42 000 ₽ за 2 часа
+- [Коктейль байк Военный](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kokteyl-bayk-voennyy/) · от 25 000 ₽ за комплект
+- [Кони Водное поло](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/koni-vodnoe-polo/) · от 63 000 ₽ за сутки
+- [Корнхол](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kornhol/) · от 3 300 ₽ за сутки
+- [Корона и якорь](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/korona-i-yakor/) · от 13 000 ₽ за сутки
+- [Космо-баттл «Klask»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/kosmo-battl-klask/) · от 6 500 ₽ за сутки
+- [Кривые зеркала](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/krivye-zerkala/) · от 9 000 ₽ за сутки
+- [Лабиринт 10 х 10 м](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/labirint-10x10-m/) · от 84 000 ₽ за сутки
+- [Лунная невесомость](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/lunnaya-nevesomost/) · от 65 000 ₽ за сутки
+- [Лучная битва](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/luchnaya-bitva/) · от 32 000 ₽ за сутки
+- [Малечина](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/malechina/) · от 6 500 ₽ за сутки
+- [Мастер Класс Гигантская Шоколадка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/master-klass-gigantskaya-shokoladka/) · от 950 ₽ за сутки
+- [Мультиспорт «Play Room»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/mul-tisport-play-room/) · от 29 000 ₽ за сутки
+- [Нано мороженое](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/nano-morozhenoe/) · от 235 ₽ за сутки
+- [Новогодние Игровые Аппараты](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodnie-igrovye-apparaty/) · от 17 000 ₽ за 6 часов
+- [Новогодний Космический Бой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/novogodniy-kosmicheskiy-boy/) · от 35 000 ₽ за сутки
+- [Огромные джойстики](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/ogromnye-dzhoystiki/) · от 55 000 ₽ за сутки
+- [Поймай крота](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/poymay-krota/) · от 45 000 ₽ за сутки
+- [Просекко понг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/prosekko-pong/) · от 21 000 ₽ за сутки
+- [Радиоуправляемая стройка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/radioupravlyaemaya-stroyka/) · от 65 000 ₽ за сутки
+- [Радиоуправляемые машинки конструктор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/radioupravlyaemye-mashinki-konstruktor/) · от 52 000 ₽ за сутки
+- [Резиночки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rezinochki/) · от 13 000 ₽ за 6 часов
+- [Рекламный робот](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/reklamnyy-robot/) · от 35 000 ₽ за сутки
+- [Робособака](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/robosobaka/) · от 43 000 ₽ за сутки
+- [Робот на детский праздник](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/robot-na-detskiy-prazdnik/) · от 118 000 ₽ за сутки
+- [Робот на мероприятие](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/robot-na-meropriyatie/) · от 35 000 ₽ за сутки
+- [Робот-промоутер](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/robot-promouter/) · от 118 000 ₽ за сутки
+- [Роспись мини-тыкв](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rospis-mini-tykv/) · от 16 000 ₽ за сутки
+- [Роспись пряников 23 февраля](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rospis-pryanikov-23-fevralya/) · от 11 000 ₽ за сутки
+- [Ростовая фигура из ПВХ](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/rostovaya-figura-iz-pvh/) · от 12 000 ₽ за сутки
+- [Сборка-разборка оружия](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/sborka-razborka-oruzhiya/) · от 5 500 ₽ за сутки
+- [Символ года Кролик](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/simvol-goda-krolik/) · от 44 000 ₽ за сутки
+- [Спасательный жилет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/spasatel-nyy-zhilet/) · от 550 ₽ за сутки
+- [Сухой бассейн «Black»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/suhoy-basseyn-black/) · от 44 500 ₽ за сутки
+- [Сухой бассейн «Квадратный»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/suhoy-basseyn-kvadratnyy/) · от 34 000 ₽ за сутки
+- [Сухой бассейн «Ультра»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/suhoy-basseyn-ul-tra/) · от 49 000 ₽ за сутки
+- [Сухой бассейн большой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/suhoy-basseyn-bol-shoy/) · от 29 000 ₽ за сутки
+- [Сухой бассейн Дуэль](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/suhoy-basseyn-duel/) · от 102 000 ₽ за сутки
+- [Танцевальная студия (интерактивная)](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tantseval-naya-studiya-interaktivnaya/) · от 24 000 ₽ за сутки
+- [Танцующие трубы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/tantsuyuschie-truby/) · от 5 500 ₽ за сутки
+- [Тотализатор «Вибро патроны»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/totalizator-vibro-patrony/) · от 26 000 ₽ за сутки
+- [Тотализатор мышиные бега](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/totalizator-myshinye-bega/) · от 25 000 ₽ за сутки
+- [Трасса для квадрокоптеров](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/trassa-dlya-kvadrokopterov/) · от 7 500 ₽ за сутки
+- [Флаги и флагштоки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/flagi-i-flagshtoki/) · от 3 300 ₽ за сутки
+- [Шаурма](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shaurma/) · от 330 ₽ за сутки
+- [Шоу «Поле Чудес»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shou-pole-chudes/) · от 24 000 ₽ за сутки
+- [Шоу Жженка](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shou-zhzhenka/) · от 270 ₽ за сутки
+- [Штыковой бой](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/shtykovoy-boy/) · от 28 000 ₽ за сутки
+- [Эффект полета ткани на воздушном потоке](https://maria177777773.github.io/previews-lite/astra-1212/prokat/katalog/attrakciony/effekt-poleta-tkani-na-vozdushnom-potoke/) · от 17 000 ₽ за сутки
