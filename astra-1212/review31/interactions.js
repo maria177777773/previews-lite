@@ -771,6 +771,7 @@ if($('#packFinder')){
   kit.querySelector('.barTotal20 b').textContent=!ok?'…':Object.keys(items).some(quote24)?req24:'от '+price(sum)
   for(const btn of [buy,ask,more])btn.disabled=!ok
   buy.dataset.items=JSON.stringify(items)
+  window.drawShip32?.()
   return {items,sum,ok}
  }
  let cap31=8
@@ -1024,14 +1025,40 @@ document.addEventListener('click',e=>{
  if('ResizeObserver' in window)new ResizeObserver(avoid).observe(form)
  avoid()
  let far=false,estimated=false
+ const cargo=$('#cargo32'),grand=$('#grand32'),qty32=$('#units'),box32=$('#example')
+ function selection(){
+   const key=$('.seatDetail').dataset.key,qty=qty32.valueAsNumber,ok=qty32.validity.valid
+   const kit=cargo.value==='kit'
+   const entries=kit?JSON.parse(box32.querySelector('[data-act=customSet]').dataset.items):{[key]:qty}
+   const good=ok&&(!kit||!box32.querySelector('input[type=number]:invalid'))
+   const cost=good?Object.entries(entries).reduce((a,[id,n])=>a+amountFor24(id,n),0):0
+   return {ok:good,cost,lines:good?Object.entries(entries).map(([id,n])=>db[id][0]+' × '+n+' шт.'):[]}
+ }
  function render(){
   const [base,rate]=vehicle.value.split(',').map(Number),distance=far?Number(km.value):0
-  let amount=price(base+rate*distance),details=far?price(base)+' + '+distance+' км × '+price(rate)+'/км':'По Москве в пределах МКАД'
-  if(far&&(!km.value||!km.validity.valid)){amount='Укажите км';details=price(base)+' + '+price(rate)+' за км за МКАД'}
-  else if(total()>=350000){amount='Бесплатно';details='В корзине от 350 000 ₽. Условия выезда уточнит менеджер.'}
-  else if(distance>200){amount='По запросу';details='Для маршрутов дальше 200 км нужен отдельный расчёт.'}
+  const basket=selection(),free=basket.ok&&basket.cost>=350000
+  const n=qty32.valueAsNumber
+  cargo.options[0].textContent='Только стулья'+(qty32.validity.valid?' · '+n+' шт.':'')
+  cargo.options[1].textContent='Комплект для банкета · '+box32.querySelector('.barTotal20 b').textContent
+  const key=$('.seatDetail').dataset.key
+  $('#min32').textContent=qty32.validity.valid&&amountFor24(key,n)>=350000?'бесплатно':'от '+price(+vehicle.options[0].value.split(',')[0])
+  let fee=base+rate*distance,amount=price(fee),details=far?price(base)+' + '+distance+' км × '+price(rate)+'/км':'В пределах МКАД'
+  if(far&&(!km.value||!km.validity.valid)){fee=null;amount='Укажите км';details=price(base)+' + '+price(rate)+' за км за МКАД'}
+  else if(free){fee=0;amount='Бесплатно';details='Стоимость аренды от 350 000 ₽'}
+  else if(distance>200){fee=null;amount='По запросу';details='Для маршрутов дальше 200 км нужен отдельный расчёт.'}
   sum.textContent=amount
   math.textContent=details
+  grand.textContent=!basket.ok?'Уточните количество':fee===null?(distance>200?'По запросу':'…'):'от '+price(basket.cost+fee)
+  form.querySelector('[type=submit]').disabled=!basket.ok
+ }
+ window.drawShip32=render
+ cargo.onchange=render
+ for(const btn of document.querySelectorAll('[data-jump32]'))btn.onclick=()=>{
+  cargo.value=btn.dataset.jump32
+  render()
+  const dest=document.getElementById('delivery')
+  dest.focus({preventScroll:true})
+  dest.scrollIntoView({block:'start',behavior:'instant'})
  }
  function zone(isFar){
   far=isFar
@@ -1085,7 +1112,9 @@ document.addEventListener('click',e=>{
  form.addEventListener('submit',e=>{
   e.preventDefault()
   render()
-  const note=['Уточните, пожалуйста, стоимость доставки.',addr.value.trim()?'Площадка: '+addr.value.trim():'',far?'За МКАД, '+km.value+' км'+(estimated?' по прямой.':'.'):'В пределах МКАД.', 'Машина: '+vehicle.selectedOptions[0].textContent+'.','Предварительный расчёт: '+sum.textContent+'.',cart.length?orderText().replace(/^Здравствуйте! */,''):''].filter(Boolean).join('\n')
+  const basket=selection()
+  if(!basket.ok)return
+  const note=['Уточните, пожалуйста, стоимость доставки.',...basket.lines,addr.value.trim()?'Площадка: '+addr.value.trim():'',far?'За МКАД, '+km.value+' км'+(estimated?' по прямой.':'.'):'В пределах МКАД.', 'Машина: '+vehicle.selectedOptions[0].textContent+'.','Доставка: '+sum.textContent+'.','Аренда на сутки с доставкой: '+grand.textContent+'.'].filter(Boolean).join('\n')
   openLead20(note)
  })
  document.querySelector('dialog')?.addEventListener('close',render)
