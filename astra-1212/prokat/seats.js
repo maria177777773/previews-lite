@@ -162,3 +162,20 @@ if($('.seatDetail')){
   if(!navigator.connection?.saveData)window.addEventListener('load',warm,{once:true})
  }
 }
+
+;(()=>{
+ if (!document.querySelector('.seatDetail')) return
+ function showPart25(){
+  const target=/^#(photo|faq)-([1-9]\d?)$/.exec(location.hash)
+  if(!target)return
+  const i=Number(target[2])-1
+  const isPhoto=target[1]==='photo'
+  const part=document.querySelectorAll(isPhoto?'.seatDetail .filmstrip .frame':'#questions details')[i]
+  if(!part)return
+  if(isPhoto)part.click()
+  else part.open=true
+  requestAnimationFrame(()=>{(isPhoto?part.closest('.album'):part).scrollIntoView({block:'center',behavior:'instant'})})
+ }
+ window.addEventListener('hashchange',showPart25)
+ showPart25()
+})()
