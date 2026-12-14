@@ -200,7 +200,7 @@ document.addEventListener('click',e=>{
  if(act==='jump')document.getElementById(k)?.scrollIntoView()
  if(act==='customSet'){
   const items=JSON.parse(b.dataset.items)
-  if(Object.keys(items).every(k=>db[k]&&Number.isSafeInteger(items[k])&&items[k]>0)){add(items);stack(refreshCart)}
+  if(Object.keys(items).every(k=>db[k]&&Number.isSafeInteger(items[k])&&items[k]>0)){add(items);notify('Комплект добавлен · В корзине '+cartSum24())}
  }
 })
 if($('#venueOutput'))fetch(new URL('venues.json',document.baseURI)).then(r=>r.json()).then(initHalls).catch(()=>notify('Доступны примеры площадок. Для подбора напишите менеджеру.'))
@@ -677,7 +677,7 @@ if($('#packFinder')){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v21/brand.js?v=25',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=26',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)

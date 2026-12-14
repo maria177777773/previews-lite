@@ -1760,3 +1760,33 @@ dialog.brandLead22 .brief19 .orderButtons .channel{min-height:54px}
 .cart19 .linePrice19{white-space:normal}
 .cart19 .receipt19 .total b{max-width:64%;text-align:right}
 @media(max-width:600px){.cart19 .total{flex-wrap:wrap}.cart19 .receipt19 .total b{max-width:100%}.checkout19 .basis24{font-size:15px}}
+
+#order.lead19 #quoteText:not([hidden]){border:0;padding:0 2px;font:550 clamp(16px,1.22vw,19px)/1.35 var(--body);color:#135e5d}
+#line26:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 14px;font:650 16px/1.35 var(--body);color:#006e63;padding:12px 0 0}
+#line26 button{display:inline-flex;align-items:center;gap:6px;min-height:40px;color:var(--ink);font-weight:700}
+#line26 button:hover{color:#006e63}
+#line26 svg{width:20px;height:20px}
+body .quickPlan22>.room26,body .room26{display:grid;grid-template-columns:1.13fr 1fr;gap:clamp(24px,3vw,54px);align-items:center;font:450 18px/1.4 var(--body);color:var(--ink)}
+body section#plans22 .room26{padding:clamp(20px,3vw,44px);background:#e6f8f6;border-radius:26px;margin-top:24px}
+.room26 .map26{display:grid;grid-template-rows:auto 1fr auto;align-self:stretch;background:#fff;border-radius:20px;padding:20px;align-items:center;text-align:center;gap:15px}
+body .room26 .draw26{width:100%;height:clamp(205px,17vw,310px);display:block;stroke:none;fill:none}
+.front26{margin:auto;min-width:42%;padding:6px 24px;background:#fff2ce;border-radius:10px;font-weight:650;font-size:16px}
+.caption26{font:650 20px/1.25 var(--face)}
+.panel26{display:grid;gap:17px}
+.panel26 .ctrl26,.presets26,.modes26{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ctrl26 label{font:650 clamp(18px,1.55vw,24px)/1.2 var(--face)}
+body .room26 .stepper{display:flex;align-items:center;gap:0;background:white;min-height:48px;width:auto;border-radius:14px;overflow:hidden}
+body .room26 .stepper button,body .room26 input{width:46px;height:48px;display:block;padding:0;font:650 22px var(--body);background:white;text-align:center;border:none;color:inherit}
+body .room26 input{width:58px;appearance:textfield;-moz-appearance:textfield}
+.room26 input::-webkit-inner-spin-button,.room26 input::-webkit-outer-spin-button{appearance:none}
+.room26 button:disabled{opacity:.55;cursor:default}
+.presets26 button,.modes26 button{flex:1;white-space:nowrap;min-width:44px;min-height:44px;background:white;border-radius:12px;padding:8px 10px;font:650 18px/1.2 var(--body);color:inherit}
+.room26 button[aria-pressed=true]{color:white;background:#08766d}
+.room26 button[aria-pressed=false]:hover,body .room26 .stepper button:hover{background:#c9eeea}
+body .room26 .hint26{font:inherit;margin:0}
+.room26 small{font-size:15px;color:#465766}
+.room26 .apply26:disabled{background:#c9eeea;opacity:1;color:#075b54}
+@media(max-width:980px){body .quickPlan22>.room26,body .room26{grid-template-columns:100%;font-size:16px}.room26 .map26{padding:12px}.room26 .panel26{gap:12px}}
+
+
+@media (max-width:1399px){.presets26 button,.modes26 button{font-size:16px}}

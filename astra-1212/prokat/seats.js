@@ -27,7 +27,7 @@ if($('#seatFilters')){
 if($('#quickCount')){
  const input=$('#quickCount'),est=$('#seatRates'),compare=$('.compareSeats'),grid=$('#priceGrid'),rows=$$('#priceGrid tbody tr')
  grid.hidden=true
- function recalcEstimate(){
+ function recalcEstimate(){window.fromOrder26?.();
   const q=input.valueAsNumber,ok=input.validity.valid
   $('#estimateLabel').textContent=ok?'За '+(est.dataset.terms?q+' шт.':word(q,'стул','стула','стульев')):'Введите количество'
   $('#estimateValue').textContent=ok?'от '+price(q*unitRate21(rows[0].dataset.model,q)):'…'
@@ -50,7 +50,7 @@ if($('#quickCount')){
    input.value=Math.min(Number(input.max),Math.max(1,(Number(input.value)||0)+Number(value)))
    recalcEstimate()
   }
-  if(action==='chooseSeat'&&input.reportValidity()){add({[value]:input.valueAsNumber});stack(refreshCart)}
+  if(action==='chooseSeat'&&input.reportValidity()){add({[value]:input.valueAsNumber});notify('Добавлено '+input.value+' шт. · В корзине '+cartSum24())}
  })
  recalcEstimate()
  if(location.hash==='#seatRates')compare.click()
@@ -60,7 +60,7 @@ if($('.seatDetail')){
  const stage=$('.seatDetail'),qty=$('#units'),sum=$('#sumSeat'),main=$('.mainPhoto')
  const recalc=()=>{
   const k=stage.dataset.key
-  const valid=qty.validity.valid, count=Number(qty.value)
+  window.fromOrder26?.();const valid=qty.validity.valid, count=Number(qty.value)
   const rate=unitRate21(k,count)
   if(k===whiteBar21)stage.querySelector('.rate strong').textContent=valid?'от '+price(rate):'…'
   sum.textContent=valid?price(amountFor24(k,count)):''
@@ -77,7 +77,7 @@ if($('.seatDetail')){
   switch(a){
    case 'less':case 'more':qty.value=Math.min(99999,Math.max(1,Number(qty.value)+(a==='more'?1:-1)));recalc();break
    case 'batch':qty.value=v;recalc();break
-   case 'seatBuy':if(qty.reportValidity()){add({[k]:Number(qty.value)});stack(refreshCart)}break
+   case 'seatBuy':if(qty.reportValidity()){add({[k]:Number(qty.value)});notify('Добавлено '+qty.value+' шт. · В корзине '+cartSum24())}break
    case 'frame':{
     const img=main.querySelector('img')
     img.className=v==='0'&&seatPage(k)?'cutout':''
@@ -173,9 +173,114 @@ if($('.seatDetail')){
   const part=document.querySelectorAll(isPhoto?'.seatDetail .filmstrip .frame':'#questions details')[i]
   if(!part)return
   if(isPhoto)part.click()
-  else part.open=true
+  else part.open=false
   requestAnimationFrame(()=>{(isPhoto?part.closest('.album'):part).scrollIntoView({block:'center',behavior:'instant'})})
  }
  window.addEventListener('hashchange',showPart25)
  showPart25()
+})()
+
+;(()=>{
+ function receipt(){
+  const target=$('.seatActions [data-act="seatBuy"]')
+  if(!target)return
+  const k=$('.seatDetail').dataset.key, row=cart.find(x=>x.id===canonicalKey(k))
+  let bar=$('#line26')
+  if(!bar){
+    bar=document.createElement('div')
+    bar.id='line26'
+    bar.innerHTML='<span role="status"></span><button type="button" data-act="cart">Открыть корзину '+I('arrow')+'</button>'
+    target.parentNode.after(bar)
+  }
+  bar.hidden=!row
+  bar.querySelector('span').textContent=row?'В корзине '+row.qty+' шт. · '+(quote24(row.id)?req24:'от '+price(amountFor24(row.id,row.qty))):''
+ }
+ window.refreshBag26=receipt
+ receipt()
+ const panel=()=>document.querySelector('.room26')
+ let mode=0,n=12
+ const qty=()=>$('#units')||$('#quickCount')
+ function paint(){
+  const root=panel()
+  if(!root)return
+  const num=$('#count26'),chart=$('.draw26'),choose=$('.apply26')
+  num.value=n
+  root.querySelectorAll('[data-move]').forEach(b=>b.disabled=+b.dataset.move<0?n<=1:n>=500)
+  root.querySelectorAll('[data-mode],[data-count]').forEach(b=>b.setAttribute('aria-pressed',String(b.hasAttribute('data-mode')?+b.dataset.mode===mode:+b.dataset.count===n)))
+  const svg=[],gap=1.28
+  const seat=(x,y,r=0)=>svg.push('<use href="#chair26" x="'+x+'" y="'+y+'" transform="rotate('+r+' '+x+' '+y+')"/>')
+  let width,height,legend
+  const table=mode===2,walk=mode===1
+  $('.front26').textContent=table?'Вид сверху':walk?'Арка':'Сцена'
+  if(table){
+   const count=Math.ceil(n/12),cols=Math.ceil(Math.sqrt(count*1.1)),rows=Math.ceil(count/cols)
+   width=cols*7.9;height=rows*4.4
+   for(let j=0;j<count;j++){
+    const m=Math.floor(n/count)+(j<n%count?1:0),x=(j%cols+.5)*7.9,y=(Math.floor(j/cols)+.5)*4.4
+    const l=Math.max(2,Math.ceil(m/2))
+    svg.push('<rect x="'+(x-l/2)+'" y="'+(y-.68)+'" width="'+l+'" height="1.36" rx=".26" fill="#fff" stroke="#90cfc8" stroke-width=".08"/>')
+    for(let i=0;i<m;i++)seat(x+Math.floor(i/2)-(Math.floor((m+(i%2?0:1))/2)-1)/2,y+(i%2?-1.24:1.24),i%2?180:0)
+   }
+   legend=word(count,'стол','стола','столов')+' · '+(n%count?Math.floor(n/count)+' или ':'по ')+word(Math.ceil(n/count),n%count?'место':'месту','места','мест')
+   $('.hint26').textContent='За одним столом до 12 человек, по шесть с длинных сторон. Сверьте длину столов с шириной выбранных стульев.'
+  }else{
+   let per=n<=3?n:Math.min(walk?24:30,Math.max(4,Math.round(Math.sqrt(n*(walk?1.12:1.52))/2)*2))
+   let rows=Math.ceil(n/per),blocks=walk&&n>1?2:Math.ceil(per/10)
+   width=per+1+(blocks-1)*gap;height=rows*1.4+.3
+   for(let j=0;j<rows;j++){
+    const size=Math.min(n-j*per,per)
+    for(let i=0;i<size;i++){
+     let x=(width-size)/2+i+.5
+     if(blocks===2)x+=(i<Math.ceil(size/2)?-gap/2:gap/2)-(size%2)/2
+     if(blocks===3)x+=i<Math.round(size/3)?-gap:i>=size-Math.round(size/3)?gap:0
+     seat(x,.85+j*1.4)
+    }
+   }
+   const rest=n%per
+   legend=word(Math.floor(n/per),'ряд','ряда','рядов')+' по '+per+(rest?' + '+word(rest,'место','места','мест'):'')
+   $('.hint26').textContent=walk?'Оставьте проход к арке. Его ширину согласуйте с парой и фотографом.':'Разверните стулья к выступающему. Проверьте с последнего ряда, видны ли сцена и нижний край экрана.'
+  }
+  chart.setAttribute('viewBox','0 0 '+width+' '+height)
+  chart.setAttribute('aria-label',n+' шт. · '+legend)
+  chart.innerHTML='<defs><g id="chair26" stroke="#096760" stroke-width=".064"><rect x="-.36" y="-.36" width=".72" height=".65" rx=".14" fill="#71d5c9"/><rect x="-.39" y=".15" width=".78" height=".19" rx=".08" fill="#fff"/></g></defs>'+svg.join('')
+  $('.caption26').textContent=legend
+  const input=qty(),k=$('.seatDetail')?.dataset.key
+  choose.hidden=!input || k==='ps-d1f925e6'
+  choose.disabled=!!input&&input.valueAsNumber===n
+  choose.textContent=(choose.disabled?'Выбрано ':'Выбрать ')+n+' шт.'+(k&&!quote24(k)?' · от '+price(amountFor24(k,n)):'')
+ }
+ function reflect(){
+  if(!panel())return
+  const q=qty()?.valueAsNumber
+  if(q>=1&&q<=500&&Number.isInteger(q))n=q
+  paint()
+ }
+ window.fromOrder26=reflect
+ const clamp=t=>Math.max(1,Math.min(500,Math.round(t)||1))
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('.room26 button')
+  if(!b)return
+  if(b.matches('[data-count]'))n=+b.dataset.count
+  if(b.matches('[data-mode]'))mode=+b.dataset.mode
+  if(b.matches('[data-move]'))n=clamp(n+Number(b.dataset.move))
+  if(b.matches('.apply26')){
+   const input=qty()
+   input.value=n
+   input.dispatchEvent(new Event('input',{bubbles:true}))
+   notify('Выбрано '+n+' шт. · Цена пересчитана')
+  }
+  paint()
+ })
+ document.addEventListener('input',e=>{
+  if(e.target.id==='count26'&&e.target.value!==''){
+    n=clamp(e.target.valueAsNumber);paint()
+  }
+  if(e.target.id==='quickCount')reflect()
+ })
+ document.addEventListener('focusout',e=>{if(e.target.id==='count26'&&!e.target.value)paint()})
+ paint()
+ if(location.hash==='#plans22'){
+  const plan=$('#plans22')
+  if(plan?.matches('details')){plan.open=true;plan.scrollIntoView({block:'center'})}
+ }
 })()

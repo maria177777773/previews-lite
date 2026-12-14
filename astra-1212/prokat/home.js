@@ -17,7 +17,7 @@ const summary24=()=>someQuote24()?(total()?'Без позиций по запр�
 const unit=k=>db[k]?.[4]||'по тарифу'
 const fullDate=d=>d?d.split('-').reverse().join('.'):''
 function notify(t){(modal.open?modal:document.body).append(toast);toast.textContent=t;toast.classList.add('visible');clearTimeout(noteTimer);noteTimer=setTimeout(()=>toast.classList.remove('visible'),2400)}
-function sync(){
+function sync(){window.refreshBag26?.();
  const n=cart.reduce((s,r)=>s+r.qty,0)
  $('.bag').classList.toggle('filled',n>0);$('.bag strong').textContent=n;$('.bag span').textContent='Корзина'
  $('.bag').setAttribute('aria-label','Корзина · '+cartSum24())
