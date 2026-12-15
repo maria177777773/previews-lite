@@ -1055,7 +1055,22 @@ document.addEventListener('click',e=>{
  cargo.onchange=render
  const popup=document.getElementById('ship34')
  const close34=document.getElementById('close34')
+ const stage34=document.querySelector('.seatDetail')
+ let pending34=null
+ new MutationObserver(()=>{
+  if(!pending34||stage34.hasAttribute('aria-busy'))return
+  const scope=pending34
+  pending34=null
+  if(stage34.dataset.key===pendingFrom34)return
+  open34(scope)
+ }).observe(stage34,{attributes:true,attributeFilter:['aria-busy']})
+ let pendingFrom34
  function open34(scope){
+  if(stage34.hasAttribute('aria-busy')){
+   pending34=scope
+   pendingFrom34=stage34.dataset.key
+   return
+  }
   cargo.value=scope
   render()
   popup.showModal()
