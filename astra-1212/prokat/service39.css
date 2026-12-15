@@ -11,3 +11,5 @@ header .nav nav .navContact{display:none}
 @media(max-width:730px){header .tools{gap:0!important}header .tools>*{min-width:44px;min-height:44px}header .nav{gap:2px!important}header .nav .logo{width:min(30vw,130px)}.heroCall39{margin:0 auto 6px}}
 @media(max-width:386px){header .tools [data-act=fav]{display:none!important}}
 @media(min-width:1151px) and (max-width:1260px){header .nav nav{display:none!important}header .tools{margin-left:auto}header .tools .hamburger{display:flex!important}}
+
+body input[type=tel][name=phone]{background-color:#fff!important;background-image:linear-gradient(to bottom,#fff 33%,#1544a7 33% 66%,#d93b36 66%),linear-gradient(#d5d9de,#d5d9de)!important;background-size:22px 15px,24px 17px!important;background-repeat:no-repeat!important;background-position:16px center,15px center!important;padding-inline:48px 6px!important;min-width:0;min-height:48px;font-variant-numeric:tabular-nums;font-size:clamp(16px,1.3vw,19px)!important}
