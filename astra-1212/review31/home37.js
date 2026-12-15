@@ -228,7 +228,7 @@ function reasonsBar(){
 }
 function renderPacks(slug,guests='',scroll=false){
  mode=slug;nGuests=guests
- $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы'
+ $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы: оборудование на весь праздник одним заказом'
  reasonsBar()
  let ids=slug==='pick'?starter.slice():packs.map((p,i)=>i).filter(i=>slug==='any'||packs[i][8]===slug||occasion22.get(i)===slug).sort((a,b)=>packs[a][6]-packs[b][6])
  const hints=[]
