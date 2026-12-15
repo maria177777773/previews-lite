@@ -27,7 +27,7 @@
 3. Руководитель в блоке «О компании» пока Ирек Мансуров. Блок руководителя в `review31/company.html` не менять, в том числе его текст.
 4. Данные 2ГИС брать можно целиком: они приходят в файле базы Claude.
 5. Согласие «Аренды Плюс» на фото площадок не нужно: фото брать.
-6. Почта проката `info@prokat-stolitsa.ru`. Ящик заводит Claude, ваша часть: поставить адрес вместо `info@catalystrussia.ru`.
+6. Почта проката `zakaz@prokat-stolitsa.ru`. Ящик заводит Claude, ваша часть: поставить адрес вместо `info@catalystrussia.ru`.
 7. Скидка одна: 10% за набор.
 8. Телефон `+7 991 150-10-01`.
 9. Max оставить.
@@ -96,13 +96,13 @@ grep -c 'tel:+79911501001' prokat/index.html   # сейчас 1, должно б
 
 - [ ] **А3. Почта проката**
 
-Заменить `info@catalystrussia.ru` на `info@prokat-stolitsa.ru` везде: подвал, контакты, разметка, скрипты, `review31/`. Блок руководителя не трогать.
+Заменить `info@catalystrussia.ru` на `zakaz@prokat-stolitsa.ru` везде: подвал, контакты, разметка, скрипты, `review31/`. Блок руководителя не трогать.
 
 Готово, когда:
 
 ```bash
 grep -rl 'info@catalystrussia.ru' prokat review31 --include=*.html --include=*.js | wc -l     # сейчас 1 932, должно быть 0
-grep -rl 'info@prokat-stolitsa.ru' prokat review31 --include=*.html --include=*.js | wc -l    # сейчас 0, должно быть 1 900 и больше
+grep -rl 'zakaz@prokat-stolitsa.ru' prokat review31 --include=*.html --include=*.js | wc -l    # сейчас 0, должно быть 1 900 и больше
 ```
 
 - [ ] **А2. Убрать кадр с женщиной-ведущей**
@@ -155,7 +155,7 @@ grep -rlE 'previews/prokat-(v5-2026-12-01|sajt)' prokat --include=*.html --inclu
 
 - [ ] **Б4. Кто мы: организация, контакты, о компании**
 
-- Разметка `Organization` сейчас пустая. Заполнить и добавить `LocalBusiness`: `name` «Прокат Столица», `telephone`, `url`, `logo`, `email` (`info@prokat-stolitsa.ru`), `areaServed` Москва и Московская область, `sameAs`. `address` и `openingHours` после данных владельца (пункт 8).
+- Разметка `Organization` сейчас пустая. Заполнить и добавить `LocalBusiness`: `name` «Прокат Столица», `telephone`, `url`, `logo`, `email` (`zakaz@prokat-stolitsa.ru`), `areaServed` Москва и Московская область, `sameAs`. `address` и `openingHours` после данных владельца (пункт 8).
 - Сделать страницы `prokat/kontakty/` и `prokat/o-kompanii/` обычным HTML. Сейчас этот текст рисует `home.js`, робот его не видит.
 - На «О компании»: руководитель Ирек Мансуров (как сейчас, текст блока не менять), что сдаём, где работаем, как заказать. Реквизиты только подтверждённые владельцем, своих не подставлять.
 
@@ -163,7 +163,7 @@ grep -rlE 'previews/prokat-(v5-2026-12-01|sajt)' prokat --include=*.html --inclu
 grep -rl 'LocalBusiness' prokat --include=*.html | wc -l          # сейчас 0, должно быть 1 и больше
 ls prokat/kontakty/index.html prokat/o-kompanii/index.html        # оба файла есть
 curl -s <адрес>/kontakty/ | grep -c '991 150-10-01'               # телефон есть в сыром HTML
-curl -s <адрес>/kontakty/ | grep -c 'info@prokat-stolitsa.ru'     # почта есть в сыром HTML
+curl -s <адрес>/kontakty/ | grep -c 'zakaz@prokat-stolitsa.ru'     # почта есть в сыром HTML
 ```
 
 - [ ] **Б1. Разметка товара вместо услуги**
@@ -382,7 +382,7 @@ ls prokat/para26.html prokat/forms.html 2>/dev/null | wc -l   # сейчас 2, 
 
 ## Вопросы владельцу
 
-Закрыты: почта (`info@prokat-stolitsa.ru`), Max (оставить).
+Закрыты: почта (`zakaz@prokat-stolitsa.ru`), Max (оставить).
 
 - **Вопрос 1.** Что считается набором для скидки 10%: готовый набор из каталога или аренда вместе с программой?
 - **Вопрос 3.** Тарифы доставки из калькулятора верные и их можно публиковать текстом?
