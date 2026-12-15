@@ -262,19 +262,19 @@ const qa=()=>faq.map(([q,a])=>'<details name="question"><summary>'+q+I('add')+'<
 const links=()=>[
  ['Каталог проката',L('katalog/','Все категории'),...[0,1,8,9,4,5,2,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L('katalog/pufy/','Пуфы')],
  ['Мероприятия',L('gotovye-nabory/','Готовые наборы'),L('#holidays','Самое актуальное'),L('prazdniki/','Все поводы'),L('svadba/','Свадьба'),L('korporativ/','Корпоратив'),L('ploshchadki/','Подбор площадки'),L('brending/','Брендинг'),L('personal/','Персонал')],
- ['Клиентам',L('usloviya/','Условия проката'),B('about','О компании'),B('how','Как заказать'),L('usloviya/#delivery','Доставка и оплата'),B('toOrder','Скидка 10% за набор'),B('tender22','Запросить КП для тендера','tenderLink22'),L(catURL(3),'Кейтеринг и посуда'),L('fankeytering/','Выездной кейтеринг'),L('katalog/barnye-stoyki/','Барные стойки'),B('toOrder','Оставить заявку')]
+ ['Клиентам',L('usloviya/','Условия проката'),L('../prokat/o-kompanii/','О компании'),B('how','Как заказать'),L('usloviya/#delivery','Доставка и оплата'),B('toOrder','Скидка 10% за набор'),B('tender22','Запросить КП для тендера','tenderLink22'),L(catURL(3),'Кейтеринг и посуда'),L('fankeytering/','Выездной кейтеринг'),L('katalog/barnye-stoyki/','Барные стойки'),B('toOrder','Оставить заявку')]
 ].map(([title,...a])=>'<section class="footgroup"><h3>'+title+'</h3><div>'+a.join('')+'</div></section>').join('')
 const chatlinks=messageLinks
 const header=()=>`<header><div class="wrap nav">
 ${logo()}${B('catalog',I('grid')+'Каталог','btn ink browse')}
-<nav>${L('gotovye-nabory/','Готовые наборы')}${L('prazdniki/','Праздники')}${L('brending/','Брендинг')}${L('ploshchadki/','Площадки')}${L('personal/','Персонал')}${L('fankeytering/','Кейтеринг')}${L('usloviya/#contacts','Контакты','navContact')}</nav>
+<nav>${L('gotovye-nabory/','Готовые наборы')}${L('prazdniki/','Праздники')}${L('brending/','Брендинг')}${L('ploshchadki/','Площадки')}${L('personal/','Персонал')}${L('fankeytering/','Кейтеринг')}${L('../prokat/kontakty/','Контакты','navContact')}</nav>
 <div class="tools"><a class="call39" href="tel:+79911501001" aria-label="Позвонить +7 991 150-10-01"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 3H4a1 1 0 0 0-1 1 17 17 0 0 0 17 17 1 1 0 0 0 1-1v-3.8l-5-2-2.1 2.1a14 14 0 0 1-6.2-6.2L9.8 8Z"/></svg><span>+7 991 150-10-01</span></a>${B('search',I('find'),'action','Поиск')}${B('fav',I('heart')+'<i></i>','action','Избранное')}${B('cart',I('cart16')+'<span>Корзина</span><strong>0</strong>','bag','Корзина')}${B('menu',I('menu'),'action hamburger','Меню')}</div>
 </div></header>`
 function tenderCard22(){
  return '<section class="block purchase22" id="purchase"><svg width="108" height="108" viewBox="0 0 108 108" aria-hidden="true"><rect x="11" y="12" width="70" height="87" rx="8" fill="#badfdc" transform="rotate(-9 46 55)"/><g transform="rotate(6 53 53)"><rect x="24" y="6" width="69" height="88" rx="8" fill="#fff" stroke="#1b2234" stroke-width="2.8"/><path d="M37 24h21M37 38h41M37 50h32M37 62h21" stroke="#1b2234" stroke-linecap="round" stroke-width="4"/><circle cx="80" cy="78" r="20" fill="#008579"/><path d="m70 78 7 7 13-15" stroke="#fff" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g></svg><div><h2>Готовите закупку или тендер?</h2><p>Подготовим коммерческое предложение по вашему ТЗ, в том числе для закупок по 44-ФЗ и 223-ФЗ. Аренду, печать, монтаж и доставку укажем отдельно.</p></div><button id="tender20" type="button" class="btn ink">Запросить КП '+I('arrow')+'</button></section>'
 }
 
-const footer=()=>`<section class="wrap quick quickLinks helpLinks" aria-label="Помощь с заказом">${B('how','Как заказать '+I('arrow'))}${L('usloviya/#delivery','Доставка и оплата '+I('arrow'))}${B('about','О компании '+I('arrow'))}</section>
+const footer=()=>`<section class="wrap quick quickLinks helpLinks" aria-label="Помощь с заказом">${B('how','Как заказать '+I('arrow'))}${L('usloviya/#delivery','Доставка и оплата '+I('arrow'))}${L('../prokat/o-kompanii/','О компании '+I('arrow'))}</section>
 <footer class="blueFoot"><div class="garland" aria-hidden="true">${'<i></i>'.repeat(64)}</div><div class="wrap"><div class="footgrid"><div class="footbrand">${logo()}<p>Прокат оборудования в Москве и области. Работаем по договору.</p>${companyContacts()}${qr21()}</div>${links()}</div><div class="bottom"><span>© 2026 Прокат Столица</span>${L(other+'politika/','Политика обработки персональных данных')}${L('#top','Наверх ↑')}</div></div></footer>${help20()}`
 const page=()=>`${header()}<main class="wrap">
 
@@ -299,7 +299,7 @@ ${B('expand','Все категории '+I('down'),'soft expand')}
 ${tenderCard22()}
 <section class="block" id="also"><h2>Не забудьте заказать на ваше событие</h2><div class="serviceGrid">${services()}</div></section>
 ${orderBox()}
-<section class="quick">${B('how','Как заказать '+I('arrow'))}<details><summary>Частые вопросы ${I('down')}</summary><div class="faq">${qa()}</div></details>${B('about','О компании '+I('arrow'))}</section>
+<section class="quick">${B('how','Как заказать '+I('arrow'))}<details><summary>Частые вопросы ${I('down')}</summary><div class="faq">${qa()}</div></details>${L('../prokat/o-kompanii/','О компании '+I('arrow'))}</section>
 </main>${footer()}`
 
 const genitive={

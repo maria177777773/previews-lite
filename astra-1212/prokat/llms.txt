@@ -75,3 +75,5 @@
 ## Optional
 
 - [XML-карта клиентских страниц](https://maria177777773.github.io/previews-lite/astra-1212/prokat/sitemap.xml)
+- [О компании «Прокат Столица»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/o-kompanii/)
+- [Контакты «Прокат Столица»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/kontakty/)
