@@ -1,0 +1,31 @@
+:where(img[width][height]){height:auto}
+/* Shared touch sizes, including dynamically added cards. */
+body button:not([hidden]),body .btn:not([hidden]),body .action:not([hidden]),body .circle:not([hidden]),body .tab:not([hidden]),body .textLink:not([hidden]),body .spot:not([hidden]),body .guide20 .open20{min-width:44px!important;min-height:44px!important}
+body .product h3 a,body .kit h3 a,body .footDirect>a,body footer .footgroup div>a,body footer .bottom a,body .barName20 a,body .modelJump,body .related27,body .crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+body footer .footgroup div{gap:0}
+body .guide20.guideClear39 .open20[aria-expanded=false]{visibility:hidden;pointer-events:none}
+body .links39{margin:20px auto 0}
+body .links39 summary{color:var(--teal);display:flex;align-items:center;justify-content:center;min-height:48px;font:550 17px/1.3 var(--face)}
+body .links39 summary::after{content:"";margin:0 10px 4px;width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+body .links39[open] summary::after{transform:rotate(225deg);margin:4px 10px 0}
+body .links39 div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:4px 20px}
+body .links39 a{display:flex;align-items:center;min-height:44px;line-height:1.35}
+body .links39 a:hover{color:var(--teal)}
+body .holiday small,body .product .footline small,body .footline small,body .variants a,body .category span:not(.icon3),body .trust span,body .item18 .frame b,body .kit .subline,body .kit .subline small,body .party .actions .btn,body .orderButtons .channel small{font-size:max(14px,1em)}
+@media(max-width:730px){
+body .holiday small,body .product .footline small,body .footline small,body .variants a,body .category span:not(.icon3),body .trust span,body .item18 .frame b,body .kit .subline small,body .party .actions .btn,body .orderButtons .channel small{font-size:14px!important}
+body .category span:not(.icon3){line-height:1.15;overflow-wrap:anywhere}
+body .cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+body .category{min-height:100px;height:auto}
+body .trust span{line-height:1.2}
+body .trust span svg{flex-shrink:0}
+}
+body .answerBody nav a,body .legal a{display:inline-flex!important;align-items:center;min-height:44px!important;vertical-align:middle}
+body .brief39 p a{display:inline-flex!important;align-items:center;min-height:44px!important;vertical-align:middle}
+body .tent picture{display:contents}
+body .guide20:is(.guideClear39,.overForm23):has(.open20[aria-expanded=false]){pointer-events:none!important}
+body .tabs button,body .tabs a{flex-shrink:0!important;min-width:max-content!important}
+body .tabs .tab{padding-inline:16px}
+body .revNav a,body header .logo{min-height:44px!important;min-width:44px!important;display:inline-flex;align-items:center}
+
+.icon3{background-image:url(../prokat/media/size39/b678f3feb3c1e943-680.webp)}@media(max-width:730px){.icon3{background-image:url(../prokat/media/size39/b678f3feb3c1e943-320.webp)}}

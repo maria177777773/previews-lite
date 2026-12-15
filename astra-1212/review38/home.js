@@ -256,7 +256,7 @@ function detail(k){
 function topSet(i){
  topGroup=i
  document.querySelectorAll('#topTabs button').forEach((el,j)=>{el.classList.toggle('on',i===j);el.setAttribute('aria-pressed',String(i===j))})
- $('#popularItems').innerHTML=popular20(i).map((k,j)=>product(k)).join('')
+ $('#popularItems').innerHTML=popular20(i).slice(0,12).map((k,j)=>product(k)).join('')
  $('#popularItems').scrollLeft=0;sync();updateArrows()
 }
 
@@ -397,7 +397,16 @@ window.addEventListener('scroll',()=>$('header').classList.toggle('raised',scrol
 $$('.rail').forEach(r=>r.addEventListener('scroll',updateArrows,{passive:true}))
 if($('#kits')){
  $('.expand').setAttribute('aria-expanded','false')
- $('.holidayList').innerHTML=holidayList()
+ {
+   const strip=$('.holidayList'),next=document.createElement('template')
+   next.innerHTML=holidayList()
+   const attrs=new Map(Array.from(strip.querySelectorAll('img[srcset]'),im=>[im.getAttribute('src'),im]))
+   for(const im of next.content.querySelectorAll('img')){
+    const prior=attrs.get(im.getAttribute('src'))
+    if(prior)for(const attr of ['sizes','srcset','width','height'])if(prior.hasAttribute(attr))im.setAttribute(attr,prior.getAttribute(attr))
+   }
+   strip.replaceChildren(next.content)
+  }
  reasonsBar();updateArrows();document.querySelectorAll('#topTabs button').forEach((el,j)=>el.setAttribute('aria-pressed',String(j===0)))
 }
 sync()

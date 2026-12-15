@@ -1,5 +1,5 @@
 @font-face{font-family:Rubik;src:url(media/rubik.woff2) format('woff2');font-weight:300 900;font-display:swap}
-@font-face{font-family:Nunito;src:url(media/nunitosans.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:Nunito;src:url(media/nunito39.woff2) format('woff2');font-weight:300 900;font-display:swap}
 *{box-sizing:border-box}
 :root{--ink:#191927;--red:#ed3057;--teal:#007b73;--ice:#d6f6f5;--gray:#f4f4f7;--muted:#626271;--rule:#e7e7ed;--gap:22px;--radius:22px;--face:Rubik,Arial,sans-serif;--body:Nunito,Arial,sans-serif;scroll-behavior:smooth;scroll-padding-top:104px}
 html:has(dialog[open]){overflow:hidden}body{margin:0;color:var(--ink);font:500 17px/1.44 var(--body);-webkit-font-smoothing:antialiased}

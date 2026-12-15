@@ -453,6 +453,10 @@ function orderChannel(key,title,url){
 }
 // Canonical catalogue SKUs only. Use local photos, then frequency in relevant kits.
 function popular20(group){
+ if(group===0&&typeof document!=='undefined'){
+  const listed=document.querySelector('#popular .links39')?.dataset.items39?.split(',')
+  if(listed?.length===100&&listed.every(k=>db[k]&&route17[k]))return listed
+ }
  const count=new Map()
  for(const p of packs){
   const show=p[8]==='konferenciya-vystavka',expo=/выстав/i.test(p[0])
