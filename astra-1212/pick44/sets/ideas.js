@@ -18,6 +18,7 @@
  block.after(label);tools.id='compare44';tools.setAttribute('aria-label','Варианты праздников');document.body.append(tools)
  shelf.querySelector('summary').textContent='Наборы по событиям'
  function place(){
+ if(url.searchParams.has("pick"))return
  const item=order?document.querySelector('#order'):block,r=item.getBoundingClientRect()
  window.scrollTo({top:scrollY+r.top-(order?Math.max(innerWidth<821?126:92,(innerHeight-r.height)/2):Math.min(190,innerHeight*.21)),behavior:'instant'})
  }
@@ -71,6 +72,7 @@
  if(b.dataset.variant44){v=+b.dataset.variant44;order=false;init()}else order=!order
  toolbar();place()}
  function init(){expanded=false;group=v===6?new Date().getMonth():0;shelf.open=[2,5].includes(v);render();nav.scrollLeft=0}
+ if(url.searchParams.has("clean"))tools.hidden=true
  init();toolbar();DragPanel.make(tools,{key:'dates44',handle:'.drag-handle',side:'right',top:12})
  history.scrollRestoration='manual';place();document.fonts.ready.then(place);window.addEventListener('load',place)
 })()

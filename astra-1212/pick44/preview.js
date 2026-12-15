@@ -59,7 +59,7 @@
  function banner(){
   const copy=(title,p,extra='')=>`<div class="copy44"><h2>${title}</h2><p>${p}</p>${extra}</div>`
   const lines=[
-   ()=>art()+copy('Соберём набор под вас','Наш менеджер подберёт для вас оборудование'+topic()+' с учётом площадки, числа гостей и бюджета.')+btn('Подобрать набор'),
+   ()=>art()+copy('Нужно что-то изменить в наборе?','Соберём набор под вас с учётом площадки, числа гостей и бюджета.')+btn('Обсудить с менеджером'),
    ()=>portrait('round44')+copy('Хотите заменить часть набора?','Менеджер поможет убрать лишнее, добавить нужное и пересчитает стоимость.')+btn('Изменить набор'),
    ()=>copy('Ваш праздник.<br>Ваш набор.','Менеджер подберёт всё для вашего события. Оставьте заявку через форму и получите скидку 5%.',btn('Получить скидку 5%'))+art(),
    ()=>portrait('round44')+copy('Обсудим ваш праздник?','Напишите менеджеру или оставьте телефон. Подберём набор специально для вас.')+`<div class="linkGroup44">${chats()}${btn('Попросить перезвонить')}</div>`,
@@ -160,5 +160,29 @@
  if(embedded){
   for(const b of document.querySelectorAll('.shelf28 [data-pick43],.finderHeading [aria-haspopup="dialog"]'))b.onclick=()=>show(true)
  }else if(!openingMenu)center()
- document.fonts.ready.then(()=>{if(!openingMenu)center();if(direct)show(true)})
+ for(const extra of document.querySelectorAll('.shelf28 .pick43')){
+  if(extra===holder)continue
+  extra.hidden=true;extra.style.display='none'
+  const repeat=mount.cloneNode(true)
+  repeat.removeAttribute('id')
+  extra.after(repeat)
+ }
+ const order=q('#order')
+ if(order){
+  order.querySelectorAll('.voucher20[title],button[title]').forEach(x=>x.removeAttribute('title'))
+  if(addr.searchParams.get('consult')==='1'){
+   const left=q('.connect19',order), title=q('h2',left), detail=q('p',left)
+   const talk=document.createElement('div'),bubble=document.createElement('div')
+   talk.className='consult45'
+   talk.innerHTML=portrait('round44')
+   title.textContent='Обсудим ваш праздник?'
+   detail.textContent='Расскажите, что вы планируете. Менеджер подберёт набор с учётом площадки, числа гостей и бюджета.'
+   bubble.append(title,detail)
+   talk.append(bubble)
+   left.prepend(talk)
+  }
+ }
+ const jump=()=>{if(!openingMenu||addr.searchParams.has('pick'))center()}
+ document.fonts.ready.then(()=>{jump();if(direct)show(true)})
+ if(addr.searchParams.has('pick'))window.addEventListener('load',jump)
 })()

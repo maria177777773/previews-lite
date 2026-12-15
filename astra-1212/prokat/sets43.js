@@ -19,8 +19,8 @@
   const limit=one('#filterPacks [aria-pressed="true"]')?.dataset.limit
   const heading=one('h2',section)?.textContent.trim()||''
   const context=[]
-  let subject='набор'+eventText(),button='Подобрать набор',title='Не подошёл ни один набор?'
-  let intro='Подберём для вас оборудование с учётом числа гостей, площадки и бюджета.'
+  let subject='набор'+eventText(),button='Обсудить с менеджером',title='Нужно что-то изменить в наборе?'
+  let intro='Соберём набор под вас с учётом площадки, числа гостей и бюджета.'
   if(itemKey){
    const staff=db[itemKey]?.[2]===15
    subject=staff?'программу мероприятия':'набор с выбранным товаром'
@@ -50,20 +50,38 @@
   }
   return {title,intro,button,subject,context}
  }
+ const portrait=(kind='')=>`<div class="person44 ${kind}"><img width="1254" height="1254" alt="Менеджер по подбору оборудования" src="manager45.webp" loading="lazy"></div>`
+ const spark=`<svg aria-hidden="true" viewBox="0 0 200 140" class="spark44"><path d="M25 14Q27 29 40 30Q27 31 25 46Q23 31 10 30Q23 29 25 14" fill="#ffb52e"/><path d="M182 50Q184 61 194 62Q184 63 182 74Q180 63 170 62Q180 61 182 50" fill="#ef335e"/><path d="M145 7l4 10m16-3-7 9m15 6-10 2" fill="none" stroke="#00928e" stroke-width="4" stroke-linecap="round"/></svg>`
+ const art=()=>`<div class="art44">${spark}${portrait()}</div>`
  function choose(section){
   const {subject,context}=request(section)
   const note=['Помогите подобрать '+subject+'.',...context,location.href.split('#')[0]].join('\n')
   stack(()=>{
-   contactPanel(note)
-   one('#panelTitle').textContent='Подобрать '+subject
-   const info=one('dialog .orderContext')
-   info.textContent=context.length?context.join(' · '):'Оставьте телефон. Менеджер уточнит детали и предложит варианты в вашем бюджете.'
+   const title=subject.startsWith('набор')?'Соберём '+(selected()?'набор'+eventText():'набор под вас'):'Подберём '+subject
+   const detail=context.length?context.join(' · '):'Наш менеджер подберёт оборудование под вашу площадку, число гостей и бюджет.'
+   const intro='<div class="intro44"><div><p>'+safe(detail)+'</p></div>'+art()+'</div>'
+   const submit='<button class="cta44" type="submit">Получить скидку 5% '+I('arrow')+'</button>'
+   const chats='<div class="or44">Или напишите менеджеру</div>'+channels19().replace('orderButtons','messengers44')
+   const fields=fields19().replace('fields15','fields44').replace(/<input type="tel"[^>]+>/,'<span class="number44">$&</span>')
+   const form='<form class="quickForm right44">'+fields+submit+agree19().replace('legal','agree44')+chats+'</form>'
+   show(title,'<div class="form44" data-f="2">'+intro+form+'</div>',true)
+   const head=one('.panelHead',modal)
+   one('.intro44 > div',modal).prepend(one('h2',head))
+   modal.classList.add('manager45')
+   wireForm(one('form',modal),()=>note)
   })
  }
  function attach(section,target){
   const strip=document.createElement('div')
   strip.className='pick43'
-  strip.innerHTML='<div><strong></strong><p></p></div><button class="btn red" type="button" aria-haspopup="dialog" data-pick43><span></span>'+I('arrow')+'</button>'
+  strip.innerHTML=art()+'<div class="copy44"><strong></strong><p></p></div><button class="cta44" type="button" aria-haspopup="dialog" data-pick43><span></span>'+I('arrow')+'</button>'
+  if(section.id==='sets'){
+   strip.id='custom-kit'
+   if(location.hash==='#custom-kit')window.addEventListener('load',async()=>{
+    await document.fonts.ready
+    if(location.hash==='#custom-kit')strip.scrollIntoView({block:'center',behavior:'instant'})
+   },{once:true})
+  }
   target.append(strip)
   one('button',strip).onclick=()=>choose(section)
   function update(){
