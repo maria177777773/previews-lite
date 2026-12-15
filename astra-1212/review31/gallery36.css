@@ -1,0 +1,62 @@
+.album31 *{box-sizing:border-box}
+.album31 .tabs31 {gap:8px;display:flex;align-items:center;padding:12px 0}
+.album31 .tabs31 a,.album31 .tabs31 button#copy31 {min-height:46px;line-height:1.15;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px 20px}
+.album31 .tabs31 a.active34 {background:#dff4f7;color:#005a62}
+.album31 #services .pinned36 {position:sticky;top:70px;z-index:2;background:white;border-bottom:1px solid #e6eaef;padding:14px 0 20px}
+.album31 #services .sample31 a>img {aspect-ratio:1.75;object-fit:cover}
+.album31 .sample31>a:last-child b {color:#006e72}
+.album31 .gallery31 b {font-weight:550}
+.album31 #services h2 {margin-bottom:14px}
+.album31 #foodpick {margin-top:0;padding:30px 0 10px}
+.album31 #foodpick .options36 {grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 20px}
+.album31 #foodpick img {aspect-ratio:1.66;border-radius:16px}
+.album31 #foodpick h3 {margin-bottom:24px}
+.album31 .group36 {margin:44px 0 58px;scroll-margin-top:96px}
+.album31 .group36 h3 {font-size:clamp(23px,2.1vw,31px);letter-spacing:-.03em}
+.album31 .group36 .gallery31,.album31 #events .group36 .gallery31 {grid-template-columns:repeat(3,minmax(0,1fr))}
+.album31 .group36 .gallery31 img {aspect-ratio:1.55}
+.album31 .options36 b {font-size:clamp(17px,1.35vw,22px)}
+.album31 .variant {min-width:0;scroll-margin-top:100px}
+.album31 #foodpick .variant {scroll-margin-top:clamp(230px,24vw,365px)}
+.album31 .variant[aria-pressed=true]:after {width:34px;height:34px;font-size:22px}
+.album31 #out31:not(:empty) {max-height:70dvh;overflow-y:auto;white-space:pre-line}
+.album31 .variant:focus-visible {outline:3px solid #145f8f;outline-offset:7px;border-radius:14px}
+.album31 #kept .gallery31 img {aspect-ratio:1.45}
+.album31 #foodpick .options36 b {font-size:clamp(16px,1.26vw,19px)}
+@media(max-width:1120px){
+ .album31 #foodpick .options36 {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:900px){
+ .album31 #services .pinned36 {top:0;padding:10px 0}
+ .album31 #services .sample31 {grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+ .album31 #services .sample31 img {aspect-ratio:1.4;border-radius:12px}
+ .album31 .tabs31 {flex-wrap:wrap}
+ .album31 .tabs31 a,.album31 .tabs31 button#copy31 {flex:1;font-size:15px;white-space:nowrap;padding:10px 12px}
+ .album31 #foodpick .options36 {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .album31 .sample31 b{font-size:15px}
+ .album31 .group36 {margin:30px 0 48px}
+ .album31 .group36 h3 {margin-bottom:20px}
+ .album31 #foodpick .variant {scroll-margin-top:184px}
+}
+@media(max-width:650px){
+ .album31 main {margin-top:32px}
+ .album31 .tabs31{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .album31 .tabs31 button#copy31 {grid-column:span 2}
+ .album31 #services .sample31 {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
+ .album31 #services .sample31 a img {aspect-ratio:1.95;border-radius:10px;margin-bottom:5px}
+ .album31 #services .sample31 b {font-size:14px;letter-spacing:-.015em}
+ .album31 #foodpick .options36 {grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 15px}
+ .album31 #foodpick .variant {scroll-margin-top:calc(50vw + 90px)}
+ .album31 #foodpick .options36 b {font-size:15px}
+ .album31 #foodpick img {aspect-ratio:1.3;border-radius:12px}
+ .album31 .variant[aria-pressed=true]:after{width:26px;height:26px;font-size:17px;top:7px;right:7px}
+ .album31 .group36 .gallery31,.album31 #events .group36 .gallery31 {grid-template-columns:1fr;gap:24px}
+ .album31 #kept b {font-size:15px}
+ .album31 h1 {font-size:36px}
+ .album31 h2 a,.album31 h3 a {min-height:44px;margin:0;display:flex;align-items:center}
+ .album31 #services h2 {margin-bottom:0}
+}
+@media(max-height:610px){.album31 #services .pinned36 {position:static}}
+.album31 #services .sample31>a {display:block}
+.album31 #services .sample31>a>img {display:block;min-height:0;width:100%;height:auto}
+.album31 .gallery31 img[data-cover] {height:auto!important;}
