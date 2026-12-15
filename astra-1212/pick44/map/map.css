@@ -1,0 +1,49 @@
+.venueMain .crumbs{margin:12px 0}
+.mapHead44{display:flex;align-items:center;gap:24px;justify-content:space-between;margin:16px 0 24px}
+.mapHead44 h1{font-size:clamp(34px,3.3vw,54px);max-width:15em;line-height:1.04}
+.mapHead44 p{font-size:18px;line-height:1.38;background:#e4f8f5;color:#134940;border-radius:20px;padding:17px 24px;max-width:555px}
+.mapHead44 strong{color:#006e64;font-weight:850}
+#venueOutput .perk44,dialog .perk44{font-size:16px;line-height:1.33;margin:14px 0!important;padding:12px 14px;background:#e4f8f5;color:#075b54!important;border-radius:14px}
+#venueOutput #onMap39{position:relative;display:block;margin-bottom:26px}
+#onMap39 .world39{height:clamp(310px,39vh,460px)}
+#onMap39 .focus39,#venueOutput #onMap39 .closeCard44{display:none}
+#venueOutput #onMap39 .expand44,#venueOutput .counter44{position:absolute;left:18px;top:18px;box-shadow:0 3px 14px #13182526;background:var(--ink);color:#fff;font:550 17px/1.2 var(--face);min-height:54px;padding:0 20px;display:flex;align-items:center;border-radius:16px}
+#venueOutput #onMap39 .expand44:hover{background:var(--teal)}
+#venueOutput #onMap39 .expand44 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2}
+#venueOutput .counter44{top:auto;bottom:18px;background:white;color:var(--ink);min-height:44px}
+#venueOutput .credit39,#venueOutput .osm44{position:absolute;right:68px;bottom:0;background:white;min-height:44px;padding:0 8px;display:flex;align-items:center;font:500 12px/1.2 var(--face);color:#154957}
+#venueOutput .osm44{right:0;width:68px}
+#venueOutput .offlineMessage39{top:auto;bottom:68px}
+html.lock44{overflow:hidden}
+#venueOutput #onMap39.full44{position:fixed;inset:0;z-index:10000;background:white;margin:0}
+#onMap39.full44 .world39{height:100%;border-radius:0}
+#onMap39.full44.cardOpen .world39{width:calc(100% - 385px)}
+#venueOutput #onMap39.full44.cardOpen .focus39{display:block;position:absolute;top:0;bottom:0;right:0;width:385px;background:white;max-height:none;border:0;border-radius:0;overscroll-behavior:contain}
+#venueOutput #onMap39.full44.cardOpen .closeCard44{display:flex;position:absolute;right:24px;top:24px;background:white;color:var(--ink);font-size:28px;width:46px;height:46px;min-height:46px;padding:0;box-shadow:0 2px 6px #0002}
+#onMap39.full44 .switch39{padding-right:60px;margin-top:8px}
+#venueOutput #onMap39 .world39 .marker39[data-dense]{font-size:14px}
+#venueOutput .focus39 .caps33{gap:6px;font-size:15px}
+@media(max-width:850px){
+ .mapHead44{display:block;margin:10px 0 14px}
+ .mapHead44 h1{font-size:32px}
+ .mapHead44 p{padding:10px 14px;font-size:16px;margin-top:12px;max-width:none;border-radius:14px}
+ #onMap39 .world39{height:clamp(290px,38svh,360px);touch-action:pan-y}
+ #onMap39.full44 .world39{touch-action:none}
+ #venueOutput #onMap39 .expand44,#venueOutput .counter44{top:10px;left:10px;padding:0 12px;font-size:15px;min-height:46px;border-radius:13px}
+ #venueOutput .counter44{top:auto;bottom:0;left:0;padding:0 6px;min-height:44px;font-size:13px;border-radius:0 12px 0 0}
+ #onMap39.full44.cardOpen .world39{width:100%;height:54%}
+ #venueOutput #onMap39.full44.cardOpen .focus39{width:100%;top:54%;border-radius:0}
+ #venueOutput #onMap39.full44.cardOpen .closeCard44{top:calc(54% + 12px);right:12px}
+ #onMap39.full44 .switch39{margin:0 0 10px}
+ #onMap39.full44 .focus39 .media38{width:105px;float:left;margin:0 12px 8px 0}
+ #venueOutput #onMap39.full44 .focus39 article{display:block}
+ #onMap39.full44 .focus39 h3{margin:0 46px 8px 0;font-size:19px}
+ #onMap39.full44 .focus39 .caps33{clear:both}
+ #onMap39.full44 .focus39 .media38 figcaption{position:static;display:block;transform:none;padding:2px;white-space:normal;font-size:12px}
+ #onMap39.full44 .focus39 .media38:has(.ill39){display:none}
+}
+@media(max-width:360px){#venueOutput .counter44{bottom:48px}}
+#venueOutput #onMap39.cardOpen .counter44{display:none}
+body main.venueMain .crumbs{padding:0!important;margin:0!important}
+body main.venueMain #venues15{margin-top:0!important}
+body main.venueMain .mapHead44{margin:8px 0 18px!important}
