@@ -78,3 +78,4 @@
 - [О компании «Прокат Столица»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/o-kompanii/)
 - [Контакты «Прокат Столица»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/kontakty/)
 - [Лофт «Огюст Роден»](https://maria177777773.github.io/previews-lite/astra-1212/prokat/ploshchadki/loft-ogyust-roden/)
+- [Цены на аренду оборудования в Москве](https://maria177777773.github.io/previews-lite/astra-1212/prokat/ceny/)
