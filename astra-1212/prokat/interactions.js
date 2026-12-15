@@ -70,7 +70,7 @@ function kit(i){
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
  const photo='<div class="scene popScene">'+pic(url,n,'',false)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div>'
  const actions='<div class="kitRequest"><h3>Заказать набор</h3>'+quickForm()+'</div>'
- show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в корзине. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В корзину','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
+ show(n,'<div class="kitLayout"><div class="kitSummary"><span class="kitSaving">Скидка 10% за набор</span>'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в корзине. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В корзину','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
  modal.classList.add('kitOpen')
  wireForm($('dialog .quickForm'),()=>kitText(i))
 }
@@ -133,7 +133,7 @@ function wireForm(form,info){
   }
   if(discount&&!form.reportValidity()||hasData&&(!el.consent.reportValidity()||phone&&!el.phone.reportValidity()))return ''
   if(!modal.open&&$('#units')&&!$('#units').reportValidity())return ''
-  return ['Здравствуйте!'+(person?' Меня зовут '+person+'.':''),info(),event?'Событие: '+event:'',phone?'Телефон: '+phone:'',discount?'Хочу получить скидку 5% на заказ через форму.':''].filter(Boolean).join('\n')
+  return ['Здравствуйте!'+(person?' Меня зовут '+person+'.':''),info(),event?'Событие: '+event:'',phone?'Телефон: '+phone:'',discount?'Прошу рассчитать стоимость заказа.':''].filter(Boolean).join('\n')
  }
  el.phone.oninput=()=>el.phone.setCustomValidity('')
  form.onsubmit=e=>{e.preventDefault();const txt=create(true);if(txt)draftPreview(txt)}
@@ -896,7 +896,7 @@ if($('#packFinder')){
     const row=/стул|стуль/.test(t)?['Стулья','katalog/stulya/']:/шатер|шатры/.test(t)?['Шатры','katalog/shatry/']:/стойк/.test(t)?['Барные стойки','katalog/barnye-stoyki/']:/площадк/.test(t)?['Подбор площадки','ploshchadki/']:['Мебель','katalog/mebel/']
     say('Вот подходящий раздел. Если нужна помощь с выбором, передайте менеджеру ваш вопрос.');actions([row,manager])
    }else if(/скидк/.test(t)){
-    say('За заказ через форму действует скидка 5%. Выберите «Связаться с менеджером», введите телефон и нажмите «Получить скидку 5%».');actions([manager])
+    say('Действует скидка 10% за набор. Сообщите менеджеру, какой набор вас интересует.');actions([manager])
    }else if(/набор|готов|подобр|свадь|праздник|корпоратив|фестиваль/.test(t)||guests){
     const kind=/свадь/.test(t)?'svadba':/корпоратив/.test(t)?'korporativ':/фестивал/.test(t)?'koncert-festival':''
     if(kind)occasion=kind

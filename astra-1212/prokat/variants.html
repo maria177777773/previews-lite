@@ -30,7 +30,7 @@ iframe{width:100%;height:100%;border:0;background:#fff}main{overflow:hidden;posi
 <main><iframe title="Прокат Столица" id="demo"></iframe></main>
 <script>
 const $=q=>document.querySelector(q),frame=$('#demo'),query=new URLSearchParams(location.search)
-const titles={hero:['Поиск под баннером','Поиск внутри баннера','Поиск с заголовком','На краю баннера','С кнопкой каталога','С примерами запросов'],form:['Связь с менеджером и скидка 5%']}
+const titles={hero:['Поиск под баннером','Поиск внутри баннера','Поиск с заголовком','На краю баннера','С кнопкой каталога','С примерами запросов'],form:['Связь с менеджером и скидка 10% за набор']}
 let area=location.hash==='#order'||query.get('area')==='form'?'form':'hero'
 let hidden={hero:[],form:[]}
 try{hidden=JSON.parse(localStorage.getItem('prokat-hidden-19'))||hidden}catch{}
