@@ -1,0 +1,37 @@
+@font-face{font-family:Rubik;src:url(../prokat/media/rubik.woff2) format('woff2');font-weight:300 900;font-display:swap}
+body.album31{font-family:Rubik,Arial,sans-serif}
+.album31 main{max-width:1430px;width:91%;margin:42px auto 110px}
+.album31 h1{font-size:clamp(42px,4.2vw,66px);margin-bottom:20px}
+.album31 h2{font-size:clamp(32px,3vw,48px)}
+.album31 .tabs31{border-bottom:1px solid #e6eaef;margin:0 0 30px;gap:8px;align-items:center}
+.album31 .tabs31 a,.album31 .tabs31 #copy31{font-size:16px;border-radius:12px;padding:13px 17px}
+.album31 .tabs31 a.active34{background:#d6f7f3;color:#00665d}
+.album31 section{margin-top:76px;scroll-margin-top:94px}
+.album31 #services{margin-top:36px}
+.album31 h2 a,.album31 h3 a{display:inline-block;font-size:16px;letter-spacing:-.01em}
+.album31 .gallery31 b{font-size:clamp(17px,1.42vw,23px)}
+.album31 .gallery31 img{aspect-ratio:1.32;border-radius:20px}
+.album31 .sample31 img{aspect-ratio:1.42}
+.album31 #services h2{font-size:clamp(28px,2.4vw,40px)}
+.album31 #foodpick{margin-top:35px}
+.album31 #foodpick h3{margin-bottom:20px;font-size:23px}
+.album31 #foodpick img{aspect-ratio:1.98}
+.album31 #foodpick b{font-size:17px}
+.album31 #events .gallery31{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 22px}
+.album31 #events .gallery31 img{aspect-ratio:1.55}
+.album31 .pair34{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.album31 a.variant:hover b{color:#05746c}
+.album31 a.variant:hover img{outline:0;filter:brightness(.93)}
+.album31 #kept .gallery31{grid-template-columns:repeat(4,minmax(0,1fr))}
+.album31 #out31:not(:empty){position:fixed;bottom:22px;right:4%;left:auto;max-width:min(420px,80vw);border-radius:16px;background:#1a2031;color:white;padding:18px 22px;z-index:7;font-size:16px;box-shadow:0 4px 20px #0001}
+.album31 .gallery31 .variant[aria-pressed=true]:after{background:#007a71;font-family:Arial,sans-serif;font-weight:600}
+.album31 #cat{margin:0}
+.album31 .sample31 a:hover b{color:#007a71}
+.album31 .gallery31 img{background:#eff3f5}
+.album31 .intro34{color:#5d6171;margin:0 0 8px;line-height:1.45}
+@media(max-width:900px){.album31 #events .gallery31,.album31 #kept .gallery31{grid-template-columns:1fr 1fr}.album31 .tabs31{position:relative}.album31 .gallery31{gap:20px 14px}.album31 h2 a,.album31 h3 a{display:block;margin:10px 0}.album31 section{margin-top:45px}}
+.album31 #services .sample31>a{display:flex;flex-direction:column;min-width:0}
+.album31 #services .sample31 img{aspect-ratio:1.25;flex:none;height:auto}
+.album31 #foodpick{margin-top:42px}
+.album31 .variant b{text-wrap:pretty}
+.album31 #foodpick{padding-top:26px}
