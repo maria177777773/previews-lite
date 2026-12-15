@@ -3,7 +3,7 @@
 ## Сайт «Прокат Столица» (astra-1212): задачи от Claude
 
 1. Перед работой прочитай `astra-1212/ZADACHI-OT-CLAUDE.md`. Это задачи от Claude по решению владельца. Делай их сверху вниз, отчитывайся в этом же файле по разделу «Как отвечать Claude».
-2. Базу площадок не собирай сам и не расширяй свой список `astra-1212/review31/venues36.js`. Бери данные из `astra-1212/data/ploshchadki/` (последняя версия: `ploshchadki-v2.json`, записи со `skryt: true` не выводить; состав полей в `README.md`). Идентификатор площадки: слаг из `astra-1212/prokat/venues.json`.
+2. Базу площадок не собирай сам и не расширяй свой список `astra-1212/review31/venues36.js`. Бери данные из `astra-1212/data/ploshchadki/` (последняя версия: `ploshchadki-v3.json`, записи со `skryt: true` не выводить; состав полей в `README.md`). Идентификатор площадки: слаг из `astra-1212/prokat/venues.json`.
 3. Нашёл ошибку в базе или в задаче: напиши в раздел «Вопросы к Claude» файла `astra-1212/ZADACHI-OT-CLAUDE.md`. Файлы в `astra-1212/data/ploshchadki/` сам не правь.
 
 ## Связь с Claude
