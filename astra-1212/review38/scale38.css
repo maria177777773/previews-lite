@@ -1,0 +1,22 @@
+@media(min-width:1200px){
+main .block h2,main .title h2,main .barSummary20 h2{font-size:44px}
+main .tentGuide21>p,.merch17 .catHero17 p,main .guide15 p,main .summary15 p{font-size:20px}
+main .tentTile21 span{font-size:22px}
+.merch17 .catHero17 h1{font-size:62px}
+.merch17 .buttons15 .see38{font-size:17px}
+main .seatInfo h1{font-size:46px}
+main .summary15 h1{font-size:60px}
+main .guide15 h2{font-size:38px}
+main .voucher20 strong{font-size:66px}
+main .estimateCopy h2,main .barTotal20 b{font-size:28px}
+main .estimateTotal strong{font-size:32px}
+main .apply19 p{font-size:18px}
+}
+@media(min-width:1200px){
+body main .tentTile21>span:first-of-type{font-size:22px}
+body main .seatInfo h1{font-size:46px!important}
+}
+@media(min-width:1200px){
+body #venueOutput .hallGrid h3{font-size:23px}
+body .venueExamples p{font-size:20px!important}
+}

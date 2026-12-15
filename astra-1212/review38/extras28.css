@@ -1,0 +1,29 @@
+.nav27:has(.shelf28){background:#edf8f8;padding:22px 30px;border-radius:26px}
+.nav27 .row27+.shelf28{margin-top:16px;border-top:1px solid #c8e5e3;padding-top:16px}
+.nav27 .shelf28{scroll-margin-top:115px}
+.nav27 .shelf28 summary{font:650 clamp(23px,2vw,32px)/1.14 var(--face);letter-spacing:-.03em;padding:4px 0}
+.nav27 .shelf28 summary:after{width:44px;height:44px;display:grid;place-items:center;flex:none;border-radius:50%;background:#fff;font-size:26px}
+.shelf28 .inside28{padding:21px 0 8px}
+.shelf28 .tabs28{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.shelf28 button{font:550 16px/1.2 var(--face);cursor:pointer;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--ink);border:0;background:#fff;padding:0 16px;border-radius:14px}
+.shelf28 .tabs28 button span{font-size:14px;opacity:.72}
+.shelf28 .tabs28 button[aria-pressed=true],.shelf28 button:hover{background:#1b1b31;color:white}
+.shelf28 .grid28{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.shelf28 .tile28{position:relative;border-radius:20px;display:flex;background:white;min-width:0}
+.nav27 .tile28 a{display:flex;flex-direction:column;align-items:stretch;width:100%;padding:10px 10px 19px;text-decoration:none;color:var(--ink);gap:14px;border-radius:20px}
+.nav27 .tile28 a:hover{color:#007b73;box-shadow:0 6px 20px #00575710}
+.shelf28 .frame28{display:grid;place-items:center;overflow:hidden;border-radius:14px;aspect-ratio:1.42;background:#f6f7fa}
+.shelf28 .frame28 img{width:100%;height:100%;min-height:0;object-fit:contain;display:block;padding:10px}
+.shelf28 .kit28 img{object-fit:cover;padding:0}
+.shelf28 .name28{font:600 20px/1.22 var(--face);letter-spacing:-.02em;margin:2px 9px 8px}
+.shelf28 .fee28{font:650 21px/1.1 var(--face);margin:auto 55px 0 9px;min-height:44px;display:flex;align-items:baseline;gap:4px 7px;flex-wrap:wrap;align-content:center}
+.shelf28 small{font:450 15px/1.15 var(--body);color:#646577}
+.shelf28 .basket28{position:absolute;bottom:19px;right:17px;width:44px;height:44px;border-radius:50%;padding:0;background:#1b1b31;color:white}
+.shelf28 .basket28:hover{background:#007b73}.shelf28 .basket28 svg{width:23px;height:23px}
+.shelf28 .expand28{display:flex;margin:24px auto 0;padding:0 32px;min-height:52px;font-size:18px}
+.shelf28 [hidden]{display:none!important}.shelf28:not(.js28) .tabs28{display:none}
+@media(min-width:1200px) and (max-width:1599px){.nav27 .shelf28 summary{font-size:28px}}
+@media(max-width:1199px){.shelf28 .grid28{grid-template-columns:repeat(3,minmax(0,1fr))}.nav27 .shelf28 summary{font-size:24px}}
+@media(max-width:830px){.shelf28 .grid28{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.nav27:has(.shelf28){padding:17px}.shelf28 .tabs28{overflow:auto;flex-wrap:nowrap}.shelf28 .tabs28 button{flex:none}.shelf28 .name28{font-size:17px}.shelf28 .fee28{font-size:17px;margin-right:0}.shelf28 .tile28 a{padding:7px 7px 68px}.shelf28 .basket28{width:calc(100% - 24px);right:12px;bottom:12px;border-radius:12px}}
+@media(max-width:440px){.shelf28 .grid28{grid-template-columns:1fr}}
+.shelf28 .obj28 img{mix-blend-mode:multiply}.shelf28 .obj28 .frame28{background:#f6f7fa}.nav27 .tile28 .fee28,.nav27 .tile28 .fee28 small{letter-spacing:normal}
