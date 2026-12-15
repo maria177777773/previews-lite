@@ -39,7 +39,7 @@
    const x=rect.left+rect.width/2,y=rect.top+rect.height/2
    let overlap=false
    for(const [dx,dy] of [[0,0],[.4,0],[-.4,0],[0,.4],[0,-.4],[.3,.3],[-.3,.3],[-.3,-.3],[.3,-.3]]){
-    if(document.elementsFromPoint(x+rect.width*dx,y+rect.height*dy).some(e=>!helper.contains(e)&&e.closest('button,input,select,textarea,a.circle,a.btn,.spot,.stepper,.trust span,.quickForm .legal,.footline'))){overlap=true;break}
+    if(document.elementsFromPoint(x+rect.width*dx,y+rect.height*dy).some(e=>!helper.contains(e)&&e.closest('button,input,select,textarea,a[href],summary,.spot,.stepper,.trust span,.quickForm .legal,.footline'))){overlap=true;break}
    }
    helper.classList.toggle('guideClear39',overlap)
   })

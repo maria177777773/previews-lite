@@ -29,3 +29,11 @@ body .tabs .tab{padding-inline:16px}
 body .revNav a,body header .logo{min-height:44px!important;min-width:44px!important;display:inline-flex;align-items:center}
 
 .icon3{background-image:url(media/size39/b678f3feb3c1e943-680.webp)}@media(max-width:730px){.icon3{background-image:url(media/size39/b678f3feb3c1e943-320.webp)}}
+body .catalogTop17>h2{margin-top:24px}
+body #directory38 h3{overflow-wrap:anywhere}
+body details.moreFields summary{min-height:44px}
+body #venueOutput .hallGrid h3 a,body #venueOutput .focus39 h3 a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:480px){
+body .catalogTop17 .buttons15{display:grid!important;grid-template-columns:1fr!important;gap:12px}
+body .catalogTop17 .buttons15>.btn{width:100%!important;min-width:0!important;min-height:52px!important;justify-content:center}
+}
