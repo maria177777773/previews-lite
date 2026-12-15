@@ -240,7 +240,7 @@ if($('.seatDetail')){
    }
    legend=countTables(set)+' · '+countSeats(n)
    const lines=extra?countTables(extra)+' по '+(seats+1)+' и '+countTables(set-extra)+' по '+seats:countTables(set)+' по '+seats
-   $('.split27').textContent=lines+' '+(extra?'чел.':(seats===1?'гостю':seats<=4?'гостя':'гостей'))
+   $('.split27').textContent=lines+' '+(extra?'чел':(seats===1?'гостю':seats<=4?'гостя':'гостей'))
    const max=Math.ceil(n/set)
    hint='За столом диаметром 180 см на одного гостя приходится около '+Math.floor(180*Math.PI/max)+' см по краю. '+(max>10?'Это плотная посадка. Для широких стульев или объёмной сервировки выберите 8 мест.':max<5?'Для небольшой компании можно выбрать стол меньшего диаметра.':'Сравните это расстояние с шириной стула, включая подлокотники.')
   }else{

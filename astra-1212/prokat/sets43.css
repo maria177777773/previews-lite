@@ -5,7 +5,7 @@
 #kits.grid22 .empty{grid-column:1/-1}
 .pick43+section{margin-top:var(--space,72px)}
 .pick43,dialog.manager45{color:#191927;font:400 18px/1.42 var(--body)}
-.pick43{margin-top:32px;position:relative;display:flex;align-items:center;gap:clamp(20px,2.4vw,48px);background:#d6f6f5;padding:0 4% 0 2%;border-radius:30px;overflow:hidden}
+.pick43{margin-top:48px;position:relative;display:flex;align-items:center;gap:clamp(20px,2.4vw,48px);background:#d6f6f5;padding:0 4% 0 2%;border-radius:30px;overflow:hidden}
 .pick43 .copy44{flex:1;padding:32px 0}
 .pick43 strong,dialog.manager45 h2{color:inherit;font:680 clamp(28px,2.5vw,43px)/1.08 var(--face);letter-spacing:-.035em;margin:0;text-wrap:balance}
 .pick43 p,dialog.manager45 p{font:400 clamp(17px,1.3vw,21px)/1.42 var(--body);margin:10px 0 0;color:#354454;max-width:49ch;text-wrap:pretty}
@@ -98,4 +98,24 @@ dialog.manager45 .fields44 input[type=tel]{padding-left:48px}
 @media(max-width:630px){
  dialog.manager45 .intro44 h2{padding:0 10px}
  dialog.manager45 .intro44 p{font-size:15px}
+}
+
+#ideas44{margin-bottom:0;scroll-margin-top:120px}
+#ideas44 .ideasTop,#ideas44 .ideasControls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#ideas44 .ideasTop{justify-content:space-between}
+#ideas44 h2{margin:0;font:650 clamp(25px,2.4vw,36px)/1.13 var(--face);letter-spacing:-.03em}
+#ideas44 #dates44{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+#ideas44 #dates44 a,#ideas44 button{display:inline-flex;flex:none;gap:8px;align-items:center;justify-content:center;min-height:46px;padding:8px 17px;border-radius:26px;font:500 16px/1.2 var(--face);letter-spacing:-.01em;color:var(--ink);background:#f1f5f8;border:1px solid transparent;cursor:pointer;max-width:100%;text-decoration:none}
+#ideas44 [hidden]{display:none!important}
+#ideas44 #dates44 img,#ideas44 #dates44 svg{display:none}
+#ideas44 #dates44 svg{width:17px;height:17px}
+#ideas44[data-layout="2"] #dates44{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
+#ideas44[data-layout="2"] #dates44 a{scroll-snap-align:start;padding:5px 16px 5px 5px;border-radius:16px}
+#ideas44[data-layout="2"] #dates44 img{display:block;width:45px;height:45px;border-radius:12px}
+#ideas44 button[data-go]{font-size:23px;width:46px}
+#ideas44 button:disabled{opacity:.45}
+#ideas44 #dates44 .occasion42:is(:hover,:focus-visible),#ideas44 button:not(:disabled):hover{background:#d6f6f5;color:#005d58;border-color:#228e88}
+@media(max-width:650px){
+ #ideas44 #dates44{margin-top:16px;gap:7px}
+ #ideas44 #dates44 a,#ideas44 button{font-size:15px;padding:8px 13px}
 }

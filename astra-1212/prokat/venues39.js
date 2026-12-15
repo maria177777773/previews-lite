@@ -288,7 +288,7 @@
    }else{focus(list,0);fit(list)}
   }}
  }
- fetch(new URL('venues.json?v=39',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
+ fetch(new URL('venues.json?v=46',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
   console.error(err)
   outlet.innerHTML='<p>Подбор временно недоступен. Выберите площадку из списка ниже.</p>'
   document.getElementById('directory38').open=true

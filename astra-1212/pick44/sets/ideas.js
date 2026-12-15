@@ -7,7 +7,7 @@
  top.className='ideasTop';ctrl.className='ideasControls';top.append(title,ctrl);block.prepend(top)
  more.type='button';more.className='all44';nav.id='dates44';more.setAttribute('aria-controls',nav.id)
  const url=new URL(location.href)
- let v=Number(url.searchParams.get('v'))||1,order=url.searchParams.has('order'),mini=false,expanded=false,group=0
+ let v=Number(url.searchParams.get('v'))||2,order=url.searchParams.has('order'),mini=false,expanded=false,group=0
  if(!Number.isInteger(v)||v<1||v>6)v=1
  const names=['Пунктир','Лента с фото','По сезонам','Список с поиском','В две строки','По месяцам']
  const groups=[
@@ -71,7 +71,7 @@
  if(b.hasAttribute('data-copy')&&!order){const text='Выбираю П'+v+' «'+names[v-1]+'», наборы по событиям '+(shelf.open?'раскрыть':'свернуть')+'.';try{await navigator.clipboard.writeText(text);b.textContent='Скопировано'}catch{prompt('Выбор',text)}return}
  if(b.dataset.variant44){v=+b.dataset.variant44;order=false;init()}else order=!order
  toolbar();place()}
- function init(){expanded=false;group=v===6?new Date().getMonth():0;shelf.open=[2,5].includes(v);render();nav.scrollLeft=0}
+ function init(){expanded=false;group=v===6?new Date().getMonth():0;shelf.open=false;render();nav.scrollLeft=0}
  if(url.searchParams.has("clean"))tools.hidden=true
  init();toolbar();DragPanel.make(tools,{key:'dates44',handle:'.drag-handle',side:'right',top:12})
  history.scrollRestoration='manual';place();document.fonts.ready.then(place);window.addEventListener('load',place)

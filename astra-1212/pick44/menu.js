@@ -3,7 +3,7 @@
   if (!bar) return
   const nav = bar.querySelector('nav')
   const tools = bar.querySelector('.tools')
-  const sets = '../pick44/sets/?v=1'
+  const sets = '../pick44/sets/?v=2'
   const home = '../pick44/?menu=1'
   document.querySelectorAll('a[href="gotovye-nabory/"]').forEach(a => a.href = sets)
   document.querySelectorAll('a.logo').forEach(a => a.href = home)

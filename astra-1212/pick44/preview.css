@@ -10,7 +10,7 @@
 #compare44 [data-hide],#compare44:not(.mini) [data-mini]{font-size:23px;background:none;padding:0}
 #compare44.mini .nums44,#compare44.mini .tools44,#compare44[hidden],#demo44 [hidden]{display:none!important}
 :is(#pick,.banner44),#demo44{color:#191927;font:400 18px/1.42 var(--body)}
-:is(#pick,.banner44){margin-top:32px;position:relative;display:flex;align-items:center;gap:clamp(20px,2.4vw,48px);background:#d6f6f5;padding:0 4% 0 2%;border-radius:30px;overflow:hidden}
+:is(#pick,.banner44){margin-top:48px;position:relative;display:flex;align-items:center;gap:clamp(20px,2.4vw,48px);background:#d6f6f5;padding:0 4% 0 2%;border-radius:30px;overflow:hidden}
 :is(#pick,.banner44) .copy44{flex:1;padding:32px 0}
 :is(#pick,.banner44) h2,#demo44 h2{color:inherit;font:680 clamp(28px,2.5vw,43px)/1.08 var(--face);letter-spacing:-.035em;margin:0;text-wrap:balance}
 :is(#pick,.banner44) p,#demo44 p{font:400 clamp(17px,1.3vw,21px)/1.42 var(--body);margin:10px 0 0;color:#354454;max-width:49ch;text-wrap:pretty}

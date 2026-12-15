@@ -220,3 +220,7 @@ header .nav44 nav{gap:clamp(14px,1.6vw,28px);justify-content:flex-start}
 @media(max-width:365px){
   header .nav44 .tools .call39{display:none!important}
 }
+
+@media(min-width:901px){
+ body footer.blueFoot .footgroup div > :is(a,button){min-height:37.4px!important}
+}

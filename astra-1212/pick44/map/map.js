@@ -338,7 +338,7 @@
    }else fit(list)
   }}
  }
- fetch(new URL('../pick44/map/venues.json?v=1',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
+ fetch(new URL('../pick44/map/venues.json?v=46',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
   console.error(err)
   outlet.innerHTML='<p>Подбор временно недоступен. Выберите площадку из списка ниже.</p>'
   document.getElementById('directory38').open=true

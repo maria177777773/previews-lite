@@ -34,13 +34,13 @@ function kit(i){
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
  const photo='<div class="scene popScene">'+pic(url,n,'',false)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div>'
  const actions='<div class="kitRequest"><h3>Заказать набор</h3>'+quickForm()+'</div>'
- show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел.':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в корзине. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В корзину','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
+ show(n,'<div class="kitLayout"><div class="kitSummary">'+photo+'<p class="desc">'+safe(note)+'</p><div class="total"><b>от '+price(p)+'</b><small>'+(daily(content)?'за сутки':'за набор')+(g?' · '+price(Math.round(p/g))+' на гостя при '+g+' чел':'')+'</small></div>'+actions+'</div><div class="kitList"><h3>Состав набора</h3>'+linesOf(content)+'<p class="fine">Изменить количество и убрать лишнее можно в корзине. '+shipping16(p)+'</p>'+B('append:'+i,I('cart16')+'В корзину','btn ink full')+sharing(kitHref(i))+'</div></div>',true)
  modal.classList.add('kitOpen')
  wireForm($('dialog .quickForm'),()=>kitText(i))
 }
 function kitText(i){
  const v=packs[i]
- return 'Хочу заказать набор «'+v[0]+'» на '+v[2]+' чел. за сумму от '+price(v[6])+'.\n'+new URL(kitHref(i),document.baseURI).href
+ return 'Хочу заказать набор «'+v[0]+'» на '+v[2]+' чел за сумму от '+price(v[6])+'.\n'+new URL(kitHref(i),document.baseURI).href
 }
 function pageOrder(){
  const detail39=document.querySelector('main[data-request39]')

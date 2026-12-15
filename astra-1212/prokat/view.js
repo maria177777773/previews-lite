@@ -587,7 +587,7 @@ function tariff22(k){
 }
 function amount22(k){
  if(qtyPrice24[k]||db[k][4]==='комплект')return ' компл.'
- return db[k][2]!==15?' шт.':db[k][4]==='час'?' чел.':db[k][4]==='сутки'?' шоу':' усл.'
+ return db[k][2]!==15?' шт.':db[k][4]==='час'?' чел':db[k][4]==='сутки'?' шоу':' усл.'
 }
 function calc19(k,batches,note){
  const [name,p,i,,u]=db[k]
