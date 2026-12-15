@@ -1,0 +1,22 @@
+.cart19 .receipt19 .freight37{margin-top:16px;border:0;background:transparent;padding:0;min-width:0}
+.cart19 .receipt19 .freight37>summary{display:flex;align-items:center;justify-content:space-between;background:#fff;color:#00656c;padding:11px 16px;gap:12px;min-height:48px;cursor:pointer;border:0;border-radius:14px;font:550 17px/1.26 var(--face)}
+.cart19 .receipt19 .freight37>summary::-webkit-details-marker{display:none}
+.cart19 .receipt19 .freight37>summary:after{content:'+';font:500 24px/1 var(--face);width:auto;height:auto;background:none;border:0;transform:none}
+.cart19 .receipt19 .freight37[open]>summary:after{content:'−'}
+.freight37 .grid37{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.freight37 label{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;min-width:0;font:500 16px/1.25 var(--face)}
+.freight37 :is(input,select){min-height:46px;border-radius:12px;background:white;border:1px solid #aacfd0;color:#171c2d;font:450 16px var(--face);width:100%;min-width:0;padding:9px 12px}
+.freight37 input:disabled{opacity:.55}
+.freight37 :is(.address37,.type37,.cost37,.info37){grid-column:1/-1}
+.freight37 .address37{position:relative}
+.freight37 :is(.info37,small){display:block;font:435 15px/1.35 var(--face);color:#365359;overflow-wrap:anywhere}
+.freight37 .info37{margin-top:-6px}
+.freight37 .cost37{display:grid;gap:5px;font:480 17px/1.35 var(--face);overflow-wrap:anywhere}
+.freight37 .cost37 div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:5px 16px;border-top:1px solid #b2d8d6;padding-top:12px;margin-top:8px}
+.freight37 .cost37 b{font-weight:600}
+.freight37 .cost37 div b{font-size:20px}
+.freight37 #cartPlaces37{position:absolute;z-index:5;inset:calc(100% + 4px) 0 auto;overflow-y:auto;overscroll-behavior:contain;max-height:min(35dvh,265px);box-shadow:0 6px 30px #17233825;background:#fff;border-radius:15px;border:1px solid #d5dfdf}
+.freight37 #cartPlaces37 button{display:block;width:100%;text-align:left;overflow-wrap:anywhere;color:#181928;padding:12px 14px;background:white;font:550 16px/1.32 var(--face)}
+.freight37 #cartPlaces37 button:hover,.freight37 #cartPlaces37 [aria-selected=true]{background:#e2f6f7}
+.freight37 #cartPlaces37 small{margin-top:4px}
+@media(max-width:580px){.cart19 .freight37 .grid37{grid-template-columns:100%}.cart19 .freight37 label:has(input:disabled){display:none}.cart19 .receipt19 .freight37>summary{font-size:16px;padding:12px}}

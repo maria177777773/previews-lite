@@ -1,0 +1,45 @@
+#top #example.barKit20.block{box-sizing:border-box;padding:clamp(24px,3.2vw,52px)!important;margin-inline:0;color:#171c2d}
+#example .barSummary20{margin-inline:0}
+#example .barSummary20 p{line-height:1.45}
+#example .barSummary20 h2{line-height:1.12;text-wrap:balance}
+#example .presets37{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#example .presets37 button{display:flex;flex-direction:column;justify-content:space-between;align-items:start;gap:7px;min-height:84px;border-radius:16px;background:#fff;color:#161d30;padding:16px;text-align:left;border:2px solid transparent;font:550 clamp(17px,1.35vw,22px)/1.2 var(--face)}
+#example .presets37 button[aria-pressed=true]{border-color:#006c72;background:#006c72;color:#fff}
+#example .presets37 button:hover{border-color:#006c72}
+#example .presets37 small{font:450 16px/1.26 var(--face);color:inherit}
+#example .table31 button{min-height:44px}
+#example .barTotal20 .jump32{padding:10px 0;min-height:44px;white-space:normal;text-align:left}
+#example .barTotal20 .jump32 svg{flex-shrink:0}
+#example .barAdjust21 input{min-width:0}
+#example .barMore21{padding-inline:0}
+#example .barMore21 .textLink{white-space:normal;text-align:left}
+.opts36 .mock37{position:relative;display:block;container-type:inline-size}
+.opts36 .mock37 .label37{position:absolute;left:55%;top:63%;transform:translate(-50%,-50%) rotate(-16deg);color:white;white-space:nowrap;font:650 6cqw/1.12 var(--face);letter-spacing:.03em}
+.opts36 .mock37 img{object-position:center 55%}
+#results36 small{overflow-wrap:anywhere}
+#results36 button{color:#181928}
+#delivery .select36{z-index:7}
+#delivery #shipForm23 .select36 #results36[hidden]{display:none}
+#delivery #shipForm23 .select36 #results36{max-height:min(34dvh,300px)}
+#delivery #shipForm23 #hint23{overflow-wrap:anywhere}
+@media(max-width:850px){
+#example .presets37{gap:8px;grid-template-columns:1fr}
+#example .presets37 button{flex-direction:row;align-items:center;min-height:54px;padding:12px;gap:6px;flex-wrap:wrap}
+#example .presets37 small{font-size:15px}
+}
+@media(max-width:680px){
+#top #example.barKit20.block{padding:24px 16px!important}
+#top #example .barSummary20 h2{font-size:clamp(24px,7vw,34px)}
+#example .table31{font-size:16px;align-items:start;gap:12px}
+#example .table31>div{gap:8px;justify-content:space-between;width:100%}
+#example #reset31{padding-inline:0}
+#example .barBottom21{margin-inline:0}
+#example .barButtons20 button{white-space:normal;line-height:1.18}
+#example .barMore21 button{min-height:44px}
+#example .barAdjust21{flex-wrap:wrap}
+#example .barItems21 .barAdjust21 strong{font-size:16px}
+}
+@media(max-width:560px){#example .presets37 button{display:grid;grid-template-columns:100%;gap:3px}}
+
+.opts36 .mock37 .label37{background-color:#252327;padding:2px 6px;border-radius:3px}
+@media(min-width:1200px){#top .presets37 button{font-size:22px}#top .opts36 h3{font-size:28px}}

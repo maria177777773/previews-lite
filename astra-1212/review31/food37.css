@@ -1,0 +1,37 @@
+#bars37,#equipJump36,#menu37 h3 a:hover{color:var(--teal);text-underline-offset:4px;text-decoration:underline;text-decoration-thickness:1px}
+#equipJump36{display:inline-flex;align-items:center;min-height:50px;justify-content:center;text-align:center}
+.fankeytering .buttons15{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+#menu37 h3 a span{color:var(--teal);font-size:.84em;white-space:nowrap}
+#stations #back37{margin:24px auto 0;background:var(--gray);color:var(--ink);display:flex}
+#stations .tabs36{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#stations .tabs36 button{padding:9px 5px}
+#stations .tabs36 button:last-child{grid-column:auto}
+#stations #menu37 article img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
+#menu37 article h3{line-height:1.2}
+#stations #menu37 article p{hyphens:auto}
+#menu37 article,#calc36{scroll-margin:135px 0 32px}
+@media(max-width:1060px) and (min-width:881px),(max-width:680px){
+ #stations .tabs36{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
+@media(max-width:880px){
+ #calc36{order:1}
+ #stations #jump36{top:78px;border:2px solid white;margin-bottom:8px}
+}
+@media(max-width:490px){
+ #stations #menu37 article{display:grid;grid-template-columns:minmax(0,1fr);padding:12px;gap:10px}
+ #stations #menu37 article img{grid-row:auto;aspect-ratio:1.95}
+ #stations #menu37 article :is(h3,p,small){margin-inline:4px}
+ #stations #menu37 article button{margin-top:0}
+ #stations #menu37 article h3{font-size:21px}
+ .fankeytering .buttons15{gap:4px;justify-content:center}
+ #stations .tabs36 button{padding:8px 4px;gap:4px;min-height:58px}
+}
+body .fankeytering .buttons15 #start36{flex:0 0 auto;min-width:155px}
+@media(max-width:540px){
+ body .fankeytering .buttons15{display:grid;grid-template-columns:1fr;gap:4px}
+ body .fankeytering .buttons15 #start36{width:100%;font-size:16px}
+}
+body .fankeytering .heroPhoto img[data-cover]{object-position:center top!important}
+#bars37{white-space:nowrap}
+
+@media(min-width:1200px){#top #menu37 h3 a span,#menu37 h3 a span{font-size:22px}}
