@@ -29,42 +29,6 @@ if($('#coverPairs')){
  refreshSelection()
 }
 
-function initHalls(rows){
- const record={filters:null}
- const options=record.filters||{ev:'',guests:nGuests,zone:'',fee:'',place:'',kind:'',hours:5}
- const types=[...new Set(rows.map(r=>r[6]).filter(Boolean))].sort().map(t=>[t,t])
- const events=[['','Любое'],['svadba','Свадьба'],['den-rozhdeniya','День рождения'],['korporativ','Корпоратив'],['vypusknoj','Выпускной'],['konferenciya','Конференция'],['na-ulice','Праздник на улице']]
- const where=[['','Все районы'],['Москва','Москва'],['Центр Москвы','Центр Москвы'],['Подмосковье','Подмосковье'],...[...new Set(rows.map(r=>r[7]).filter(Boolean))].sort().map(t=>[t,t])]
- const field=(id,name,type,placeholder)=>'<label>'+name+'<input id="'+id+'" type="'+type+'" '+(type==='number'?'min="1" step="1"':'')+' placeholder="'+placeholder+'" value="'+safe(options[id])+'"></label>'
- const outlet=$('#venueOutput')
- outlet.innerHTML='<form id="hallFilters">'+select('ev','Событие',events,options.ev)+field('guests','Гостей','number','Сколько человек?')+select('zone','Где',where,options.zone)+field('fee','Бюджет на гостя, ₽','number','Без ограничений')+'<details class="moreFields"><summary>Тип зала, метро и длительность '+I('down')+'</summary><div>'+select('kind','Тип площадки',[['','Все типы'],...types],options.kind)+field('place','Название или метро','search','Например, Сокол')+field('hours','Часов аренды','number','5')+'</div></details><div class="hallSummary"><strong aria-live="polite"></strong><button class="reset" type="reset">Сбросить</button></div><p class="fine" id="hallHint"></p></form><div class="hallGrid"></div><div class="hallActions"></div>'
- const form=$('#hallFilters')
- let limit=6
- function draw(){
-  const o=Object.fromEntries([...form.querySelectorAll('input,select')].map(e=>[e.id,e.value]))
-  record.filters=o
-  const g=Number(o.guests),h=Number(o.hours)||5
-  const valid=!o.fee||g>0
-  const each=r=>r[10]==='chel'?r[9]:r[10]==='chas'?r[9]*h/g:r[10]==='8ch'&&h<=8?r[9]/g:Infinity
-  let list=rows.filter(r=>(!o.ev||r[3].split(' ').includes(o.ev))&&(!g||r[4]>=g)&&(!o.zone||r[5]===o.zone||r[7]===o.zone||o.zone==='Москва'&&r[5]==='Центр Москвы')&&(!o.kind||r[6]===o.kind)&&(!o.place||matches(o.place,r[1]+' '+r[8]))&&(!o.fee||valid&&r[9]>0&&each(r)<=+o.fee))
-  if(g)list.sort((a,b)=>a[4]-b[4])
-  $('.hallSummary strong').textContent=valid?word(list.length,'площадка','площадки','площадок'):'Укажите число гостей'
-  $('#hallHint').textContent=valid?(o.fee?'Для почасовой аренды считаем '+word(h,'час','часа','часов')+'. Скрыты варианты без указанной цены. Стоимость и дату подтвердит менеджер.':'Цена указана по тарифу площадки. Свободные даты уточнит менеджер.'):'Это нужно для расчёта бюджета на гостя.'
-  $('.hallGrid').innerHTML=list.slice(0,limit).map(r=>'<article>'+L(urls(r[12]),pic(r[2],r[1])+'<h3>'+safe(r[1])+'</h3>')+'<p>'+safe([r[8]||r[5],r[4]?'до '+r[4]+' гостей':''].filter(Boolean).join(' · '))+'</p><b>'+safe(r[11])+'</b>'+B('venueAsk','Уточнить дату','soft full')+'</article>').join('')
-  $$('.hallGrid button').forEach((b,i)=>b.onclick=()=>{
-    const r=list[i],t='Площадка «'+r[1]+'»'+(o.ev?' ('+events.find(x=>x[0]===o.ev)[1]+')':'')+'. '+(o.fee?'Бюджет на гостя до '+price(o.fee)+'. ':'')+'Нужна аренда на '+word(h,'час','часа','часов')+'.'
-    orderComment=t
-    if(g)nGuests=g
-    stack(()=>contactPanel(t))
-  })
-  $('.hallActions').innerHTML=list.length>limit?B('moreHalls','Показать ещё','soft full'):valid&&!list.length?'<p>Попробуйте другой район или увеличьте бюджет.</p>'+B('contact','Спросить у менеджера','btn ink full'):''
-  if($('.hallActions .soft'))$('.hallActions .soft').onclick=()=>{limit+=6;draw()}
- }
- form.oninput=()=>{limit=6;draw()};form.onsubmit=e=>e.preventDefault()
- form.onreset=e=>{e.preventDefault();form.querySelectorAll('input,select').forEach(f=>f.value=f.id==='hours'?5:'');limit=6;draw()}
- draw()
-
-}
 function kit(i){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i]
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
@@ -204,7 +168,7 @@ document.addEventListener('click',e=>{
   if(Object.keys(items).every(k=>db[k]&&Number.isSafeInteger(items[k])&&items[k]>0)){add(items);notify('Комплект добавлен · В корзине '+cartSum24())}
  }
 })
-if($('#venueOutput'))fetch(new URL('venues.json',document.baseURI)).then(r=>r.json()).then(initHalls).catch(()=>notify('Доступны примеры площадок. Для подбора напишите менеджеру.'))
+
 if($('.heroForEvent')){
  const k=$('[data-event]').dataset.event
  if(coverIds.includes(k))$('.heroForEvent img').src=eventArt(k)

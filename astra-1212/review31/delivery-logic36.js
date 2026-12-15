@@ -30,86 +30,6 @@ if($('#coverPairs')){
 }
 
 const ring33="290,481 301,485 313,487 355,491 364,490 392,472 406,461 446,426 474,394 477,389 479,377 471,338 478,309 481,231 478,184 475,169 405,103 382,84 337,78 320,72 298,62 289,61 266,65 255,69 228,89 215,95 194,99 178,108 169,116 163,126 159,140 162,158 155,197 146,213 143,221 142,266 144,278 157,318 173,340 179,357 193,386 240,456 246,462 290,481"
-function initHalls(rows){
- const list=arr=>[...new Set(arr.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru')).map(x=>[x,x])
- const events=[['','Любое'],['svadba','Свадьба'],['den-rozhdeniya','День рождения'],['korporativ','Корпоратив'],['vypusknoj','Выпускной'],['konferenciya','Конференция'],['na-ulice','На улице']]
- const where=[['','Везде'],['in','В пределах МКАД'],['out','За МКАД'],['Москва','Москва'],['Подмосковье','Подмосковье'],['Центр Москвы','Центр Москвы'],...list(rows.map(r=>r[7]))]
- const directions=['Север','Северо-восток','Восток','Юго-восток','Юг','Юго-запад','Запад','Северо-запад']
- const input=(key,title,tip,type='number')=>'<label>'+title+'<input type="'+type+'" '+(type==='number'?'min="1" step="1"':'')+' id="'+key+'" placeholder="'+tip+'"></label>'
- const params=new URLSearchParams(location.search)
- const zone=['in','out'].includes(params.get('zone'))?params.get('zone'):''
- $('#venueOutput').innerHTML='<form id="hallFilters">'+
- select('zone','Где',where,zone)+select('dir33','Направление',[['','Все направления'],...directions.map(d=>[d,d])],'')+
- select('km33','От МКАД по прямой',[['','Любое расстояние'],...[5,10,15,20,30,50,80,100].map(n=>[n,'До '+n+' км'])],'')+
- select('road33','Шоссе',[['','Все шоссе'],...list(rows.map(r=>r[16]))],'')+
- select('ev','Событие',events,'')+input('guests','Гостей','Сколько человек?')+select('kind','Тип площадки',[['','Все типы'],...list(rows.map(r=>r[6]))],'')+input('place','Название, адрес или метро','Например, Сокол','search')+
- '<details class="moreFields"><summary>Бюджет и длительность '+I('down')+'</summary><div>'+input('fee','Бюджет на гостя, ₽','Без ограничений')+input('hours','Часов аренды','5')+'</div></details>'+
- '<div class="hallSummary"><strong aria-live="polite"></strong><button class="soft added33" aria-pressed="false" type="button">Новые площадки · '+rows.filter(r=>r[13]).length+'</button><button type="reset" class="reset">Сбросить</button></div><p class="fine" id="hallHint"></p></form><div class="hallGrid"></div><div class="hallActions"></div>'
- const form=$('#hallFilters'),newOnly=form.querySelector('.added33')
- const keys=['zone','km33','dir33','road33','ev','guests','kind','fee','hours']
- for(const id of keys){
-  const el=form.querySelector('#'+id),v=params.get(id)
-  if(v&&(el.tagName==='SELECT'?[...el.options].some(o=>o.value===v):/^[1-9]\d{0,7}$/.test(v)))el.value=v
- }
- if(nGuests&&!$('#guests').value)$('#guests').value=nGuests
- let limit=6
- function toggle(on){newOnly.setAttribute('aria-pressed',String(on));limit=6}
- const added=()=>newOnly.getAttribute('aria-pressed')==='true'
- toggle(params.get('new')==='1')
- newOnly.onclick=()=>{toggle(!added());draw()}
- function hall33(r){
-  const [x,y,dir,km]=r[14],loc=km===null?r[5]:dir+' · '+(km?('≈ '+km+' км от МКАД'):'в пределах МКАД')
-  const road=r[16]&&!r[15].toLowerCase().includes(r[16].split(' ')[0].toLowerCase())?' · '+r[16]:''
-  const address='<p>'+safe(r[15]+road)+'</p>'
-  if(!r[13])return L(urls(r[12]),pic(r[2],r[1])+'<h3>'+safe(r[1])+'</h3>')+address+'<div class="caps33"><span>'+safe(loc)+'</span>'+(r[4]?'<span>До '+r[4]+' гостей</span>':'')+'</div>'
-  const dx=x-320,dy=y-267,dist=Math.hypot(dx,dy)||1
-  const mx=km?129+dx*82/dist:129,my=km?82+dy*49/dist:85
-  const pin='<path d="M'+mx+' '+my+'c-3-4-10-10-10-17a10 10 0 1 1 20 0c0 7-7 13-10 17" fill="#ed2e53" stroke="#fff" stroke-width="1.5"/><circle cx="'+mx+'" cy="'+(my-17)+'" r="3.5" fill="#fff"/>'
-  const drawing=km?'<rect width="258" height="152" fill="#e1f4f4"/><g stroke="#badddb" stroke-width=".8" stroke-dasharray="3 3"><circle cx="129" cy="82" r="56"/><circle cx="129" cy="82" r="83"/><circle cx="129" cy="82" r="110"/></g><g transform="translate(129 82) scale(.16) translate(-320 -267)"><polygon points="'+ring33+'" fill="#fff" stroke="#008479" stroke-width="9"/></g><path d="M129 82 L'+mx+' '+my+'" stroke="#0c776c" stroke-dasharray="3 2" stroke-width="1.5"/><text x="129" y="85" font-size="11" font-weight="650" fill="#192739" text-anchor="middle" stroke="white" stroke-width="3" paint-order="stroke">Москва</text>':'<g transform="translate(129 85) translate('+(-x)+' '+(-y)+')"><image href="media/v23/moskva.svg" x="0" y="-340" width="640" height="1216"/><polygon points="'+ring33+'" fill="#d2f3ef" fill-opacity=".26" stroke="#009184" stroke-width="1.7"/></g>'
-  const map='<div class="city33" aria-hidden="true"><svg viewBox="0 0 258 152">'+(km===null?'<text x="129" y="106" fill="#085950" font-size="12" font-weight="600" text-anchor="middle">Найти по адресу ↗</text>':drawing)+pin+'</svg><span>'+safe(r[6])+'</span></div>'
-  const path='https://yandex.ru/maps/?text='+encodeURIComponent(r[5]+' '+r[15])
-  return '<a href="'+safe(path)+'" target="_blank" rel="noopener noreferrer">'+map+'<h3>'+safe(r[1])+' ↗</h3></a>'+address+'<div class="caps33"><span>'+safe(loc)+'</span>'+Object.entries(r[13]).filter(([,n])=>n).map(([k,n])=>'<span>'+k+' до '+n+'</span>').join('')+'</div>'
- }
- function draw(){
-  const o=Object.fromEntries([...form.querySelectorAll('input,select')].map(e=>[e.id,e.value]))
-  const url=new URL(location.href)
-  for(const id of keys)if(o[id])url.searchParams.set(id,o[id]);else url.searchParams.delete(id)
-  if(added())url.searchParams.set('new','1');else url.searchParams.delete('new')
-  if(url.href!==location.href)history.replaceState(history.state,'',url.href)
-  const g=Number(o.guests),h=Number(o.hours)||5
-  const valid=(!o.fee||g>0)&&form.checkValidity()
-  const each=r=>r[10]==='chel'?r[9]:r[10]==='chas'?r[9]*h/g:r[10]==='8ch'&&h<=8?r[9]/g:Infinity
-  const cap=r=>!r[13]||!o.ev||o.ev==='na-ulice'?r[4]:o.ev==='konferenciya'?r[13]['Конференция']:o.ev==='korporativ'?Math.max(r[13]['Банкет'],r[13]['Фуршет']):r[13]['Банкет']
-  const result=rows.filter(r=>{
-    const [, ,dir,km]=r[14]
-    return valid&&(!added()||r[13])&&(!o.ev||r[3].split(' ').includes(o.ev))&&(!g||cap(r)>=g)&&
-     (!o.zone||o.zone==='out'&&km>0||o.zone==='in'&&km===0||r[5]===o.zone||r[7]===o.zone||o.zone==='Москва'&&r[5]==='Центр Москвы')&&
-     (!o.dir33||dir===o.dir33)&&(!o.road33||r[16]===o.road33)&&(!o.km33||km>0&&km<=+o.km33)&&
-     (!o.kind||r[6]===o.kind)&&(!o.place||matches(o.place,[r[1],r[8],r[15],r[16]].join(' ')))&&(!o.fee||r[9]>0&&each(r)<=+o.fee)
-  })
-  if(g)result.sort((a,b)=>cap(a)-cap(b))
-  else if(o.zone==='out')result.sort((a,b)=>a[14][3]-b[14][3])
-  $('.hallSummary strong').textContent=valid?word(result.length,'площадка','площадки','площадок').replace(/^(\d)(\d{3}) /,'$1 $2 '):'Уточните число гостей и бюджет'
-  $('#hallHint').textContent=o.fee?'При выборе бюджета видны только площадки с ценой. Почасовую аренду считаем за '+word(h,'час','часа','часов')+'.':'Направление от центра Москвы. Расстояние от МКАД по прямой, ориентировочно. При выборе зоны или направления показываем только площадки с координатами.'
-  $('.hallGrid').innerHTML=result.slice(0,limit).map(r=>'<article>'+hall33(r)+'<b>'+safe(r[11])+'</b>'+B('venueAsk','Уточнить дату','soft full')+'</article>').join('')
-  $$('.hallGrid button').forEach((b,i)=>b.onclick=()=>{
-    const r=result[i],t='Площадка «'+r[1]+'», '+r[15]+(o.ev?' ('+events.find(x=>x[0]===o.ev)[1]+')':'')+'. '+(o.fee?'Бюджет на гостя до '+price(o.fee)+'. ':'')+(o.hours?'Нужна аренда на '+word(h,'час','часа','часов')+'.':'Прошу уточнить стоимость и свободные даты.')
-    orderComment=t
-    if(g)nGuests=g
-    stack(()=>contactPanel(t))
-  })
-  $('.hallActions').innerHTML=result.length>limit?B('moreHalls','Показать ещё','soft full'):valid&&!result.length?'<p>Измените фильтры или обратитесь за подбором.</p>'+B('contact','Спросить у менеджера','btn ink full'):''
-  if($('.hallActions .soft'))$('.hallActions .soft').onclick=()=>{limit+=12;draw()}
- }
- form.oninput=e=>{
-  if(e.target.id==='km33'&&e.target.value)$('#zone').value='out'
-  if(e.target.id==='zone'&&e.target.value!=='out')$('#km33').value=''
-  limit=6;draw()
- }
- form.onsubmit=e=>e.preventDefault()
- form.onreset=e=>{e.preventDefault();toggle(false);form.querySelectorAll('input,select').forEach(f=>f.value='');draw()}
- draw()
-}
 function kit(i){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i]
  const note=[event,t,pl,[77,87,100,159,164].includes(i)?'На фото похожие модели':''].filter(Boolean).join(' · ')
@@ -249,7 +169,7 @@ document.addEventListener('click',e=>{
   if(Object.keys(items).every(k=>db[k]&&Number.isSafeInteger(items[k])&&items[k]>0)){add(items);notify('Комплект добавлен · В корзине '+cartSum24())}
  }
 })
-if($('#venueOutput'))fetch(new URL('venues.json?v=33',document.baseURI)).then(r=>r.json()).then(initHalls).catch(()=>notify('Доступны примеры площадок. Для подбора напишите менеджеру.'))
+
 if($('.heroForEvent')){
  const k=$('[data-event]').dataset.event
  if(coverIds.includes(k))$('.heroForEvent img').src=eventArt(k)
