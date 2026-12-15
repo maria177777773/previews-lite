@@ -440,7 +440,7 @@ function calendarView(filter=false){
  return '<div class="dateTabs"><button type="button" class="selected" aria-pressed="true">'+I('cal')+'Календарь</button><button type="button" aria-pressed="false">'+I('layers')+'По событию</button></div><div class="yearGrid">'+monthCells+'</div><div hidden class="noDate">'+rest.map(([k,t],i)=>L(occHref(k),pic(packs.find(v=>v[8]===k)[5],'')+'<b>'+safe(t)+'</b>'+I('next'),'',filter?'occasion:'+k:'')).join('')+'</div>'
 }
 
-const companyContacts=()=>'<div class="footDirect"><a href="tel:+79911501001">+7 (991) 150-10-01</a><a href="mailto:info@catalystrussia.ru">info@catalystrussia.ru</a></div>'
+const companyContacts=()=>'<div class="footDirect"><a href="tel:+79911501001">+7 (991) 150-10-01</a><a href="mailto:zakaz@prokat-stolitsa.ru">zakaz@prokat-stolitsa.ru</a></div>'
 function orderChannel(key,title,url){
  return '<a class="channel '+key+'" target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+messengerIcon(key)+title+I('out')+'</a>'
 }
