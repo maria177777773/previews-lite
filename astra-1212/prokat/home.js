@@ -113,7 +113,7 @@ function reasonsBar(){
 }
 function renderPacks(slug,guests='',scroll=false){
  mode=slug;nGuests=guests
- $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы: оборудование на весь праздник одним заказом'
+ $('#setsTitle').textContent=genitive[slug]?'Готовые наборы для '+genitive[slug]:'Готовые наборы'
  reasonsBar()
  let ids=slug==='pick'?starter.slice():packs.map((p,i)=>i).filter(i=>slug==='any'||packs[i][8]===slug||occasion22.get(i)===slug).sort((a,b)=>packs[a][6]-packs[b][6])
  const hints=[]
@@ -299,10 +299,16 @@ window.addEventListener('resize',updateArrows)
 window.addEventListener('scroll',()=>$('header').classList.toggle('raised',scrollY>0),{passive:true})
 $$('.rail').forEach(r=>r.addEventListener('scroll',updateArrows,{passive:true}))
 if($('#kits')){
+ if(packs[187]?.[8]==='personal')packs[187][5]='media/home41/dj36-4.webp'
  $('.expand').setAttribute('aria-expanded','false')
  {
    const strip=$('.holidayList'),next=document.createElement('template')
    next.innerHTML=holidayList()
+   for (const chosen of strip.querySelectorAll('img[data-pick41]')) {
+    const href=chosen.closest('a').getAttribute('href')
+    const card=Array.from(next.content.querySelectorAll('a')).find(a=>a.getAttribute('href')===href)
+    if(card)card.querySelector('img')?.replaceWith(chosen.cloneNode(false))
+   }
    const attrs=new Map(Array.from(strip.querySelectorAll('img[srcset]'),im=>[im.getAttribute('src'),im]))
    for(const im of next.content.querySelectorAll('img')){
     const prior=attrs.get(im.getAttribute('src'))
