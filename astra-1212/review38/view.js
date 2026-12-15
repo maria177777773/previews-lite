@@ -358,7 +358,7 @@ function coupon20(){
 function orderBox(k='',hint=''){
  const staff=k&&db[k][2]===15||/команд/.test(hint)
  const pickup=/подобрать|подбор|собрать свой/i.test(hint)
- const heading=/меню/.test(hint)?'Подберём меню':staff?'Подберём команду':/оформлен/.test(hint)?'Обсудим оформление?':/КП/.test(hint)?'Рассчитаем по вашему ТЗ':pickup?'Заказать подбор':'Обсудим ваш заказ?'
+ const heading=/меню/.test(hint)?'Подберём меню':staff?'Подберём команду':/оформлен/.test(hint)?'Обсудим оформление?':/КП/.test(hint)?'Рассчитаем по вашему ТЗ':pickup?(/площадку/.test(hint)?'Подберём площадку':'Подберём оборудование'):'Обсудим ваш заказ?'
  const intro=/меню/.test(hint)?'Выберите угощения или расскажите, сколько будет гостей. Рассчитаем стоимость с выездом и обслуживанием.':staff?'Расскажите о программе и времени работы. Подберём специалистов для вашей площадки.':/КП/.test(hint)?'Пришлите менеджеру техническое задание. Укажем аренду, печать, монтаж и доставку отдельными строками.':/оформлен/.test(hint)?'Обсудим макет и рассчитаем аренду, печать и доставку.':/площадку/.test(hint)?'Подберём площадку по району, числу гостей и бюджету.':pickup?'Расскажите о событии. Учтём число гостей, площадку и бюджет.':'Поможем с выбором и рассчитаем стоимость заказа с доставкой.'
  return '<section id="order" class="block lead19 lead20 lead22" aria-labelledby="orderTitle19" data-variant="1"><form class="quickForm">'+
  '<div class="connect19"><h2 id="orderTitle19">'+heading+'</h2><p>'+intro+'</p>'+channels19()+agree19()+'</div>'+
@@ -534,7 +534,7 @@ function finderHTML(){
   const own=hint?'<input type="text" data-number21="'+name+'" aria-label="'+safe(name==='gosti'?'Сколько гостей ожидаете':'Бюджет до, ₽')+'" inputmode="numeric" maxlength="13" placeholder="'+safe(hint)+'" autocomplete="off" hidden>':''
   return '<div class="choose21"><label id="'+labelId+'" for="select21-'+name+'">'+label+'</label><span>'+choose.replace('<select','<select id="select21-'+name+'"')+own+'</span></div>'
  }
- return '<section class="finder"><div class="finderHeading"><h1 id="bundleTitle">Готовые наборы</h1>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div><form id="packFinder" aria-label="Подбор готовых наборов"><div class="findHead20"><b>'+I('tune')+'Подбор по параметрам</b><button type="reset">'+I('x')+'Сбросить</button></div>'+finderGroups.map(field).join('')+'</form><div class="findCount"><div class="resultInfo23"><b role="status" id="matches"></b><span id="eventPath"></span></div><div class="sortPacks23" role="group" aria-label="Сортировка наборов по цене"><button type="button" data-sort23="asc" aria-pressed="true" aria-controls="setResults">Сначала дешевле</button><button type="button" data-sort23="desc" aria-pressed="false" aria-controls="setResults">Сначала дороже</button></div></div><div class="fullKits" id="setResults">'+firstSets.map(finderCard20).join('')+'</div><div class="finderMore"><button class="btn" type="button" id="further">Показать ещё '+I('down')+'</button></div></section>'
+ return '<section class="finder"><div class="finderHeading"><h1 id="bundleTitle">Готовые наборы</h1>'+B('toOrder','Подобрать набор '+I('arrow'),'btn red')+'</div><form id="packFinder" aria-label="Подбор готовых наборов"><div class="findHead20"><b>'+I('tune')+'Подбор по параметрам</b><button type="reset">'+I('x')+'Сбросить</button></div>'+finderGroups.map(field).join('')+'</form><div class="findCount"><div class="resultInfo23"><b role="status" id="matches"></b><span id="eventPath"></span></div><div class="sortPacks23" role="group" aria-label="Сортировка наборов по цене"><button type="button" data-sort23="asc" aria-pressed="true" aria-controls="setResults">Сначала дешевле</button><button type="button" data-sort23="desc" aria-pressed="false" aria-controls="setResults">Сначала дороже</button></div></div><div class="fullKits" id="setResults">'+firstSets.map(finderCard20).join('')+'</div><div class="finderMore"><button class="btn" type="button" id="further">Показать ещё '+I('down')+'</button></div></section>'
 }
 
 function relatedCard22(i,key){
@@ -549,7 +549,7 @@ function batch22(ids,key='',lead=3,rail=false){
  return '<div class="batch22" data-next="'+next.join(',')+'" data-key="'+safe(key)+'">'+more+L('gotovye-nabory/',(ids.length===packs.length?'Показать все '+packCount20(packs.length):'Перейти в каталог наборов')+' '+I('arrow'),'textLink packLink23')+'</div>'
 }
 function related22(ids,key=''){
- return '<div class="relatedKits list22">'+ids.slice(0,3).map(i=>relatedCard22(i,key)).join('')+'</div>'+batch22(ids,key)
+ return '<div class="relatedKits list22">'+ids.slice(0,6).map(i=>relatedCard22(i,key)).join('')+'</div>'+batch22(ids,key,6)
 }
 const start22=[...new Set([...starter,...eventPaths('personal'),...setChoices])]
 

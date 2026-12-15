@@ -240,11 +240,11 @@ function renderPacks(slug,guests='',scroll=false){
   else{ids=[];hints.push('Готового набора такой вместимости нет')}
  }
  $('#sets .batch22')?.remove()
- $('#kits').classList.remove('grid22')
+ $('#kits').classList.add('grid22')
  const options=slug==='pick'&&!guests?start22:ids
- const shown=Math.min(6,ids.length)
- $('#kits').innerHTML=ids.length?ids.slice(0,shown).map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.'+B('toOrder','Заказать подбор','btn ink')+'</div>'
- $('#kits').insertAdjacentHTML('afterend',batch22(options,'',shown,ids.length>3))
+ const shown=Math.min(innerWidth>1000?6:innerWidth>680?4:2,ids.length)
+ $('#kits').innerHTML=ids.length?ids.slice(0,shown).map(card).join(''):'<div class="empty">Соберём комплект под ваше число гостей.</div>'
+ $('#kits').insertAdjacentHTML('afterend',batch22(options,'',shown))
  $('#pickInfo').hidden=!hints.length
  if(hints.length)$('#pickInfo').innerHTML=(genitive[slug]?L(occHref(slug),'Открыть страницу события '+I('out'),'eventMore'):'')+safe(hints.filter(Boolean).join(' · '))+' '+B('reason:pick','Сбросить выбор','reset')
  $('#kits').scrollLeft=0;updateArrows()

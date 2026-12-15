@@ -1,0 +1,20 @@
+/* Подбор в контексте открытой подборки */
+.pick43{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:30px;background:#d9f6f5;padding:28px clamp(22px,3vw,48px);border-radius:24px;color:#19192b}
+.pick43 strong{display:block;font:650 clamp(23px,2.1vw,34px)/1.13 var(--face);letter-spacing:-.03em}
+.pick43 p{font:400 clamp(16px,1.23vw,20px)/1.45 var(--body);margin:8px 0 0;color:#32454c}
+.pick43 .btn[data-pick43]{flex:none;min-height:56px;padding:14px 26px;font:550 18px/1.2 var(--face);color:white;background:#e92951;border-radius:16px;display:inline-flex;gap:14px;align-items:center;justify-content:center;text-decoration:none}
+.pick43 .btn[data-pick43]:hover{background:#c91d44}
+.pick43 .btn[data-pick43] svg{flex:none;width:22px;height:22px}
+.shelf28 .pick43{background:white;margin-top:24px}
+#packs15 .more43{min-height:52px;padding:12px 24px;font:550 18px/1.2 var(--face);background:#e2f6f6;color:#006c67}
+#packs15 .more43:hover{background:#c9eeeb}
+#packs15 .browseAll22{align-items:center;gap:12px 30px}
+#packs15 .kit[hidden],#packs15 .more43[hidden],#sets .arrows[hidden]{display:none!important}
+#kits.grid22 .empty{grid-column:1/-1}
+.pick43+section{margin-top:var(--space,72px)}
+@media(max-width:800px){
+ .pick43{align-items:stretch;flex-direction:column;gap:18px;border-radius:20px;padding:22px}
+ .pick43 .btn[data-pick43]{min-height:52px;padding:12px;font-size:17px}
+ .shelf28 .pick43{padding:18px}
+ #packs15 .more43{width:100%}
+}

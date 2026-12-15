@@ -225,7 +225,8 @@ if($('#packFinder')){
   direction23=button.dataset.sort23
   refreshFinder()
  })
- function drawPage(limit=9){
+ const pageSize43=()=>innerWidth>900?6:innerWidth>730?4:2
+ function drawPage(limit=pageSize43()){
   const next=filtered.slice(end,end+limit)
   grid.insertAdjacentHTML('beforeend',next.map(finderCard20).join(''))
   end+=next.length
@@ -261,7 +262,7 @@ if($('#packFinder')){
   })
   if(direction23==='desc')filtered.sort((a,b)=>packs[b][6]-packs[a][6]||a-b)
   $('#matches').textContent=packCount20(filtered.length)
-  grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button>'+B('toOrder','Заказать подбор '+I('arrow'),'btn red')+'</div></div>'
+  grid.innerHTML=filtered.length?'':'<div class="finderEmpty"><h2>Подходящих наборов пока нет</h2><p>Измените параметры или закажите индивидуальный подбор.</p><div><button type="reset" form="packFinder" class="btn ink">Сбросить фильтры</button></div></div>'
   end=0;drawPage();showAllControl()
  }
  form.onchange=e=>{
@@ -293,13 +294,13 @@ if($('#packFinder')){
  more.after(all)
  function showAllControl(){
   all.hidden=end>=filtered.length
-  more.hidden=filtered.length-end<=9
+  more.hidden=filtered.length-end<=pageSize43()
   all.textContent=(filtered.length%10===1&&filtered.length%100!==11?'Показать ':'Показать все ')+packCount20(filtered.length)
  }
  all.onclick=()=>{drawPage(filtered.length);showAllControl()}
  more.onclick=()=>{drawPage();showAllControl()}
  if(finderGroups.some(([key])=>selectField(key).value)||urlParams.has('sort'))refreshFinder()
- else{filtered=setChoices;end=firstSets.length;$('#matches').textContent=packCount20(filtered.length);showAllControl();more.innerHTML='Показать ещё '+I('down')}
+ else{filtered=setChoices;end=Math.min(pageSize43(),firstSets.length);Array.from(grid.children).slice(end).forEach(el=>el.remove());$('#matches').textContent=packCount20(filtered.length);showAllControl();more.innerHTML='Показать ещё '+I('down')}
 }
 
 ;(()=>{
