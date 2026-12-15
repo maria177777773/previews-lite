@@ -1,0 +1,160 @@
+/* Ссылки на помощь одинаковы для кнопки и для переходов. */
+body .helpLinks.quick.quickLinks {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:stretch;
+  padding-block:38px 42px; gap:18px;
+}
+body .helpLinks.quick.quickLinks > :is(button,a) {
+  display:flex; align-items:center; justify-content:space-between;
+  box-sizing:border-box; width:100%; min-width:0!important; min-height:72px!important;
+  height:auto; padding:12px clamp(16px,1.7vw,26px); margin:0; border:0;
+  line-height:1.24; font-size:clamp(17px,1.4vw,20px); text-align:left;
+}
+body footer.blueFoot .footgroup div {gap:0;grid-auto-rows:max-content;align-content:start}
+body footer.blueFoot .footgroup div > :is(a,button) {
+  display:flex; align-items:center; margin:0; padding-block:3px;
+  min-height:44px!important; line-height:1.25;
+}
+body footer.blueFoot .footgroup h3 {margin-bottom:10px}
+body footer.blueFoot .footDirect {gap:0}
+body footer.blueFoot .footgrid {padding-block:36px 26px}
+body footer.blueFoot .bottom {margin-top:0;padding-block:12px 20px}
+@media(max-width:800px){
+  body .helpLinks.quick.quickLinks{grid-template-columns:1fr;gap:10px;padding-block:26px}
+  body .helpLinks.quick.quickLinks > :is(button,a){min-height:56px!important;padding-inline:20px}
+  body footer.blueFoot .footgrid{padding-block:18px}
+}
+body #holidayStrip a.holiday > span svg {transform:rotate(-45deg)!important;flex-shrink:0}
+body #holidays .holiday > span {align-items:center}
+/* Подборки из карточек реальных событий */
+body .otherIdeas nav[aria-label="Наборы по праздникам"]{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px;
+  margin-top:28px;grid-auto-rows:1fr
+}
+body .otherIdeas nav .occasion42{
+  display:grid;grid-template-columns:52px 1fr 22px;gap:15px;align-items:center;
+  text-align:left;line-height:1.23;font-size:clamp(16px,1.3vw,19px);font-weight:550;
+  padding:10px 20px 10px 10px;border:none;border-radius:20px;
+  background:#f4f6fa;color:var(--ink);transition:background .16s ease,color .16s ease;
+}
+body .otherIdeas nav .occasion42 img{width:52px;height:52px;border-radius:14px;object-fit:cover}
+body .otherIdeas nav .occasion42 svg{color:var(--teal);height:22px;width:22px}
+body .otherIdeas nav .occasion42:is(:hover,:focus-visible){background:var(--ice);color:var(--teal)}
+@media(max-width:1130px){
+  body .otherIdeas nav[aria-label="Наборы по праздникам"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+  body .otherIdeas nav[aria-label="Наборы по праздникам"]{grid-template-columns:1fr;gap:9px;grid-auto-rows:auto}
+  body .otherIdeas nav .occasion42{gap:12px;grid-template-columns:46px 1fr 18px;padding:8px 14px 8px 8px;border-radius:17px}
+  body .otherIdeas nav .occasion42 img{width:46px;height:46px;border-radius:12px}
+}
+body #calendar15 .dateTabs{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;
+  padding:5px;border-radius:18px;width:min(100%,414px);margin-top:20px;background:#f2f4f8;
+}
+body #calendar15 .dateTabs button{
+  display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px!important;
+  border-radius:14px;font-size:clamp(14px,1.25vw,17px);padding:6px;min-width:0!important
+}
+body #calendar15 .dateTabs button[aria-pressed=true]{color:white;background:var(--ink)}
+body #calendar15 .dateTabs button[aria-pressed=false]:hover{background:white}
+body #calendar15 .dateTabs button svg{flex:none}
+body #calendar15{scroll-margin-top:110px}
+@media(max-width:360px){body #calendar15 .dateTabs button svg{display:none}}
+
+/* Обложки внутренних разделов с фотографией. */
+@media (min-width:901px) {
+  html body main.wrap > :is(.chairHero,.hero15,.story36:has(figure)) {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:0;
+    align-items:stretch;
+  }
+  html body main.wrap > :is(.chairHero,.hero15,.story36:has(figure)) > :first-child {
+    min-width:0;
+    align-self:center;
+    padding:clamp(22px,2.4vw,36px) clamp(26px,3.2vw,50px);
+  }
+  html body main.wrap > :is(.chairHero,.hero15,.story36) > :is(.chairArt,.heroPhoto,figure) {
+    align-self:stretch;
+    width:100%;
+    height:auto;
+    min-height:clamp(405px,36vw,526px);
+    aspect-ratio:auto;
+  }
+  html body main.wrap > :is(.hero15,.chairHero) h1 {
+    font-size:clamp(30px,3.2vw,48px);
+    line-height:1.07;
+  }
+  html body main.wrap > .chairHero p { max-width:none; margin:18px 0 0; font-size:clamp(17px,1.36vw,20px); }
+  html body main.wrap > .chairHero p + b { display:block; margin-top:14px; }
+}
+@media (max-width:900px) {
+  html body main.wrap > :is(.hero15,.chairHero,.story36:has(figure)) {
+    display:flex;
+    flex-direction:column;
+    gap:0;
+  }
+  html body main.wrap > .chairHero { border-radius:20px; }
+  html body main.wrap > :is(.hero15,.chairHero,.story36:has(figure)) > :first-child {
+    width:100%;
+    padding:clamp(20px,5vw,36px);
+  }
+  html body main.wrap > :is(.hero15,.chairHero) > :is(.heroPhoto,.chairArt) {
+    width:100%;
+    height:clamp(210px,63vw,370px);
+    aspect-ratio:auto;
+    min-height:0;
+  }
+  html body main.wrap > .chairHero h1 { font-size:clamp(28px,6vw,36px); }
+  html body main.wrap > .chairHero p { max-width:none; }
+  html body main.wrap > .chairHero .chairArt img { border-radius:0 0 20px 20px; }
+}
+html body main.wrap > :is(.hero15,.chairHero,.story36:has(figure)) h1 {
+  overflow-wrap:anywhere;
+  text-wrap:balance;
+}
+html body main.wrap > :is(.hero15,.chairHero) .buttons15 {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-auto-rows:1fr;
+  align-items:stretch;
+  width:100%;
+  max-width:510px;
+  margin-top:clamp(20px,2vw,32px);
+  gap:clamp(12px,1.4vw,22px);
+}
+html body main.wrap > :is(.hero15,.chairHero) .buttons15 > .btn {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  min-height:56px!important;
+  height:auto;
+  width:100%;
+  min-width:0;
+  padding:8px 10px;
+  margin:0;
+  gap:8px;
+  font-size:clamp(16px,1.3vw,18px);
+  line-height:1.2;
+  white-space:normal;
+}
+@media (max-width:480px) {
+  html body main.wrap > :is(.hero15,.chairHero) .buttons15 {
+    grid-template-columns:minmax(0,1fr);
+    gap:10px;
+  }
+  html body main.wrap > :is(.hero15,.chairHero) .buttons15 > .btn { min-height:52px!important; }
+}
+html body main.wrap > .story36:has(figure) .intro36 h1 {
+  margin-bottom:16px;
+  font-size:clamp(28px,3.2vw,48px);
+  line-height:1.07;
+}
+html body main.wrap > .story36:has(figure) .intro36 .btn {
+  margin-top:clamp(20px,2vw,32px);
+  width:min(100%,244px);
+}
+@media (max-width:480px) {
+  html body main.wrap > .story36:has(figure) .intro36 .btn { width:100%; }
+}

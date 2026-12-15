@@ -172,7 +172,7 @@ document.addEventListener('submit',e=>{
  if(!e.target.matches('.quickForm'))return
  e.preventDefault();e.stopImmediatePropagation()
  const f=e.target
- if(f.reportValidity())window.offer36({items:chair?{[$('.seatDetail').dataset.key]:Number($('#units').value)}:{},note:chair?'Расчёт стоимости аренды':'Подбор оборудования и доставка'})
+ if(f.reportValidity())window.offer36({items:chair?{[$('.seatDetail').dataset.key]:Number($('#units').value)}:{},note:chair?'Скидка 5% при заказе через форму':'Подбор оборудования и доставка'})
  const m=$('#manager36')
  if(m)for(const k of ['client','phone','consent']){if(k==='consent')m.elements[k].checked=f.elements[k].checked;else m.elements[k].value=f.elements[k].value}
 },true)

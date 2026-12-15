@@ -262,7 +262,7 @@ const qa=()=>faq.map(([q,a])=>'<details name="question"><summary>'+q+I('add')+'<
 const links=()=>[
  ['Каталог проката',L('katalog/','Все категории'),...[0,1,8,9,4,5,2,13].map(i=>L(catURL(i),categories[i],'','cat:'+i)),L('katalog/pufy/','Пуфы')],
  ['Мероприятия',L('gotovye-nabory/','Готовые наборы'),L('#holidays','Самое актуальное'),L('prazdniki/','Все поводы'),L('svadba/','Свадьба'),L('korporativ/','Корпоратив'),L('ploshchadki/','Подбор площадки'),L('brending/','Брендинг'),L('personal/','Персонал')],
- ['Клиентам',L('usloviya/','Условия проката'),L('../prokat/o-kompanii/','О компании'),B('how','Как заказать'),L('usloviya/#delivery','Доставка и оплата'),B('toOrder','Скидка 10% за набор'),B('tender22','Запросить КП для тендера','tenderLink22'),L(catURL(3),'Кейтеринг и посуда'),L('fankeytering/','Выездной кейтеринг'),L('katalog/barnye-stoyki/','Барные стойки'),B('toOrder','Оставить заявку')]
+ ['Клиентам',L('usloviya/','Условия проката'),L('../prokat/o-kompanii/','О компании'),B('how','Как заказать'),L('usloviya/#delivery','Доставка и оплата'),B('toOrder','Скидка 5%'),B('tender22','Запросить КП для тендера','tenderLink22'),L(catURL(3),'Кейтеринг и посуда'),L('fankeytering/','Выездной кейтеринг'),L('katalog/barnye-stoyki/','Барные стойки'),B('toOrder','Оставить заявку')]
 ].map(([title,...a])=>'<section class="footgroup"><h3>'+title+'</h3><div>'+a.join('')+'</div></section>').join('')
 const chatlinks=messageLinks
 const header=()=>`<header><div class="wrap nav">
@@ -353,7 +353,7 @@ function channels19(){
  return '<div class="orderButtons">'+orderChannel('telegram','Telegram',contact.tg)+orderChannel('max','Max',contact.max)+'</div>'
 }
 function coupon20(){
- return '<div class="voucher20"><strong>−10%</strong><span>Скидка за набор<small>Укажите набор в заявке</small></span></div>'
+ return '<div class="voucher20" title="Скидка 5% при заказе через форму"><strong>−5%</strong><span>Скидка на заказ<small>Оставьте заявку через форму</small></span></div>'
 }
 function orderBox(k='',hint=''){
  const staff=k&&db[k][2]===15||/команд/.test(hint)
@@ -364,7 +364,7 @@ function orderBox(k='',hint=''){
  '<div class="connect19"><h2 id="orderTitle19">'+heading+'</h2><p>'+intro+'</p>'+channels19()+agree19()+'</div>'+
  '<div class="apply19">'+coupon20()+fields19()+
  '<p id="quoteText" '+(k?'':'hidden')+'>'+(k?safe(db[k][0])+' · '+rateText24(k):'')+'</p>'+
- '<button class="btn red" type="submit">'+(heading==='Заказать подбор'?'Заказать подбор':'Оставить заявку')+' '+I('arrow')+'</button></div></form></section>'
+ '<button class="btn red" type="submit" title="Скидка 5% при заказе через форму">Получить скидку 5% '+I('arrow')+'</button></div></form></section>'
 }
 function help20(){
  return '<aside class="guide20" aria-label="Помощник по прокату"><button class="open20" type="button" aria-expanded="false" aria-controls="helpPanel20" aria-label="Помощник по прокату">'+I('chat')+'<span>Задать вопрос</span><i></i></button><section id="helpPanel20" hidden><div class="helpHead20"><div><b>Помощник по прокату</b><small>Онлайн · автоматические ответы</small></div><button type="button" class="close20" aria-label="Закрыть помощника">'+I('x')+'</button></div><div class="chat20" role="log" aria-live="polite"></div><div class="tips20"></div><form><input type="text" aria-label="Вопрос помощнику" maxlength="300" autocomplete="off" placeholder="Например, нужен шатёр"><button type="submit" aria-label="Отправить вопрос">'+I('arrow')+'</button></form></section></aside>'
@@ -382,7 +382,7 @@ function treat20(){
 }
 
 function quickForm(){
- return '<form class="quickForm brief19" autocomplete="on">'+fields19()+'<button class="btn ink full" type="submit">Оставить заявку '+I('arrow')+'</button>'+channels19()+agree19()+'</form>'
+ return '<form class="quickForm brief19" autocomplete="on">'+fields19()+'<button class="btn ink full" type="submit" title="Скидка 5% при заказе через форму">Получить скидку 5% '+I('arrow')+'</button>'+channels19()+agree19()+'</form>'
 }
 
 function personStrip(items=['per-01','per-05','per-fo']){return '<span data-team22="'+safe(items[0])+'" hidden></span>'}
@@ -413,7 +413,7 @@ function eventPaths(slug){
 }
 function sceneCard(i,long=false){
  const [n,event,g,t,pl,url,p,content,slug,ref]=packs[i],action='pack:'+i
- return '<article class="kit" '+(long?'id="nabor-'+ref+'"':'')+'><div class="scene">'+L(kitHref(i),pic(url,n),'',action)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div><div class="subline">'+safe(long?[t,pl].filter(Boolean).join(' · '):event+' · '+t)+'</div><h3>'+L(kitHref(i),safe(n),'',action)+'</h3>'+(long?'<p class="sampleItems">'+(slug==='personal'?safe(teamSummary22(content)):safe(Object.entries(content).slice(0,2).map(([k,qty])=>db[k][0]+' × '+qty).join(', '))+(Object.keys(content).length>2?' и ещё '+(Object.keys(content).length-2):''))+'</p><details class="contents"><summary>Цены по позициям '+I('down')+'</summary>'+linesOf(content)+'</details>':'')+'<span class="kitSaving">Скидка 10% за набор</span><div class="footline"><b>от '+price(p)+'<small>'+(daily(content)?'за сутки':'за набор')+'</small></b>'+B(action,'Подробнее '+I('arrow'),'soft moreKit','Подробнее о наборе «'+n+'»')+B('append:'+i,I('cart16'),'addKit','В корзину весь набор «'+n+'»')+'</div></article>'
+ return '<article class="kit" '+(long?'id="nabor-'+ref+'"':'')+'><div class="scene">'+L(kitHref(i),pic(url,n),'',action)+dots(pins[i]||[],Object.keys(content),[77,87,100,159,164].includes(i))+'</div><div class="subline">'+safe(long?[t,pl].filter(Boolean).join(' · '):event+' · '+t)+'</div><h3>'+L(kitHref(i),safe(n),'',action)+'</h3>'+(long?'<p class="sampleItems">'+(slug==='personal'?safe(teamSummary22(content)):safe(Object.entries(content).slice(0,2).map(([k,qty])=>db[k][0]+' × '+qty).join(', '))+(Object.keys(content).length>2?' и ещё '+(Object.keys(content).length-2):''))+'</p><details class="contents"><summary>Цены по позициям '+I('down')+'</summary>'+linesOf(content)+'</details>':'')+'<div class="footline"><b>от '+price(p)+'<small>'+(daily(content)?'за сутки':'за набор')+'</small></b>'+B(action,'Подробнее '+I('arrow'),'soft moreKit','Подробнее о наборе «'+n+'»')+B('append:'+i,I('cart16'),'addKit','В корзину весь набор «'+n+'»')+'</div></article>'
 }
 
 function calendarView(filter=false){
@@ -618,7 +618,7 @@ function calc19(k,batches,note){
  return '<div class="rentBox checkout19"><div class="calcRow"><div class="rate"><strong>'+(quote24(k)?req24:'от '+price(p))+'</strong><span>'+safe(tariff22(k))+'</span></div>'+step+'</div>'+
  (notes24[k]?'<p class="basis24">'+safe(notes24[k])+'</p>':'')+'<div class="pick19"><label for="units">'+amt+'</label>'+fast+'</div>'+
  '<div class="total19"><span>'+(quote24(k)?'Стоимость':'Итого от')+'</span><strong aria-live="polite" id="sumSeat">'+price(p)+'</strong></div>'+
- '<div class="seatActions">'+B('seatBuy',I('cart16')+'В корзину','btn ink')+B('toOrder',quote24(k)?'Запросить цену':'Заказать','btn toOrder')+fave+'</div><small>'+note+'</small></div>'
+ '<div class="seatActions">'+B('seatBuy',I('cart16')+'В корзину','btn ink')+B('toOrder',quote24(k)?'Запросить цену':'Заказать со скидкой 5%','btn toOrder')+fave+'</div><small>'+note+'</small></div>'
 }
 function model19(k){
  const r=ph18[k]
