@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HR Платформа</title><body style="font:18px system-ui;color:#284466;padding:3vw">Загрузка…<script>(async()=>{const h=location.hash.slice(1),k=h.length===32?h:sessionStorage.getItem('hr25');if(h.length===32){sessionStorage.setItem('hr25',k);history.replaceState(null,'',location.pathname+location.search)}
+const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(k),{name:'AES-GCM'},false,['decrypt']);
+async function get(n){let a=new Uint8Array(await(await fetch(n+'.bin')).arrayBuffer());return crypto.subtle.decrypt({name:'AES-GCM',iv:a.slice(0,12)},key,a.slice(12))}
+let html=new TextDecoder().decode(await get('Demo'));
+document.open();document.write(html);document.close();
+
+})().catch(e=>{console.error(e);document.body.textContent='Откройте полную ссылку на презентацию.'})</script>
