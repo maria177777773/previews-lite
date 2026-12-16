@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Человеки</title><style>body{margin:0;background:#080808;color:white;display:grid;place-items:center;height:100dvh;font:18px system-ui}video{width:100%;height:100dvh}</style><body><span>Загружаю фильм…</span><video controls playsinline hidden></video><script>
+(async()=>{const v=document.querySelector('video'),s=document.querySelector('span')
+try{
+const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(location.hash.slice(1)),'AES-GCM',false,['decrypt'])
+const r=await fetch('movie.bin')
+if(!r.ok)throw Error()
+const buf=await r.arrayBuffer()
+const mp4=await crypto.subtle.decrypt({name:'AES-GCM',iv:buf.slice(0,12)},key,buf.slice(12))
+v.src=URL.createObjectURL(new Blob([mp4],{type:'video/mp4'}))
+s.remove();v.hidden=false
+}catch(e){s.textContent='Не удалось загрузить фильм. Откройте полную ссылку ещё раз.'}
+})()</script></body></html>
