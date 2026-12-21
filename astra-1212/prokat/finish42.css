@@ -292,7 +292,7 @@ header .nav44 nav{gap:clamp(14px,1.6vw,28px);justify-content:flex-start}
 #order.evening47 .mock46 .portrait:before{background:#6be0d5}
 #order.evening47 .portrait .manager47{display:flex;align-items:end;justify-content:center;container-type:size}
 #order.evening47 .manager47>img:first-child{width:min(100cqw,100cqh);height:auto;max-height:100%;object-fit:contain}
-#order.evening47 .manager47>.mark47{position:absolute;bottom:28.8cqmin;left:calc(50% - 7.7cqmin);width:20.9cqmin;height:auto;transform:translate(-50%,50%) rotate(-9deg);filter:brightness(0) invert(1);opacity:.97}
+#order.evening47 .manager47>.mark47{position:absolute;bottom:28.8cqmin;left:calc(50% - 7.7cqmin);width:6.96667cqmin;height:auto;transform:translate(-50%,50%) rotate(-9deg);filter:brightness(0) invert(1);opacity:.97}
 #order.evening47 .night46 h2{overflow-wrap:break-word;hyphens:none}
 #order.evening47 .legal{justify-self:start}
 #order.evening47 .channel{border:0}
@@ -311,3 +311,6 @@ header .nav44 nav{gap:clamp(14px,1.6vw,28px);justify-content:flex-start}
 #venueOutput .media38 .roll47 span{font-size:14px;color:inherit;font-weight:600;white-space:nowrap;line-height:1.2}
 #venueOutput .media38 .roll47 button{display:grid;place-items:center;background:transparent;color:inherit;border:0;border-radius:50%;font:28px/1 Arial,sans-serif;width:44px;height:44px;padding:0 0 3px;cursor:pointer}
 #venueOutput .media38 .roll47 button:hover,#venueOutput .media38 .roll47 button:focus-visible{background:#007c72}
+
+/* tents48 */
+body .seatDetail .album.item18 .mainPhoto img[src*="media/tents48/"],body .grid .product .object.item18 img[src*="media/tents48/"],body .filmstrip .frame img[src*="media/tents48/"]{object-fit:cover!important;object-position:center;width:100%!important;height:100%!important;padding:0;margin:0;mix-blend-mode:normal;transform:none!important;top:0!important;left:0!important}

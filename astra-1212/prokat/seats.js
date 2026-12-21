@@ -85,7 +85,7 @@ if($('.seatDetail')){
      img.className=v==='0'?'ph18 '+k:'scene18'
      img.alt=v==='0'?db[k][0]:b.querySelector('img').alt
      const caption=main.querySelector('.tag18')
-     caption.hidden=v!=='1'||ph18[k][2]==='exact'
+     caption.hidden=!main.hasAttribute('data-example48')&&(v!=='1'||ph18[k][2]==='exact')
      caption.textContent=b.getAttribute('aria-label')
     }
     img.alt=b.querySelector('img').alt;img.src=b.querySelector('img').src
@@ -274,7 +274,7 @@ if($('.seatDetail')){
   link.hidden=!table
   if(table){
    const key=only?'ps-197d9873':'ps-874676d2'
-   link.textContent=(only?'Стулья Кьявари, '+n:'Столы Ø 180 см, '+set)+' шт. от '+price(amountFor24(key,only?n:set))+' ↗'
+   link.textContent=(only?'Стулья Кьявари, '+n:'Столы диаметром 180 см, '+set)+' шт. от '+price(amountFor24(key,only?n:set))+' ↗'
    link.href=(only?'katalog/stulya/chiavari-mahogany/':'katalog/stoly/banketnyy-stol-180-sm/')+'?v=27&guests='+n+'&cap='+manual+'#plans22'
   }
  }
