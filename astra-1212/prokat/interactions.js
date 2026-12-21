@@ -1038,3 +1038,36 @@ document.addEventListener('click',e=>{
  window.addEventListener('pageshow',render)
  render()
 })()
+
+
+/* Согласованная форма М6. Сохраняем поля, согласие и обработчик заказа. */
+;(()=>{
+ const area=document.getElementById('order')
+ if(!area||document.querySelector('script[src*="forms46/"],script[src*="pick44/sets/"]'))return
+ const form=area.querySelector('form.quickForm')
+ const info=form?.querySelector('.connect19'),card=form?.querySelector('.apply19'),ticket=card?.querySelector('.voucher20')
+ if(!info||!card||!ticket)return
+ const h=info.querySelector('h2'),desc=info.querySelector('p')
+ const finder=document.getElementById('packFinder')
+ const heading='Давайте соберём всё под вас'
+ if(finder||document.getElementById('sets')&&h.textContent==='Обсудим ваш заказ?'){
+  h.textContent=heading
+  desc.textContent='Подберём оборудование под вашу площадку и число гостей. Рассчитаем стоимость с доставкой.'
+ }
+ area.classList.remove('lead19','lead20','lead22')
+ area.classList.add('evening47')
+ area.dataset.m='6'
+ form.classList.add('mock46')
+ info.className='night46'
+ card.className='light46'
+ ticket.className='coupon46'
+ ticket.removeAttribute('title')
+ ticket.querySelector('small').textContent='При заказе через форму'
+ form.querySelector('button[type=submit]')?.removeAttribute('title')
+ const art=document.createElement('div')
+ art.className='portrait'
+ art.setAttribute('aria-hidden','true')
+ art.innerHTML='<div class="manager47"><img loading="lazy" decoding="async" alt="" width="1254" height="1254" src="manager45.webp"><img class="mark47" width="397" height="178" alt=""></div>'
+ art.querySelector('.mark47').src=document.querySelector('img[src$="assets/l0.svg"]')?.src || new URL('assets/l0.svg',document.baseURI).href
+ card.before(art)
+})()

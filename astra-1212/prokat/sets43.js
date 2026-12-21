@@ -89,7 +89,7 @@
    one('strong',strip).textContent=title
    one('p',strip).textContent=intro
    one('span',strip).textContent=button
-   if(finder&&!section.matches('.shelf28')&&offer)offer.textContent='Подберём набор'+eventText()
+   if(finder&&!section.matches('.shelf28')&&offer)offer.textContent=selected()||!offer.closest('.evening47')?'Подберём набор'+eventText():'Давайте соберём всё под вас'
   }
   update()
   return update

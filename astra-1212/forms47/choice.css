@@ -1,0 +1,14 @@
+#switch46{display:flex;align-items:center;gap:6px;max-width:calc(100vw - 24px);z-index:10000;background:#191927;color:white;border-radius:20px;box-shadow:0 6px 26px #19192738;padding:8px;font:500 15px/1.2 var(--face);width:max-content}
+#switch46 .drag-handle{display:flex;align-items:center;gap:7px;padding:10px}
+#switch46 button{height:42px;padding:0 12px;color:inherit;font:inherit;border-radius:12px;background:#343446}
+#switch46 .pair{display:flex}
+#switch46 .pair button:first-child{border-radius:12px 0 0 12px;padding-right:4px}
+#switch46 .pair button:last-child{border-radius:0 12px 12px 0;color:#ddd;padding:0 8px;font-size:18px}
+#switch46 .pair:has([aria-pressed=true]) button,#switch46 button:hover{background:#00766e;color:white}
+#switch46 [data-choose]{background:white;color:#191927}
+#switch46.small>:not(.drag-handle,[data-fold]){display:none}
+body header{position:relative!important;top:auto}
+#switch46{flex-wrap:wrap;justify-content:center}
+#switch46 button[aria-pressed=true]{background:#00766e}
+#switch46 button{min-width:42px}
+@media(max-width:850px){#switch46 .drag-handle{display:none}#switch46{gap:4px}#switch46 button{font-size:14px;min-width:32px;padding:0 6px}}

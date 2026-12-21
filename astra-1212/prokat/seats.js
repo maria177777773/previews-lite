@@ -121,7 +121,7 @@ if($('.seatDetail')){
     const doc=await getPage(key)
     if(sequence!==ticket)return
     const pick=s=>doc.querySelector(s)
-    const selectors=['.crumbs span','.filmstrip','.measure','.rate','.seatActions .fav','.shareLink','.modelExtras','.seatIntro','.seatInfo h1']
+    const selectors=['.crumbs span','.filmstrip','.measure','.rate','.seatActions .fav','.shareLink','.modelExtras','.seatIntro','.seatInfo h1','#guide','#questions']
     const nodes=selectors.map(s=>[$(s),pick(s)])
     if(nodes.some(([a,b])=>!a||!b))throw Error('missing')
     const img=main.querySelector('img'),next=pick('.mainPhoto img')

@@ -15,8 +15,30 @@
  const route=new URL('.',location.href)
  const link=r=>new URL(r.slug==='loft-ogyust-roden'?r.slug+'/':'#hall-'+r.slug,route).href
  const fmt=n=>n.toLocaleString('ru-RU')
+ const halls47=new Set(["hall-ap-andy-hall", "hall-ap-arhitayp", "hall-ap-backyard-hall", "hall-ap-blade-loft", "hall-ap-bogema-loft-frame", "hall-ap-chateau-loft", "hall-ap-cindy-hall", "hall-ap-cross-hall-v-loft8", "hall-ap-grace-loft", "hall-ap-itten-hall", "hall-ap-loft-angeles", "hall-ap-loft-gustav-klimt", "hall-ap-loft-klod-mone", "hall-ap-loft-krasnyy-oktyabr", "hall-ap-loft-malevich", "hall-ap-loft-salvador-dali", "hall-ap-loft-svoe-pole", "hall-ap-loft-van-gog", "hall-ap-long-hall", "hall-ap-lyumer-holl", "hall-ap-mondrian-loft", "hall-ap-montblanc-hall", "hall-ap-morrison-loft", "hall-ap-moskovskiy-rechnoy-yaht-klub", "hall-ap-outloft", "hall-ap-ploshchadka-vesna-krasnyy-zal", "hall-ap-ploshchadka-vesna-siniy-zal", "hall-ap-ratusha-hall", "hall-ap-rothschild-s-hall", "hall-ap-royal-blanc-loft", "hall-ap-sikret-loft", "hall-ap-sky-loft", "hall-ap-town-hall", "hall-ap-villa-mr-pinky", "hall-ap-welcome-hall-v-loft8", "hall-ap-wood-hall"])
+ const gallery47=r=>{
+  const first=r.photo.match(/\/(?:apple-hill-ploshchadka-dvorik|iskraholl-banketnyy-zal)-([123])\.jpg$/)
+  const plain=halls47.has(r.photo.split('/').pop().replace(/\.jpg$/,''))
+  if(!first&&!plain)return ''
+  return '<div class="roll47" data-plain="'+Number(plain)+'" data-first="'+(first?first[1]:1)+'" data-pos="0" role="group" aria-label="Фотографии площадки"><button type="button" aria-label="Предыдущая фотография" data-step47="-1">‹</button><span aria-live="polite">1 из 3</span><button type="button" aria-label="Следующая фотография" data-step47="1">›</button></div>'
+ }
+ outlet.addEventListener('click',e=>{
+  const control=e.target.closest('button[data-step47]')
+  if(!control)return
+  const group=control.closest('.roll47'), link=group.parentElement.querySelector('.photo38'), img=link.querySelector('img')
+  const pos=(Number(group.dataset.pos)+Number(control.dataset.step47)+3)%3
+  const num=(Number(group.dataset.first)-1+pos)%3+1
+  const src=group.dataset.plain==='1'
+    ? link.href.replace(/(?:-[23])?\.jpg$/,(num===1?'':'-'+num)+'.jpg')
+    : link.href.replace(/[123]\.jpg$/,num+'.jpg')
+  group.dataset.pos=String(pos)
+  group.querySelector('span').textContent=(pos+1)+' из 3'
+  img.alt=img.alt.split(' · фото ')[0]+' · фото '+(pos+1)
+  link.href=src
+  img.src=src
+ })
  const medium=r=>r.photo
- ? '<a class="photo38" href="'+safe(r.photo)+'" target="_blank" rel="noopener"><img src="'+safe(r.photo)+'" width="720" height="424" alt="'+safe(r.name)+'" loading="lazy" decoding="async"></a>'
+ ? '<a class="photo38" href="'+safe(r.photo)+'" target="_blank" rel="noopener"><img src="'+safe(r.photo)+'" width="720" height="424" alt="'+safe(r.name)+'" loading="lazy" decoding="async"></a>'+gallery47(r)
  : '<figure class="ill39"><img src="venue-art/'+r.art+'.svg" width="640" height="380" alt="'+safe(r.tip)+'" loading="lazy"><figcaption>Иллюстрация типа площадки</figcaption></figure>'
  const mapURL=r=>'https://yandex.ru/maps/?ll='+r.lon+'%2C'+r.lat+'&amp;pt='+r.lon+'%2C'+r.lat+'&amp;z=16'
  const description=r=>'<h3>'+(r.slug?'<a href="'+safe(link(r))+'">'+safe(r.name)+'</a>':safe(r.name))+'</h3>'+
@@ -288,7 +310,7 @@
    }else{focus(list,0);fit(list)}
   }}
  }
- fetch(new URL('venues.json?v=46',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
+ fetch(new URL('venues.json?v=47',document.baseURI)).then(r=>r.json()).then(start).catch(err=>{
   console.error(err)
   outlet.innerHTML='<p>Подбор временно недоступен. Выберите площадку из списка ниже.</p>'
   document.getElementById('directory38').open=true
