@@ -126,7 +126,7 @@ function openBranded22(note){
  const d=window.getPuffDesign?.()
  const name=sku?db[sku][0]:d?.name||'Брендинг'
  let brief=note.replace(/^(Прошу рассчитать оформление\.|С брендингом:)\s*/i,'').replace(/^С брендингом:\s*/i,'')
- const request='Прошу рассчитать стоимость аренды и нанесения логотипа.\n'+brief
+ const request='Прошу рассчитать стоимость аренды и брендинга.\n'+brief
  stack(()=>{
    show('Рассчитать с брендингом','<div class="summary22">'+(mini?'<img alt="'+safe(name)+'" src="'+safe(mini)+'">':'')+'<p class="orderContext">'+safe(brief.replace(/https?:\/\/\S+/g,'').trim())+'</p></div><p class="callback22">Оставьте телефон. Ответим в течение <b>15 минут</b>.</p>'+quickForm(),true)
    modal.classList.add('orderOpen','leadModal20','brandLead22')
@@ -638,6 +638,55 @@ if($('#packFinder')){
  status()
  toggle.addEventListener('click',status)
  request.addEventListener('click',()=>{if(qty.reportValidity())openBranded22(pageOrder())})
+ // Карточки без собственной модели для 3D-примерки.
+ if(link?.matches('[data-print-options]')){
+   const button=document.createElement('button')
+   button.type='button'
+   button.className='designLink19 printPicker51'
+   button.setAttribute('aria-controls','printOptions51')
+   button.innerHTML='Варианты печати <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>'
+   const panel=document.createElement('div')
+   panel.id='printOptions51'
+   const object=/^тент|тент «Звезда»/i.test(db[sku][0])?'тенте':'шатре'
+   panel.innerHTML='<fieldset><legend>Что напечатать на '+object+'?</legend><div class="printChoices51"></div></fieldset>'+
+    '<a href="brending/#puff">Посмотреть все предметы для брендинга '+I('out')+'</a>'
+   const picks=['Логотип','Надпись','Узор'].map(name=>{
+     const label=document.createElement('label')
+     const input=document.createElement('input')
+     input.type='checkbox'
+     input.value=name.toLowerCase()
+     input.checked=(toggle.dataset.print||'').startsWith('Нанесение: ') && toggle.dataset.print.includes(input.value)
+     label.append(input,name)
+     panel.querySelector('.printChoices51').append(label)
+     return input
+   })
+   link.replaceWith(button)
+   summary.before(panel)
+   const expand=open=>{
+     panel.hidden=!open
+     button.setAttribute('aria-expanded',String(open))
+     if(open)requestAnimationFrame(()=>{
+       const rect=panel.parentElement.getBoundingClientRect()
+       const gap=Math.min(rect.bottom+98-innerHeight,rect.top-96)
+       if(gap>0)window.scrollBy({top:gap,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+     })
+   }
+   expand(false)
+   button.onclick=()=>expand(panel.hidden)
+   toggle.addEventListener('click',()=>expand(hasBrand18(sku)))
+   panel.addEventListener('change',()=>{
+     const selected=picks.filter(input=>input.checked).map(input=>input.value)
+     toggle.dataset.print=selected.length?'Нанесение: '+selected.join(', ')+'.':''
+     if(!hasBrand18(sku))toggle.click()
+     else{
+       const row=cart.find(x=>x.id===sku)
+       if(row){row.print=toggle.dataset.print;save('prokat-smeta',cart)}
+       status()
+       qty.dispatchEvent(new Event('input',{bubbles:true}))
+     }
+   })
+   return
+ }
  if(!link||!model)return
  let root,loading
  function loadDesigner(){
