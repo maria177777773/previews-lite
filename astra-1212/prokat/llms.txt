@@ -18,22 +18,22 @@
 
 - [Аттракционы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/attrakciony.txt) · 579 поз.
 - [Барные стойки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/barnye-stoyki.txt) · 11 поз.
-- [Декор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/dekor.txt) · 72 поз.
+- [Декор](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/dekor.txt) · 91 поз.
 - [Диджитал](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/didzhital.txt) · 34 поз.
 - [Ёлки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/elki.txt) · 17 поз.
-- [Звук](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/zvuk.txt) · 86 поз.
-- [Кейтеринг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/kejtering.txt) · 184 поз.
-- [Мебель](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/mebel.txt) · 170 поз.
+- [Звук](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/zvuk.txt) · 88 поз.
+- [Кейтеринг](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/kejtering.txt) · 269 поз.
+- [Мебель](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/mebel.txt) · 202 поз.
 - [Персонал](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/personal.txt) · 12 поз.
 - [Пуфы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/pufy.txt) · 4 поз.
-- [Свет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/svet.txt) · 49 поз.
-- [Столы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stoly.txt) · 50 поз.
-- [Стулья](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stulya.txt) · 67 поз.
-- [Сцены](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stseny.txt) · 23 поз.
+- [Свет](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/svet.txt) · 51 поз.
+- [Столы](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stoly.txt) · 66 поз.
+- [Стулья](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stulya.txt) · 147 поз.
+- [Сцены](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/stseny.txt) · 28 поз.
 - [Фотобудки](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/fotobudki.txt) · 41 поз.
 - [Фотозоны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/fotozony.txt) · 307 поз.
-- [Шатры и тенты](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/shatry.txt) · 138 поз.
-- [Экраны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/ekrany.txt) · 48 поз.
+- [Шатры и тенты](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/shatry.txt) · 142 поз.
+- [Экраны](https://maria177777773.github.io/previews-lite/astra-1212/prokat/llms/ekrany.txt) · 61 поз.
 
 ## Поводы и услуги
 
