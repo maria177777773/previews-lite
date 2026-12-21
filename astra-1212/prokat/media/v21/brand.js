@@ -1,4 +1,4 @@
-;window.mountPuff20=function(root,lockedModel){
+;window.mountPuff20=function(root,lockedModel,saved){
  'use strict'
  if(!root)return
  const $=q=>root.querySelector(q), all=q=>[...root.querySelectorAll(q)]
@@ -21,6 +21,9 @@
   ['plaid','Плед','Плед',-.52,.32],
   ['deckchair','Шезлонг','Шезлонг',-.63,.29]
  ].map(([id,label,name,angle,elevation])=>({id,label,name,angle,elevation}))
+ let exampleStar=!saved
+ const star=lockedModel==='star'||lockedModel==='twinStar'
+ if(star)entries.push({id:lockedModel,name:document.querySelector('.seatDetail h1').textContent.trim(),angle:-.145,elevation:.172})
  const colors={
   print:[['Индиго','#3924ad','#ffb6e2','#c2f337'],['Кораллы','#ec3951','#fcf0dc','#ffbf41'],['Джунгли','#006955','#adf47d','#b0dfff'],['Шахматы','#382558','#ffc8ed','#382558'],['Море','#1648b5','#fff5dc','#ec5934'],['Цветы','#ffbbcc','#bb164d','#ffe471']],
   solid:[['Белый','#ffffff'],['Графит','#242636'],['Красный','#da2343'],['Мандарин','#ff6c14'],['Изумруд','#008070'],['Электрик','#3945ef']],
@@ -29,8 +32,18 @@
  const picks={print:0,solid:0,gradient:0}
  let logoLum=null
  let current=entries[0],style='print',logo=null,auto=false,yaw=current.angle,pitch=current.elevation,drag=null,loadId=0
+ if(star&&saved){
+   const m=saved.match(/^(Цвет|Узор|Градиент) «([^»]+)»/)
+   if(m){
+     style=({'Цвет':'solid','Узор':'print','Градиент':'gradient'})[m[1]]
+     const idx=colors[style].findIndex(x=>x[0]===m[2])
+     if(idx!==-1)picks[style]=idx
+     else if(/^#[a-f0-9]{6}$/i.test(m[2])){$('#puffCustom').value=m[2];picks.solid=-1}
+   }
+   text.value=saved.match(/Надпись «(.*)»\./)?.[1]?.slice(0,30)||''
+ }
  const color=()=>picks[style]===-1?[$('#puffCustom').value.toUpperCase(),$('#puffCustom').value]:colors[style][picks[style]]
- const design=()=>({id:current.id,name:current.name,color:color()[0],text:text.value.trim(),hasLogo:!!logo,
+ const design=()=>({id:current.id,mode:style,name:current.name,color:color()[0],text:text.value.trim(),hasLogo:!!logo,
    changed:current!==entries[0]||style!=='print'||picks.print!==0||text.value.trim()!=='СЦЕНА'||!!logo})
  window.getPuffDesign=design
 
@@ -343,7 +356,55 @@
    for(const u of [0,1])for(let i=0;i<28;i++)tube(sling(u,i/28),sling(u,(i+1)/28),.012,'edge',5)
    shadow(0,0,1.52,1.86,.36,.011)
  }
- const builders={pagoda:()=>canopy(true),tent:()=>canopy(false),counter:countertop,puff:pouf,pillow:cushion,table:banquet,round:()=>circular(false),cocktail:()=>circular(true),beanbag,plaid:blanket,deckchair:lounger}
+ // Six radial fabric panels. Each pair of stakes forms an arched opening.
+ // The twin canopy has two half stars joined at the central ridge.
+ function starCanopy(twin){
+   const radius=2.45,h=2.49,span=twin?1.52:0
+   function mast(x){
+     tube([x,0,0],[x,h+.01,0],.024,metal,12)
+     tube([x,0,0],[x,.05,0],.064,wire)
+     shadow(x,0,.26,.23,.09,.05)
+     shadow(x,0,radius*1.52,radius*1.55,1.8,.009)
+   }
+   function sector(face,printable,bridge=false){
+     const surface=(u,v)=>{
+       const q=u*2-1,t=.004+v*.996
+       const arch=pow(max(0,1-q*q),.79)
+       const lift=(1-t)*(1-.29*t)+.395*arch*t*t
+       const folds=.0038*sin(58*q)*pow(abs(q),5)*sin(t*PI)
+       return face(q,t,lift+folds)
+     }
+     // Project graphics onto the sloping textile, with a solid reverse.
+     const coords=(u,v)=>{
+       const y=surface(u,v)[1]/h
+       return [bridge?u:.5+(u-.5)*(.004+.996*v),clamp(1-y,0,1)]
+     }
+     panel(bridge?'starBridge':printable?'starPrint':'starSide',42,30,surface,(u,v)=>.98-.09*pow(abs(u*2-1),16)-.04*pow(v,5),coords)
+     for(const edge of [t=>surface(0,t),t=>surface(t,1)]){
+       let start=edge(0)
+       for(let j=1;j<=28;j++){
+          const end=edge(j/28)
+          beam(start,end,.009,'edge')
+          start=end
+       }
+     }
+     const [x,,z]=surface(0,1)
+     tube([x,0,z],[x,.035,z],.04,wire,8)
+     shadow(x,z,.22,.21,.08,.046)
+   }
+   if(twin){mast(-span);mast(span)}else mast(0)
+   for(let j=0;j<6;j++){
+     const a=j*PI/3+(twin?PI/6:0),cx=sin(a)>0?span:-span
+     sector((q,t,lift)=>{
+       const x=radius*.5*t*q,z=radius*t*(.8660254-.246*(1-q*q)*t*t)
+       return [cx+x*cos(a)+z*sin(a),h*lift,z*cos(a)-x*sin(a)]
+     },twin?j%3===1:j%2===0)
+   }
+   if(twin)for(const dir of [1,-1]){
+     sector((q,t,lift)=>[dir*span*q,h*lift,dir*radius*t*(1-.18*(1-q*q)*t*t)],true,true)
+   }
+ }
+ const builders={star:()=>starCanopy(false),twinStar:()=>starCanopy(true),pagoda:()=>canopy(true),tent:()=>canopy(false),counter:countertop,puff:pouf,pillow:cushion,table:banquet,round:()=>circular(false),cocktail:()=>circular(true),beanbag,plaid:blanket,deckchair:lounger}
  let bounds
  function geometry(id,preview=false){
    mesh.length=tris.length=shadows.length=0
@@ -354,10 +415,10 @@
    bounds={radius,height}
  }
  // Each panel has an independent print zone with a physical aspect ratio.
- const T=640,tex=document.createElement('canvas'),pen=tex.getContext('2d',{willReadFrequently:true})
+ const T=star?1024:640,tex=document.createElement('canvas'),pen=tex.getContext('2d',{willReadFrequently:true})
  tex.width=tex.height=T
  const maps=new Map()
- const zones={
+ const zones={starBridge:[1.19,.408,.55,.172],starPrint:[.87,.423,.326,.168],
    square:[1,.5,.80,.29],wall:[1.87,.52,.65,.38],rail:[4,.5,.52,.5],
    counter:[1.64,.49,.75,.36],band:[10.4,.51,.40,.68],round:[1.40,.42,.675,.29],
    cocktail:[.65,.216,.56,.125],bean:[.35,.245,.79,.164],inner:[1.87,.655,.56,.27],
@@ -382,6 +443,24 @@
    }
    g.fillRect(0,0,1000,1000)
    if(type!=='print'||mat==='base'||mat==='edge'||mat==='lining'||mat==='inner')return
+   if((mat==='starBridge'||mat==='starPrint'||mat==='starSide')&&index<3){
+     // Curved edge graphics leave the middle of the sail free for the logo.
+     for(const sign of [-1,1]){
+       g.save()
+       if(sign<0){g.translate(1000,0);g.scale(-1,1)}
+       g.fillStyle=accent
+       g.beginPath();g.moveTo(0,210);g.bezierCurveTo(150,365,254,645,351,706)
+       g.quadraticCurveTo(196,667,0,560);g.fill()
+       g.fillStyle=detail;g.beginPath();g.moveTo(0,510)
+       g.bezierCurveTo(139,646,220,635,282,710);g.lineTo(0,915);g.fill()
+       g.restore()
+     }
+     if(mat==='starSide'){
+       rays(g,500,438,131,14,.18,detail)
+       circle(g,500,438,57,accent)
+     }
+     return
+   }
    if(mat==='sample'&&index<3){
      circle(g,850,90,486,accent);circle(g,130,925,341,detail);return
    }
@@ -443,7 +522,7 @@
    const [,y,width,height]=zone
    const ratios={table:{counter:2.55},plaid:{counter:1.8},puff:{square:1.16},tent:{band:17.5,wall:3,inner:3}}
    const ratio=ratios[current.id]?.[mat]||zone[0]
-   const label=text.value.trim()
+   const label=text.value.trim()||((star&&exampleStar&&!logo)?'ВАШ ЛОГОТИП':'')
    const cy=y*1000,bh=height*1000,bw=width*1000
    const fg=style==='gradient'?(luma(colors[1])*(1-y)+luma(colors[colors.length-1])*y>155?'#191927':'#fffaf0'):tone(colors[1])
    if(!label&&!logo)return
@@ -509,7 +588,7 @@
      }
      map={pixels:new Uint32Array(pen.getImageData(0,0,T,T).data.buffer)}
      if(mat==='wall')map.back=material('inner')
-     if(mat==='rail'||mat==='band'||mat==='roof')map.back=material('lining')
+     if(mat==='rail'||mat==='band'||mat==='roof'||mat==='starPrint'||mat==='starSide'||mat==='starBridge')map.back=material('lining')
    }
    maps.set(mat,map);return map
  }
@@ -594,8 +673,8 @@
      p.L=(ambient+.419*max(0,key)+.232*max(0,rim)**2)*p.ao
      p.B=(ambient+.419*max(0,-key)+.232*max(0,-rim)**2)*p.ao
    }
-   const reserve=miniature? .905:canvas.clientHeight<420? .615:.728
-   const size=min((miniature? .934:.862)*W/(2*radius),reserve*H/(height*cp+2*radius*sp*.9),reserve*H/(top-bottom))
+   const reserve=star?.78:miniature? .905:canvas.clientHeight<420? .615:.728
+   const size=min((star?.895:miniature? .934:.862)*W/(2*radius),reserve*H/(height*cp+2*radius*sp*(star?.46:.9)),reserve*H/(top-bottom))
    const center=(miniature? .482:.484)*H-(top+bottom)*.5*size
    for(const p of mesh){p.X=W*.5+p.X*size;p.Y=center+p.Y*size}
    for(const t of tris)triangle(t[0],t[1],t[2],t[4])
@@ -637,7 +716,7 @@
  function annotate(){
    const state=design()
    $('#puffColor').textContent=state.color
-   $('#puffName').textContent=lockedModel?'Пример печати':state.name
+   $('#puffName').textContent=lockedModel&&!star?'Пример печати':state.name
    const input=$('.puff-custom')
    input.classList.toggle('active',picks[style]===-1)
    input.style.background=picks[style]===-1?state.color:''
@@ -646,7 +725,7 @@
    for(const b of all('[data-model]'))b.setAttribute('aria-pressed',String(b.dataset.model===current.id))
    canvas.setAttribute('aria-label',state.name+', палитра «'+state.color+'»'+(state.text?', надпись «'+state.text+'»':'')+(logo?', с логотипом':'')+'. Поворачивайте мышью или стрелками.')
  }
- function change(){textiles();draw();annotate();document.dispatchEvent(new CustomEvent('puffchange',{detail:design()}))}
+ function change(){exampleStar=false;textiles();draw();annotate();document.dispatchEvent(new CustomEvent('puffchange',{detail:design()}))}
  function select(id,notify=true){
    const model=entries.find(x=>x.id===id)
    if(!model)return false
@@ -695,7 +774,7 @@
  }
  function stop(){auto=false;motion()}
  text.addEventListener('focus',()=>{faceForward();draw()})
- let customTitle=false; text.addEventListener('input',()=>{customTitle=true;change()})
+ let customTitle=star; text.addEventListener('input',()=>{customTitle=true;change()})
  $('#puffPick').onclick=()=>file.click()
  function resetLogo(image){
    logo?.close()
@@ -715,7 +794,7 @@
      }
      if(translucent>100&&count)logoLum=sum/count
    }
-   $('#puffPick span').textContent=image?'Заменить логотип':'Добавить логотип'
+   $('#puffPick span').textContent=image?'Заменить логотип':star?'Загрузить логотип':'Добавить логотип'
    $('#puffRemove').hidden=!image
    note.textContent=image?'Файл останется на вашем устройстве. В заявку попадут предмет, цвет и надпись.':originalNote
    delete note.dataset.error
@@ -728,6 +807,7 @@
    const id=++loadId
    file.value=''
    try{
+     if(f.size>20*1024*1024){note.dataset.error='1';note.textContent='Выберите файл до 20 МБ.';return}
      if(!['image/png','image/jpeg','image/webp'].includes(f.type))throw Error()
      const image=await createImageBitmap(f)
      if(id!==loadId){image.close();return}

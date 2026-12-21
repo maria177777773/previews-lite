@@ -638,6 +638,89 @@ if($('#packFinder')){
  status()
  toggle.addEventListener('click',status)
  request.addEventListener('click',()=>{if(qty.reportValidity())openBranded22(pageOrder())})
+ let root,loading
+ function designerMarkup(){return "<section id=\"puff\" aria-label=\"Примерка брендинга\"><div class=\"puff-layout\">\n    <div class=\"puff-stage\">\n      <div class=\"puff-caption\"><h3 id=\"puffName\">Шатёр Пагода</h3></div>\n      <canvas id=\"puffCanvas\" tabindex=\"0\" role=\"img\" aria-label=\"Шатёр Пагода. Поворачивайте мышью или стрелками на клавиатуре.\"></canvas>\n      <button id=\"puffPlay\" type=\"button\" class=\"puff-control\" aria-label=\"Остановить вращение\">\n        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14M16 5v14\" stroke-width=\"4\"/></svg>\n        <span>Пауза</span>\n      </button>\n      <div class=\"puff-orbit\">\n        <button type=\"button\" data-spin=\"-1\" aria-label=\"Повернуть влево\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button>\n        <span>Тяните для поворота</span>\n        <button type=\"button\" data-spin=\"1\" aria-label=\"Повернуть вправо\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 5 7 7-7 7\"/></svg></button>\n      </div>\n    </div>\n    <div class=\"puff-options\">\n      <fieldset>\n        <legend>Оформление <span id=\"puffColor\">Индиго</span></legend>\n        <div class=\"puff-modes\">\n          <button type=\"button\" aria-pressed=\"true\" data-pattern=\"print\">Узор</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"solid\">Один цвет</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"gradient\">Градиент</button>\n        </div>\n        <div class=\"puff-row\">\n          <div class=\"puff-swatches\"></div>\n          <label class=\"puff-custom\" title=\"Свой цвет\">\n            Свой цвет\n            <input id=\"puffCustom\" type=\"color\" value=\"#008180\" aria-label=\"Свой цвет\">\n          </label>\n        </div>\n      </fieldset>\n      <label for=\"puffText\">Надпись\n        <input id=\"puffText\" maxlength=\"30\" value=\"СЦЕНА\" placeholder=\"Название события\" autocomplete=\"off\" spellcheck=\"false\">\n      </label>\n      <div class=\"puff-upload\">\n        <input type=\"file\" id=\"puffLogo\" accept=\"image/png,image/jpeg,image/webp\" hidden>\n        <button id=\"puffPick\" type=\"button\" aria-describedby=\"puffNote\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 16V3M6 9l6-6 6 6M3 15v5h18v-5\"/></svg>\n          <span>Добавить логотип</span>\n        </button>\n        <button id=\"puffRemove\" type=\"button\" hidden aria-label=\"Убрать логотип\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n        <p id=\"puffNote\" role=\"status\">PNG, JPG или WebP. Файл останется на вашем устройстве.</p>\n      </div>\n      <button id=\"puffOrder\" class=\"btn red\" type=\"button\">Рассчитать с брендингом <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></button>\n    </div>\n  </div>\n</section>\n"}
+ if(link?.matches('[data-star52]')){
+   const kind=link.dataset.star52
+   const picker=document.createElement('button')
+   picker.className='designLink19 printPicker51'
+   picker.type='button'
+   picker.innerHTML='Варианты печати <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>'
+   link.replaceWith(picker)
+   const area=document.createElement('section')
+   area.id='studio52'
+   area.hidden=true
+   area.setAttribute('aria-labelledby','studioTitle52')
+   area.innerHTML='<div class="studioHead52"><h2 id="studioTitle52">Примерьте дизайн на тенте</h2><button type="button" class="fold52">Свернуть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button></div><div class="wait52" role="status">Загружаем тент…</div>'+
+   '<a class="brandAll52" href="brending/#puff">Посмотреть все предметы для брендинга '+I('out')+'</a>'
+   $('.seatDetail').after(area)
+   const wait=area.querySelector('.wait52')
+   const fold=area.querySelector('.fold52')
+   for(const b of [toggle,picker]){
+     b.setAttribute('aria-controls',area.id)
+     b.setAttribute('aria-expanded','false')
+   }
+   const scrollToBlock=el=>el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+   let studio
+   function rememberStar(){
+     const d=window.getPuffDesign?.()
+     if(!d||d.id!==kind||!hasBrand18(sku))return
+     const style={solid:'Цвет',print:'Узор',gradient:'Градиент'}[d.mode]
+     const desc=style+' «'+d.color+'».'+(d.text?' Надпись «'+d.text+'».':'')+(d.hasLogo?' Логотип пришлю отдельным файлом.':'')
+     toggle.dataset.print=desc
+     const r=cart.find(x=>x.id===sku)
+     if(r){r.print=desc;save('prokat-smeta',cart)}
+     status()
+     qty.dispatchEvent(new Event('input',{bubbles:true}))
+   }
+   function visibility(open){
+     area.hidden=!open
+     for(const b of [toggle,picker])b.setAttribute('aria-expanded',String(open))
+   }
+   function hideStudio(){
+     visibility(false)
+     picker.focus({preventScroll:true})
+     picker.closest('.brand19').scrollIntoView({block:'center',behavior:'instant'})
+   }
+   fold.onclick=hideStudio
+   area.addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.open)hideStudio()})
+   async function reveal(){
+     visibility(true)
+     if(!studio){
+       wait.textContent='Загружаем тент…'
+       try{await loadDesigner()}
+       catch{
+         wait.textContent='Тент не загрузился. '
+         const retry=document.createElement('button')
+         retry.type='button';retry.textContent='Попробовать ещё раз'
+         retry.onclick=reveal;wait.append(retry)
+         return
+       }
+       if(area.hidden||studio)return
+       const tpl=document.createElement('template')
+       tpl.innerHTML=designerMarkup()
+       studio=tpl.content.firstElementChild
+       studio.querySelector('#puffText').value=''
+       studio.querySelector('#puffText').placeholder='Например, Летний фестиваль'
+       studio.querySelector('#puffPick span').textContent='Загрузить логотип'
+       studio.querySelector('#puffOrder').onclick=()=>{
+         if(!qty.reportValidity())return
+         rememberStar();openBranded22(pageOrder())
+       }
+       wait.replaceWith(studio)
+       window.mountPuff20(studio,kind,toggle.dataset.print||'')
+       document.addEventListener('puffchange',rememberStar)
+     }
+     if(!toggle.dataset.print)rememberStar()
+     requestAnimationFrame(()=>{if(!area.hidden){fold.focus({preventScroll:true});scrollToBlock(area)}})
+   }
+   picker.onclick=()=>{
+     if(!hasBrand18(sku))toggle.click()
+     else reveal()
+   }
+   toggle.addEventListener('click',()=>{if(hasBrand18(sku))reveal();else visibility(false)})
+   return
+ }
  // Карточки без собственной модели для 3D-примерки.
  if(link?.matches('[data-print-options]')){
    const button=document.createElement('button')
@@ -688,12 +771,11 @@ if($('#packFinder')){
    return
  }
  if(!link||!model)return
- let root,loading
  function loadDesigner(){
    if(window.mountPuff20)return Promise.resolve()
    if(!loading)loading=new Promise((resolve,reject)=>{
      const script=document.createElement('script')
-     script.src=new URL('media/v21/brand.js?v=27',document.baseURI)
+     script.src=new URL('media/v21/brand.js?v=52',document.baseURI)
      script.onload=resolve
      script.onerror=()=>{loading=null;script.remove();reject(new Error('brand.js'))}
      document.head.append(script)
@@ -716,7 +798,7 @@ if($('#packFinder')){
    modal.classList.add('design20')
    if(!root){
      const tpl=document.createElement('template')
-     tpl.innerHTML="<section id=\"puff\" aria-label=\"Примерка брендинга\"><div class=\"puff-layout\">\n    <div class=\"puff-stage\">\n      <div class=\"puff-caption\"><h3 id=\"puffName\">Шатёр Пагода</h3></div>\n      <canvas id=\"puffCanvas\" tabindex=\"0\" role=\"img\" aria-label=\"Шатёр Пагода. Поворачивайте мышью или стрелками на клавиатуре.\"></canvas>\n      <button id=\"puffPlay\" type=\"button\" class=\"puff-control\" aria-label=\"Остановить вращение\">\n        <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M8 5v14M16 5v14\" stroke-width=\"4\"/></svg>\n        <span>Пауза</span>\n      </button>\n      <div class=\"puff-orbit\">\n        <button type=\"button\" data-spin=\"-1\" aria-label=\"Повернуть влево\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m15 5-7 7 7 7\"/></svg></button>\n        <span>Тяните для поворота</span>\n        <button type=\"button\" data-spin=\"1\" aria-label=\"Повернуть вправо\" class=\"puff-control\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m9 5 7 7-7 7\"/></svg></button>\n      </div>\n    </div>\n    <div class=\"puff-options\">\n      <fieldset>\n        <legend>Оформление <span id=\"puffColor\">Индиго</span></legend>\n        <div class=\"puff-modes\">\n          <button type=\"button\" aria-pressed=\"true\" data-pattern=\"print\">Узор</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"solid\">Один цвет</button>\n          <button type=\"button\" aria-pressed=\"false\" data-pattern=\"gradient\">Градиент</button>\n        </div>\n        <div class=\"puff-row\">\n          <div class=\"puff-swatches\"></div>\n          <label class=\"puff-custom\" title=\"Свой цвет\">\n            Свой цвет\n            <input id=\"puffCustom\" type=\"color\" value=\"#008180\" aria-label=\"Свой цвет\">\n          </label>\n        </div>\n      </fieldset>\n      <label for=\"puffText\">Надпись\n        <input id=\"puffText\" maxlength=\"30\" value=\"СЦЕНА\" placeholder=\"Название события\" autocomplete=\"off\" spellcheck=\"false\">\n      </label>\n      <div class=\"puff-upload\">\n        <input type=\"file\" id=\"puffLogo\" accept=\"image/png,image/jpeg,image/webp\" hidden>\n        <button id=\"puffPick\" type=\"button\" aria-describedby=\"puffNote\">\n          <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 16V3M6 9l6-6 6 6M3 15v5h18v-5\"/></svg>\n          <span>Добавить логотип</span>\n        </button>\n        <button id=\"puffRemove\" type=\"button\" hidden aria-label=\"Убрать логотип\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m6 6 12 12M6 18 18 6\"/></svg></button>\n        <p id=\"puffNote\" role=\"status\">PNG, JPG или WebP. Файл останется на вашем устройстве.</p>\n      </div>\n      <button id=\"puffOrder\" class=\"btn red\" type=\"button\">Рассчитать с брендингом <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 12h16m-7-7 7 7-7 7\"/></svg></button>\n    </div>\n  </div>\n</section>\n"
+     tpl.innerHTML=designerMarkup()
      root=tpl.content.firstElementChild
      root.querySelector('#puffOrder').onclick=e=>{
        e.preventDefault()
