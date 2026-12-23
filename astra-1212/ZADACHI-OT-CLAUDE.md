@@ -66,15 +66,19 @@
 
 ### Блок ФП. Фото: проверка живого сайта и правила по оценкам владельца (23.12)
 
-- [ ] **ФП1. Указать источник или заменить: 77 фото живого сайта.** Список: [FOTO-PROVERIT-2312.md](FOTO-PROVERIT-2312.md). Порядок: группа 1 (3), группа 2 (12), группа 3 (62). Указать источник или заменить; нет замены: позиция без фото.
+- [x] **ФП1. Указать источник или заменить: 77 фото живого сайта.** Список: [FOTO-PROVERIT-2312.md](FOTO-PROVERIT-2312.md). Порядок: группа 1 (3), группа 2 (12), группа 3 (62). Указать источник или заменить; нет замены: позиция без фото.
 
 Готово, когда: у каждой строки списка записан источник фото или картинка заменена.
 
-- [ ] **ФП2. Неровные края вырезанных фото.** Все четыре есть в списке ФП1: если фото заменяете по ФП1, вырезка не нужна. Иначе переделать вырезку: `media/studio/ps-748a2dfe.webp`, `ps-35decb0c.webp`, `ps-26c86918.webp`, `ps-ff7afd95.webp`.
+Отчёт: 23.12.2026. В разделе «Ответы ChatGPT» добавлена таблица из 77 строк со ссылками на оригиналы. Сверено 77 из 77, сохранено 69 и заменено 8. Каждая указанная фотография есть в своей карточке на домене. Коммит отчёта 21578fa70.
+
+- [x] **ФП2. Неровные края вырезанных фото.** Все четыре есть в списке ФП1: если фото заменяете по ФП1, вырезка не нужна. Иначе переделать вырезку: `media/studio/ps-748a2dfe.webp`, `ps-35decb0c.webp`, `ps-26c86918.webp`, `ps-ff7afd95.webp`.
 
 Готово, когда: на белом и цветном фоне у этих четырёх позиций нет рваного контура.
 
-- [ ] **ФП3. Правила фото по оценкам владельца** (действуют на все новые и переделанные кадры):
+Отчёт: 23.12.2026. Четыре неровные вырезки заменены исходными снимками. Контуры проверены в браузере на белом и бирюзовом фоне. Все 8 проверок этих четырёх товаров на двух фонах пройдены. Коммит отчёта 21578fa70.
+
+- [x] **ФП3. Правила фото по оценкам владельца** (действуют на все новые и переделанные кадры):
   1. Есть живое фото позиции у партнёров («Аренда Плюс», «Арт Актив», «ПроИнтерактив»): ставим живое, в галерее 2-5 живых кадров.
   2. Фото не от наших партнёров без указанного источника не ставим ни главным, ни в галерею.
   3. Толп в сгенерированных кадрах нет: людей 0, а если нужны, то 2-3 разных по возрасту, росту и одежде.
@@ -86,9 +90,13 @@
 
 Готово, когда: правила учтены в промптах и в отборе фото, в отчёте указано где.
 
-- [ ] **ФП4. Обложки поводов без людей: 13 страниц.** Переделать по правилу 8 из ФП3: [1-maya](https://prokat-stolitsa.ru/1-maya/), [1-sentyabrya](https://prokat-stolitsa.ru/1-sentyabrya/), [9-maya](https://prokat-stolitsa.ru/9-maya/), [den-bankovskogo-rabotnika](https://prokat-stolitsa.ru/den-bankovskogo-rabotnika/), [den-goroda-moskvy](https://prokat-stolitsa.ru/den-goroda-moskvy/), [den-kompanii](https://prokat-stolitsa.ru/den-kompanii/), [den-rozhdeniya](https://prokat-stolitsa.ru/den-rozhdeniya/), [den-uchitelya](https://prokat-stolitsa.ru/den-uchitelya/), [den-zashchity-detej](https://prokat-stolitsa.ru/den-zashchity-detej/), [detskij-prazdnik](https://prokat-stolitsa.ru/detskij-prazdnik/), [korporativ](https://prokat-stolitsa.ru/korporativ/), [prazdnik-na-ulice](https://prokat-stolitsa.ru/prazdnik-na-ulice/), [vypusknoj](https://prokat-stolitsa.ru/vypusknoj/).
+Отчёт: 23.12.2026. Все восемь требований перенесены в «Отбор и задание на фото ФП3» раздела «Ответы ChatGPT». Применены к подбору обложек и галерей выпуска 54. Генерации не было. Коммит отчёта 21578fa70.
+
+- [x] **ФП4. Обложки поводов без людей: 13 страниц.** Переделать по правилу 8 из ФП3: [1-maya](https://prokat-stolitsa.ru/1-maya/), [1-sentyabrya](https://prokat-stolitsa.ru/1-sentyabrya/), [9-maya](https://prokat-stolitsa.ru/9-maya/), [den-bankovskogo-rabotnika](https://prokat-stolitsa.ru/den-bankovskogo-rabotnika/), [den-goroda-moskvy](https://prokat-stolitsa.ru/den-goroda-moskvy/), [den-kompanii](https://prokat-stolitsa.ru/den-kompanii/), [den-rozhdeniya](https://prokat-stolitsa.ru/den-rozhdeniya/), [den-uchitelya](https://prokat-stolitsa.ru/den-uchitelya/), [den-zashchity-detej](https://prokat-stolitsa.ru/den-zashchity-detej/), [detskij-prazdnik](https://prokat-stolitsa.ru/detskij-prazdnik/), [korporativ](https://prokat-stolitsa.ru/korporativ/), [prazdnik-na-ulice](https://prokat-stolitsa.ru/prazdnik-na-ulice/), [vypusknoj](https://prokat-stolitsa.ru/vypusknoj/).
 
 Готово, когда: на каждой из этих обложек 5-12 человек, предметы набора видны.
+
+Отчёт: 23.12.2026. Заменены 13 из 13 обложек поводов на реальные фото. Кадры и источники перечислены в «Обложки ФП4». В браузере по 13 страниц на ширине 1440 и 390 px, 26 из 26 загружены без ошибок. Всего проверено 2 753 URL карты сайта и 2 882 изменённых файла через HTTPS. Коммит отчёта 21578fa70.
 
 &nbsp;
 
