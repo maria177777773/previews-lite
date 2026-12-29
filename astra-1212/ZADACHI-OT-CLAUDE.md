@@ -98,6 +98,53 @@
 
 Отчёт: 23.12.2026. Заменены 13 из 13 обложек поводов на реальные фото. Кадры и источники перечислены в «Обложки ФП4». В браузере по 13 страниц на ширине 1440 и 390 px, 26 из 26 загружены без ошибок. Всего проверено 2 753 URL карты сайта и 2 882 изменённых файла через HTTPS. Коммит отчёта 21578fa70.
 
+- [ ] **ФП5. Снять 23 фото без подтверждённого источника, у 13 записать источник.** Список ниже. Это решение владельца от 30.11: кадр из неразрешённого источника не ставим ни главным, ни в галерею, без живой замены позиция идёт без фото. Снятые кадры убрать с карточки, плиток, из разметки и `sitemap-images.xml`; если тот же файл стоит в галерее другой позиции, убрать и там. Следующая сборка не должна вернуть их обратно.
+
+  29.12 все 36 кадров на живом сайте те же, что 28.12 (сверка по SHA-256).
+
+  Оставить и записать источник, тот же кадр есть у партнёра (13):
+  - №6 [Барная стойка "Бочка"](https://prokat-stolitsa.ru/katalog/kejtering/barnaya-stoyka-bochka/): https://pro-interactive.ru/netcat_files/multifile/160/35642/bar_bochka6.jpg
+  - №10 [Кресло для президиума Oslo White](https://prokat-stolitsa.ru/katalog/mebel/kreslo-dlya-prezidiuma-oslo-white/): https://www.art-active24.ru/images/upload/kreslo-dlya-prezidiuma-oslo-white2.jpg
+  - №16 [Диван Florence Knoll Wood White](https://prokat-stolitsa.ru/katalog/mebel/divan-florence-knoll-wood-white/): https://pro-interactive.ru/netcat_files/multifile/160/57558/divan-florence-knoll-wood-white-1-wpcf_620x620_result.jpg
+  - №17 [Тент палатка "Домик" 2,5х2,5](https://prokat-stolitsa.ru/katalog/shatry/tent-palatka-domik-2-5x2-5/): https://www.art-active24.ru/images/upload/tent-palatka-domik-25x25-m3.jpg
+  - №18 [Надувной диван](https://prokat-stolitsa.ru/katalog/attrakciony/naduvnoy-divan/): https://arenda-attrakcionov.ru/images/upload/lamzac-ava.jpg
+  - №20 [Шатер Павильон 8х10](https://prokat-stolitsa.ru/katalog/shatry/shater-pavil-on-8x10/): https://www.art-active24.ru/images/upload/shater-pavilon-standart-8-10_1.jpg
+  - №24 [Кресло Nottingham Brown](https://prokat-stolitsa.ru/katalog/mebel/kreslo-nottingham-brown/): https://www.art-active24.ru/images/upload/kreslo-nottingham-brown2.jpg
+  - №27 [Шатер Кайт 4х4 черный](https://prokat-stolitsa.ru/katalog/shatry/shater-kayt-4x4-chernyy/): https://pro-interactive.ru/netcat_files/multifile/160/42715/preview_4x4_Black.jpg
+  - №34 [Шкаф для раздевалки](https://prokat-stolitsa.ru/katalog/mebel/shkaf-dlya-razdevalki/): https://www.art-active24.ru/images/upload/shkaf-dlya-razdevalki-art-2023-new-1.jpg
+  - №44 [Холодильная витрина 450 л](https://prokat-stolitsa.ru/katalog/kejtering/holodil-naya-vitrina-450-l/): https://arenda-attrakcionov.ru/images/upload/1176_r7629.jpg
+  - №45 [Кресло Белое](https://prokat-stolitsa.ru/katalog/mebel/kreslo-beloe/): https://arenda-attrakcionov.ru/images/upload/kreslo.jpg
+  - №53 [Вешалка напольная Minimal White Vers.1](https://prokat-stolitsa.ru/katalog/mebel/veshalka-napol-naya-minimal-white-vers-1/): https://arenda-attrakcionov.ru/images/upload/veshalka-napolnaya-minimal-whate-vers1.jpg
+  - №56 [Вешалка напольная Minimal White Vers.2](https://prokat-stolitsa.ru/katalog/mebel/veshalka-napol-naya-minimal-white-vers-2/): https://arenda-attrakcionov.ru/images/upload/veshalka-napolnaya-minimal-whate-vers2.jpg
+  - №56: у партнёров 120 × 40 × 175 см, в нашей карточке 120 × 48 × 175 см. Размер без замера не менять, отметить в отчёте.
+
+  Снять фото, кадра у партнёра не нашли (23). Замена только кадром партнёра той же модели и размера. «Ждёт выбора»: замена уже показана владельцу, сами не подбирайте.
+  - №1 [Шатер Пагода "Прозрачный" 5х5](https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-prozrachnyy-5x5/): https://prokat-stolitsa.ru/media/studio18/ps-6a9f4ffe.webp (ждёт выбора)
+  - №4 [Шатёр Односкатный из ферм 4х3 Металлик](https://prokat-stolitsa.ru/katalog/shatry/shater-odnoskatnyy-iz-ferm-4x3-metallik/): https://prokat-stolitsa.ru/media/studio18/ps-9b2cdc3b.webp (искать у партнёра)
+  - №5 [Светящийся куб с нишей](https://prokat-stolitsa.ru/katalog/mebel/svetyaschiysya-kub-s-nishey/): https://prokat-stolitsa.ru/media/studio18/ps-57e20696.webp (искать у партнёра)
+  - №11 [Лампа-колонна LED](https://prokat-stolitsa.ru/katalog/svet/lampa-kolonna-led/): https://prokat-stolitsa.ru/media/studio18/ps-804eb1fe.webp (искать у партнёра)
+  - №12 [Шатёр Односкатный из ферм 6х4 Черный](https://prokat-stolitsa.ru/katalog/shatry/shater-odnoskatnyy-iz-ferm-6x4-chernyy/): https://prokat-stolitsa.ru/media/studio18/ps-46ad9293.webp (искать у партнёра)
+  - №13 [Шатёр «Арочный» из ферм 6х4 Металлик](https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-iz-ferm-6x4-metallik/): https://prokat-stolitsa.ru/media/studio18/ps-de113281.webp (искать у партнёра)
+  - №15 [Шатер Пагода-павильон 5х5](https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-pavil-on-5x5/): https://prokat-stolitsa.ru/media/studio18/ps-6e6073a4.webp (ждёт выбора)
+  - №19 [Торс мужской удлинённый с головой](https://prokat-stolitsa.ru/katalog/mebel/tors-muzhskoy-udlinennyy-s-golovoy/): https://prokat-stolitsa.ru/media/studio18/ps-a6273ae9.webp (ждёт выбора)
+  - №22 [Шатер сфера 6x6](https://prokat-stolitsa.ru/katalog/shatry/shater-sfera-6x6/): https://prokat-stolitsa.ru/media/studio18/ps-375bf721.webp (искать у партнёра)
+  - №26 [Шатер Пагода 2х2](https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-2x2/): https://prokat-stolitsa.ru/media/studio18/ps-7481e0a7.webp (искать у партнёра)
+  - №29 [Шатер шестигранный "Свадебный" 10х8](https://prokat-stolitsa.ru/katalog/shatry/shater-shestigrannyy-svadebnyy-10x8/): https://prokat-stolitsa.ru/media/studio18/ps-de0a6317.webp (искать у партнёра)
+  - №32 [Елочка с подсветкой](https://prokat-stolitsa.ru/katalog/svet/elochka-s-podsvetkoy/): https://prokat-stolitsa.ru/media/studio18/ps-f5dcc3a6.webp (ждёт выбора)
+  - №33 [Диван Cyber двухместный белый](https://prokat-stolitsa.ru/katalog/mebel/divan-cyber-dvuhmestnyy-belyy/): https://prokat-stolitsa.ru/media/studio18/ps-a7d95197.webp (искать у партнёра)
+  - №37 [Локер на 12 ячеек](https://prokat-stolitsa.ru/katalog/mebel/loker-na-12-yacheek/): https://prokat-stolitsa.ru/media/studio18/ps-216f5622.webp (ждёт выбора)
+  - №38 [Пуф Геометрия белый](https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/): https://prokat-stolitsa.ru/media/studio18/ps-0486f466.webp (ждёт выбора)
+  - №48 [Зеркало с лампочками Стилиссимо](https://prokat-stolitsa.ru/katalog/mebel/zerkalo-s-lampochkami-stilissimo/): https://prokat-stolitsa.ru/media/studio18/ps-c36879b7.webp (ждёт выбора)
+  - №49 [Тент палатка "Вестерн" 5х2,5](https://prokat-stolitsa.ru/katalog/shatry/tent-palatka-vestern-5x2-5/): https://prokat-stolitsa.ru/media/studio18/ps-1ea34c84.webp (искать у партнёра)
+  - №50 [Примерочная кабинка](https://prokat-stolitsa.ru/katalog/mebel/primerochnaya-kabinka/): https://prokat-stolitsa.ru/media/studio18/ps-6917c294.webp (искать у партнёра)
+  - №51 [Кресло Liam Beige](https://prokat-stolitsa.ru/katalog/mebel/kreslo-liam-beige/): https://prokat-stolitsa.ru/media/studio18/ps-035045cd.webp (ждёт выбора)
+  - №52 [Зеркало напольное на колёсах](https://prokat-stolitsa.ru/katalog/mebel/zerkalo-napol-noe-na-kolesah/): https://prokat-stolitsa.ru/media/studio18/ps-ffb3d461.webp (ждёт выбора)
+  - №54 [Диван Chesterfield Classic трехместный](https://prokat-stolitsa.ru/katalog/mebel/divan-chesterfield-classic-trehmestnyy/): https://prokat-stolitsa.ru/media/studio18/ps-43efeefc.webp (искать у партнёра)
+  - №55 [Барная стойка из паллет](https://prokat-stolitsa.ru/katalog/kejtering/barnaya-stoyka-iz-pallet/): https://prokat-stolitsa.ru/media/studio18/ps-3f46c697.webp (ждёт выбора)
+  - №58 [Вешалка напольная Tjusig](https://prokat-stolitsa.ru/katalog/mebel/veshalka-napol-naya-tjusig/): https://prokat-stolitsa.ru/media/studio18/ps-f3e1666f.webp (искать у партнёра)
+
+Готово, когда: на домене ни один из 23 файлов не отдаётся в HTML и в карте изображений, у 13 позиций записан источник.
+
 &nbsp;
 
 ### Блок А. Ошибки против решений владельца
