@@ -1,0 +1,2504 @@
+[
+  {
+    "width": 390,
+    "id": 6,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-ce58162a-57dfcb8587.jpg",
+        "mode": "original",
+        "alt": "VR Хоккей",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 7,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-cf85a387-c7ef5f2abe.jpg",
+        "mode": "blur",
+        "alt": "Аэробейсбол",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-cf85a387-c7ef5f2abe.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-cf85a387-ce10ee1ff0.jpg",
+        "mode": "cover",
+        "alt": "Аэробейсбол, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 8,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-435ed1af-850daafac5.jpg",
+        "mode": "original",
+        "alt": "Баланс борд",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 11,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-313116b1-8887b9de4e.jpg",
+        "mode": "cover",
+        "alt": "Волейбол командный",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 100%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-313116b1-eb066f79c3.jpg",
+        "mode": "blur",
+        "alt": "Волейбол командный, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-313116b1-eb066f79c3.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 13,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-1774fce6-6dc767da1e.jpg",
+        "mode": "original",
+        "alt": "Дойная коза",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 15,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-d8524a28-b092cf21f6.jpg",
+        "mode": "blur",
+        "alt": "Лабиринт круглый",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-d8524a28-b092cf21f6.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-d8524a28-08417f00bd.jpg",
+        "mode": "blur",
+        "alt": "Лабиринт круглый, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-d8524a28-08417f00bd.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 18,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-51b0a9d4-71847a44a7.jpg",
+        "mode": "blur",
+        "alt": "Силомер «Велосипед»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-51b0a9d4-71847a44a7.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 19,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-88efa5a7-1844203008.jpg",
+        "mode": "original",
+        "alt": "Силомер «Герман»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 22,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-790d792f-982d37cc2b.jpg",
+        "mode": "original",
+        "alt": "Силомер «Футбол»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-790d792f-95dff4a1cf.jpg",
+        "mode": "cover",
+        "alt": "Силомер «Футбол», фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 23,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-1f1536a3-83c002b250.jpg",
+        "mode": "cover",
+        "alt": "Силомер «Хоккей»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "100% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 25,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-e55c2c53-aeb5440d44.jpg",
+        "mode": "original",
+        "alt": "Теннис «Мини понг»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-e55c2c53-a396c32400.jpg",
+        "mode": "original",
+        "alt": "Теннис «Мини понг», фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 27,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-98d77726-f13fb1c140.jpg",
+        "mode": "original",
+        "alt": "Шаффлборд (Шайборд)",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 55%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-98d77726-2153880995.jpg",
+        "mode": "original",
+        "alt": "Шаффлборд (Шайборд), фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 29,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-cd8faa61-560d3e893a.jpg",
+        "mode": "original",
+        "alt": "Ноутбук HP 6910P",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 32,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-306b4fc7-ad306ce151.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-306b4fc7-a00ef9c727.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-306b4fc7-c7cbbcb5ba.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11, фото 3",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 33,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-18cd7322-6ad94ac6e8.jpg",
+        "mode": "blur",
+        "alt": "Принтер Brother DCP-L2550DW",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-18cd7322-6ad94ac6e8.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 34,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-4c6b1171-e4c6182bf8.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          224.5,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-4c6b1171-1300ead318.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-4c6b1171-74a874b9cc.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D, фото 3",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 35,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-dc1744d5-c27a4809a3.jpg",
+        "mode": "original",
+        "alt": "Принтер Brother HL-L2320D",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 36,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-884606fd-4a4d03e7f9.jpg",
+        "mode": "white",
+        "alt": "Принтер Canon imageCLASS LBP6030w",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-884606fd-bec9ad1151.jpg",
+        "mode": "white",
+        "alt": "Принтер Canon imageCLASS LBP6030w, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 37,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-70b34c42-0dd78b44d6.jpg",
+        "mode": "blur",
+        "alt": "Принтер Canon imageCLASS MF445dw",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-70b34c42-0dd78b44d6.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-70b34c42-d413539f47.jpg",
+        "mode": "original",
+        "alt": "Принтер Canon imageCLASS MF445dw, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 40,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-2ecd8be0-9c1985f616.jpg",
+        "mode": "original",
+        "alt": "Принтер HP LaserJet Pro M102w",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-2ecd8be0-95db90dd94.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M102w, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 42,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-f1f4317c-9dcc4ecf05.jpg",
+        "mode": "original",
+        "alt": "Принтер HP LaserJet Pro M203dw",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          224.234375,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 43,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-0b5026ee-471532c0de.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M404n",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-0b5026ee-1c1b558260.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M404n, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 45,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-c0ceb198-9e622e22c3.jpg",
+        "mode": "original",
+        "alt": "Принтер Samsung Xpress M2070W",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 47,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-5c5873f7-f47fd57be0.jpg",
+        "mode": "white",
+        "alt": "Проектор Barco RLM W14",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-5c5873f7-ca3c271d3a.jpg",
+        "mode": "white",
+        "alt": "Проектор Barco RLM W14, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 48,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-b623475b-a8c9b30307.jpg",
+        "mode": "original",
+        "alt": "Проектор Sanyo PLC-XF45",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 53,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-2708d6c5-2391a80c29.jpg",
+        "mode": "original",
+        "alt": "Объёмные цифры «28»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-2708d6c5-766bd860ca.jpg",
+        "mode": "cover",
+        "alt": "Объёмные цифры «40»",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 78%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 57,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-fa677c57-e924ec87f1.jpg",
+        "mode": "original",
+        "alt": "Бойлер с системой для варки кофе",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 59,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-19389327-4ea1e5fbf8.jpg",
+        "mode": "original",
+        "alt": "Шумовка",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          298.96875,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 62,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-d594f553-f2b27c4a49.jpg",
+        "mode": "original",
+        "alt": "Арочная сцена 10х8 м металлик",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 76,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-5e1b6d47-328267294d.jpg",
+        "mode": "blur",
+        "alt": "Подиум 6х7",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-5e1b6d47-328267294d.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 84,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-bd27236c-c4fb803ed2.jpg",
+        "mode": "original",
+        "alt": "Подиум “Круглый” D=2 м",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 94,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-de8273b2-04bef26dca.jpg",
+        "mode": "original",
+        "alt": "Баллон с пропаном 24л для газового обогревателя",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-de8273b2-c9fffa8109.jpg",
+        "mode": "cover",
+        "alt": "Баллон с пропаном 24л для газового обогревателя, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 80%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "id": 95,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-20ef616e-627d0c880c.jpg",
+        "mode": "white",
+        "alt": "Караоке-машина",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          398.625,
+          224.234375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-20ef616e-fdd92915c8.jpg",
+        "mode": "white",
+        "alt": "Караоке-машина, фото 2",
+        "box": [
+          358.796875,
+          298.984375
+        ],
+        "image": [
+          358.796875,
+          298.984375
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 6,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-ce58162a-57dfcb8587.jpg",
+        "mode": "original",
+        "alt": "VR Хоккей",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 7,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-cf85a387-c7ef5f2abe.jpg",
+        "mode": "blur",
+        "alt": "Аэробейсбол",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-cf85a387-c7ef5f2abe.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-cf85a387-ce10ee1ff0.jpg",
+        "mode": "cover",
+        "alt": "Аэробейсбол, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 8,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-435ed1af-850daafac5.jpg",
+        "mode": "original",
+        "alt": "Баланс борд",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 11,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-313116b1-8887b9de4e.jpg",
+        "mode": "cover",
+        "alt": "Волейбол командный",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 100%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-313116b1-eb066f79c3.jpg",
+        "mode": "blur",
+        "alt": "Волейбол командный, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-313116b1-eb066f79c3.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 13,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-1774fce6-6dc767da1e.jpg",
+        "mode": "original",
+        "alt": "Дойная коза",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 15,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-d8524a28-b092cf21f6.jpg",
+        "mode": "blur",
+        "alt": "Лабиринт круглый",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-d8524a28-b092cf21f6.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-d8524a28-08417f00bd.jpg",
+        "mode": "blur",
+        "alt": "Лабиринт круглый, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-d8524a28-08417f00bd.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 18,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-51b0a9d4-71847a44a7.jpg",
+        "mode": "blur",
+        "alt": "Силомер «Велосипед»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-51b0a9d4-71847a44a7.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 19,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-88efa5a7-1844203008.jpg",
+        "mode": "original",
+        "alt": "Силомер «Герман»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 22,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-790d792f-982d37cc2b.jpg",
+        "mode": "original",
+        "alt": "Силомер «Футбол»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-790d792f-95dff4a1cf.jpg",
+        "mode": "cover",
+        "alt": "Силомер «Футбол», фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 23,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-1f1536a3-83c002b250.jpg",
+        "mode": "cover",
+        "alt": "Силомер «Хоккей»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "100% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 25,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-e55c2c53-aeb5440d44.jpg",
+        "mode": "original",
+        "alt": "Теннис «Мини понг»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-e55c2c53-a396c32400.jpg",
+        "mode": "original",
+        "alt": "Теннис «Мини понг», фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 27,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-98d77726-f13fb1c140.jpg",
+        "mode": "original",
+        "alt": "Шаффлборд (Шайборд)",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 55%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-98d77726-2153880995.jpg",
+        "mode": "original",
+        "alt": "Шаффлборд (Шайборд), фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 29,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-cd8faa61-560d3e893a.jpg",
+        "mode": "original",
+        "alt": "Ноутбук HP 6910P",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 32,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-306b4fc7-ad306ce151.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-306b4fc7-a00ef9c727.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-306b4fc7-c7cbbcb5ba.jpg",
+        "mode": "white",
+        "alt": "Ноутбук Packard Bell Easynote TS11, фото 3",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 33,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-18cd7322-6ad94ac6e8.jpg",
+        "mode": "blur",
+        "alt": "Принтер Brother DCP-L2550DW",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-18cd7322-6ad94ac6e8.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 34,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-4c6b1171-e4c6182bf8.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          411.71875,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-4c6b1171-1300ead318.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-4c6b1171-74a874b9cc.jpg",
+        "mode": "white",
+        "alt": "Принтер Brother HL-L2300D, фото 3",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 35,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-dc1744d5-c27a4809a3.jpg",
+        "mode": "original",
+        "alt": "Принтер Brother HL-L2320D",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 36,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-884606fd-4a4d03e7f9.jpg",
+        "mode": "white",
+        "alt": "Принтер Canon imageCLASS LBP6030w",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-884606fd-bec9ad1151.jpg",
+        "mode": "white",
+        "alt": "Принтер Canon imageCLASS LBP6030w, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 37,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-70b34c42-0dd78b44d6.jpg",
+        "mode": "blur",
+        "alt": "Принтер Canon imageCLASS MF445dw",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-70b34c42-0dd78b44d6.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-70b34c42-d413539f47.jpg",
+        "mode": "original",
+        "alt": "Принтер Canon imageCLASS MF445dw, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 40,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-2ecd8be0-9c1985f616.jpg",
+        "mode": "original",
+        "alt": "Принтер HP LaserJet Pro M102w",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-2ecd8be0-95db90dd94.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M102w, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 42,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-f1f4317c-9dcc4ecf05.jpg",
+        "mode": "original",
+        "alt": "Принтер HP LaserJet Pro M203dw",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          411.21875,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 43,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-0b5026ee-471532c0de.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M404n",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-0b5026ee-1c1b558260.jpg",
+        "mode": "white",
+        "alt": "Принтер HP LaserJet Pro M404n, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 45,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-c0ceb198-9e622e22c3.jpg",
+        "mode": "original",
+        "alt": "Принтер Samsung Xpress M2070W",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 47,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-5c5873f7-f47fd57be0.jpg",
+        "mode": "white",
+        "alt": "Проектор Barco RLM W14",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-5c5873f7-ca3c271d3a.jpg",
+        "mode": "white",
+        "alt": "Проектор Barco RLM W14, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 48,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-b623475b-a8c9b30307.jpg",
+        "mode": "original",
+        "alt": "Проектор Sanyo PLC-XF45",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 53,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-2708d6c5-2391a80c29.jpg",
+        "mode": "original",
+        "alt": "Объёмные цифры «28»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-2708d6c5-766bd860ca.jpg",
+        "mode": "cover",
+        "alt": "Объёмные цифры «40»",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 78%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 57,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-fa677c57-e924ec87f1.jpg",
+        "mode": "original",
+        "alt": "Бойлер с системой для варки кофе",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 59,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-19389327-4ea1e5fbf8.jpg",
+        "mode": "original",
+        "alt": "Шумовка",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          548.28125,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 62,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-d594f553-f2b27c4a49.jpg",
+        "mode": "original",
+        "alt": "Арочная сцена 10х8 м металлик",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 76,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-5e1b6d47-328267294d.jpg",
+        "mode": "blur",
+        "alt": "Подиум 6х7",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "url(\"https://prokat-stolitsa.ru/media/p2-2912/ps-5e1b6d47-328267294d.jpg\")",
+        "blur": "blur(14px)",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 84,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-bd27236c-c4fb803ed2.jpg",
+        "mode": "original",
+        "alt": "Подиум “Круглый” D=2 м",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 94,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-de8273b2-04bef26dca.jpg",
+        "mode": "original",
+        "alt": "Баллон с пропаном 24л для газового обогревателя",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-de8273b2-c9fffa8109.jpg",
+        "mode": "cover",
+        "alt": "Баллон с пропаном 24л для газового обогревателя, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "cover",
+        "filter": "none",
+        "position": "50% 80%",
+        "mix": "normal",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "id": 95,
+    "views": [
+      {
+        "src": "media/p2-2912/ps-20ef616e-627d0c880c.jpg",
+        "mode": "white",
+        "alt": "Караоке-машина",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          731.046875,
+          411.21875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      },
+      {
+        "src": "media/p2-2912/ps-20ef616e-fdd92915c8.jpg",
+        "mode": "white",
+        "alt": "Караоке-машина, фото 2",
+        "box": [
+          657.96875,
+          548.296875
+        ],
+        "image": [
+          657.96875,
+          548.296875
+        ],
+        "fit": "contain",
+        "filter": "none",
+        "position": "50% 50%",
+        "mix": "multiply",
+        "bg": "none",
+        "blur": "none",
+        "overflow": 0
+      }
+    ],
+    "errors": []
+  }
+]

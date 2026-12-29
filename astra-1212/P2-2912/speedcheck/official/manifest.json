@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "node": "v24.15.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "os": "25.6.0",
+    "cores": 10,
+    "repeat": 15,
+    "perms": [
+      "AC"
+    ],
+    "threshold": 50,
+    "started": "2026-12-29T18:04:43.375Z",
+    "listBytes": 62132,
+    "chromium": "151.0.7922.34",
+    "end": "2026-12-29T18:05:18.455Z"
+  },
+  "assets": {
+    "A": {
+      "source": "../finish/combined/origin/ploshchadki/index.html",
+      "sha256": "5ff854b3c2c8fe1c646e3bb719d8492c232391666548a82c1db0a38bc46bd84f",
+      "raw": 49849,
+      "encoded": 10665,
+      "gzip": true
+    },
+    "C": {
+      "source": "patch/ploshchadki/index.html",
+      "sha256": "bf443b5eeb4005d08cd4e27f20a9e7fb7951cf0872ab5f80b76a65e880472c5c",
+      "raw": 114143,
+      "encoded": 23758,
+      "gzip": true
+    },
+    "/venues.json": {
+      "source": "../venues/origin/venues.json",
+      "sha256": "52cf7c2113c2015ee9374027c52c32a7f5913cf51ad366e2b7c771799a1c4f2e",
+      "raw": 853664,
+      "encoded": 156613,
+      "gzip": true
+    },
+    "/home.css": {
+      "source": "../gallery/base/home.css",
+      "sha256": "60e3f90dc5233b8a6ceeefcba837f1b610d12f30f10252d5f9050a02151cd714",
+      "raw": 29711,
+      "encoded": 7901,
+      "gzip": true
+    },
+    "/speed39.css": {
+      "source": "../gallery/base/speed39.css",
+      "sha256": "fed8bc09db81b9bc3e01d43d46e4efea0d9a245f58f49c931b8d9111fa28c975",
+      "raw": 3519,
+      "encoded": 1209,
+      "gzip": true
+    },
+    "/venues38.css": {
+      "source": "../gallery/base/venues38.css",
+      "sha256": "20efcb22667eac626861e33840ff04d00a12aab697b61a7693f1f48411d4067b",
+      "raw": 10935,
+      "encoded": 2745,
+      "gzip": true
+    },
+    "/seats.css": {
+      "source": "../gallery/base/seats.css",
+      "sha256": "68edd2fe197b9ba0e83e1dcf0cf0a1a537f11217c24cad8233345c0383b5691a",
+      "raw": 9255,
+      "encoded": 2783,
+      "gzip": true
+    },
+    "/venues39.css": {
+      "source": "../gallery/base/venues39.css",
+      "sha256": "78ece6ee898dce86421a59560927cbfc3a1588c399706a19d89050bad5641aea",
+      "raw": 6527,
+      "encoded": 2041,
+      "gzip": true
+    },
+    "/finish42.css": {
+      "source": "../gallery/base/finish42.css",
+      "sha256": "38897f953b99d522938533799e2cff1de85290f4bbcef11e0c30301c39cf72ed",
+      "raw": 27260,
+      "encoded": 7173,
+      "gzip": true
+    },
+    "/halls54.css": {
+      "source": "../gallery/base/halls54.css",
+      "sha256": "3ddb81fb5f47f8be01b1b2fc4abbd251e5676c0812de29f25f531cc139be6eaa",
+      "raw": 3239,
+      "encoded": 1168,
+      "gzip": true
+    },
+    "/refine.css": {
+      "source": "../gallery/base/refine.css",
+      "sha256": "79d3996801d5caff77238424428a97d7327abec22b02e68df0da84f5e691ea77",
+      "raw": 13584,
+      "encoded": 4041,
+      "gzip": true
+    },
+    "/venues156.css": {
+      "source": "../venues/origin/venues156.css",
+      "sha256": "c06da21abb28bd5fc42d230513256d41a3dfa243d7946da1946e51050f0faec8",
+      "raw": 6100,
+      "encoded": 1716,
+      "gzip": true
+    },
+    "/range163.css": {
+      "source": "../gallery/base/range163.css",
+      "sha256": "6cec5211c500fb132ae6b8aaf63abb8c3196739bff831e7064cecf5d73d0118c",
+      "raw": 5558,
+      "encoded": 1705,
+      "gzip": true
+    },
+    "/media/rubik.woff2": {
+      "source": "../../v56release/site/media/rubik.woff2",
+      "sha256": "5347576e9a761612bda8e95b8b1b5088bd426de736ac87ecac7cf8119a1b0cea",
+      "raw": 45756,
+      "encoded": 45756,
+      "gzip": false
+    },
+    "/assets/l0.svg": {
+      "source": "../../v56release/site/assets/l0.svg",
+      "sha256": "e146a6cfaae247ec88487d082a582a6d2bb250a443e51be1c25a919a0e6a6667",
+      "raw": 10107,
+      "encoded": 2326,
+      "gzip": true
+    },
+    "/v15.css": {
+      "source": "../gallery/base/v15.css",
+      "sha256": "d3485f76a2f61b47ad0488f62f5db5ae2019736dad38cb364be341c61a1301c1",
+      "raw": 146341,
+      "encoded": 32270,
+      "gzip": true
+    },
+    "/stock.js": {
+      "source": "../gallery/base/stock.js",
+      "sha256": "465e2d43cd6c36f6658f0ee102b59d16ee5070da4cc4ee3a5f8479b42fe50903",
+      "raw": 506022,
+      "encoded": 113472,
+      "gzip": true
+    },
+    "/calendar.js": {
+      "source": "../gallery/base/calendar.js",
+      "sha256": "b48d4c518dee1528f3e68b6a4d3af98efeae590b8160eb70226a0890b62380ae",
+      "raw": 2001,
+      "encoded": 1006,
+      "gzip": true
+    },
+    "/revision.js": {
+      "source": "../gallery/base/revision.js",
+      "sha256": "3d17c398c6e1b86e90c926c841cb966594291519e256d1aaca50c47e1f8e2e25",
+      "raw": 17627,
+      "encoded": 5531,
+      "gzip": true
+    },
+    "/view.js": {
+      "source": "../gallery/base/view.js",
+      "sha256": "960ce1856aaaf393b3b19f7e97db3a26ab3f0fcd71db4c5a3d70b363d7721591",
+      "raw": 417458,
+      "encoded": 109327,
+      "gzip": true
+    },
+    "/home.js": {
+      "source": "../gallery/base/home.js",
+      "sha256": "b3403c3643098390f361cba55dffde331e216341be306e0989e6b2ded2a25d70",
+      "raw": 68571,
+      "encoded": 25380,
+      "gzip": true
+    },
+    "/service39.css": {
+      "source": "../gallery/base/service39.css",
+      "sha256": "cdfca3a34d29f9342266fc63c5996cedff34f1558d65219d5216e84aca1e6d16",
+      "raw": 2313,
+      "encoded": 1004,
+      "gzip": true
+    },
+    "/interactions.js": {
+      "source": "../gallery/base/interactions.js",
+      "sha256": "a8ca64d8f5cfa761a534c8db9f2d559c1d8aaa19d4fdbea9feb82b90ca21b2d3",
+      "raw": 99355,
+      "encoded": 32759,
+      "gzip": true
+    },
+    "/seats.js": {
+      "source": "../gallery/base/seats.js",
+      "sha256": "881eb873956c78355900fce18ca798764950a40ffedaad38e31c1ad63e8a6720",
+      "raw": 17756,
+      "encoded": 7017,
+      "gzip": true
+    },
+    "/phone39.js": {
+      "source": "../gallery/base/phone39.js",
+      "sha256": "26762f8c67472553c9d5cc081828cc44aa16c9066feddc974e83e28d67ba6e34",
+      "raw": 2648,
+      "encoded": 1319,
+      "gzip": true
+    },
+    "/speed39.js": {
+      "source": "../gallery/base/speed39.js",
+      "sha256": "53d4fc697db7c601a2262c74c9b7fa0b2851c9e4f34e782a583094abb21ea9d6",
+      "raw": 9528,
+      "encoded": 4122,
+      "gzip": true
+    },
+    "/venues156.js": {
+      "source": "../venues/origin/venues156.js",
+      "sha256": "069de543c6b75d99b462cbc4969d2c65f74976192346973ac2795f773886b543",
+      "raw": 40605,
+      "encoded": 15151,
+      "gzip": true
+    },
+    "/venuephotos/loft-ogyust-roden.webp": {
+      "source": "../../v56release/site/venuephotos/loft-ogyust-roden.webp",
+      "sha256": "5209d528fbb15d6a69e9982f29f0a2a6451aa57cdc77cef1b0cae1832dce2ccd",
+      "raw": 48024,
+      "encoded": 48024,
+      "gzip": false
+    },
+    "/venuephotos/banketnyy-zal-40y-meridian.webp": {
+      "source": "../../v56release/site/venuephotos/banketnyy-zal-40y-meridian.webp",
+      "sha256": "b52a6677c3e02de42a6d47e4da8d685b8b77684517b4c208f3325c3cee2c9efc",
+      "raw": 50278,
+      "encoded": 50278,
+      "gzip": false
+    },
+    "/media/nunito39.woff2": {
+      "source": "../../v56release/site/media/nunito39.woff2",
+      "sha256": "16485608e8534aaeabd46c18b86893f99243a8349c853f2f54db2fe0490667cb",
+      "raw": 48560,
+      "encoded": 48560,
+      "gzip": false
+    },
+    "/media/size39/51e6a73af1487582-320.webp": {
+      "source": "../../v56release/site/media/size39/51e6a73af1487582-320.webp",
+      "sha256": "0e50f884eb09cc5bb957f71e4cbf6434558d9d02fc67c7e279c6611ad3d630e6",
+      "raw": 13864,
+      "encoded": 13864,
+      "gzip": false
+    },
+    "/venuephotos/geo-loft.webp": {
+      "source": "../../v56release/site/venuephotos/geo-loft.webp",
+      "sha256": "2a581f6724d0f7d149c3ebbd2beed2b07095bd04fec59d2f0014aa19296a64d6",
+      "raw": 55830,
+      "encoded": 55830,
+      "gzip": false
+    },
+    "/venuephotos/usadba-vasilchikovyh-na-bnikitskoy.webp": {
+      "source": "../../v56release/site/venuephotos/usadba-vasilchikovyh-na-bnikitskoy.webp",
+      "sha256": "092286596be6a2831cfbafecfd0b52d5110ec7b9d9b325953d0056bc4dc330ec",
+      "raw": 45206,
+      "encoded": 45206,
+      "gzip": false
+    },
+    "/venuephotos/usadba-zubovyh.webp": {
+      "source": "../../v56release/site/venuephotos/usadba-zubovyh.webp",
+      "sha256": "0cd96a0ffeefc4607fee6f45de998a89b08181737c2f97f140d5174a11694247",
+      "raw": 43880,
+      "encoded": 43880,
+      "gzip": false
+    },
+    "/venuephotos/loftprostranstvo-parallel.webp": {
+      "source": "../../v56release/site/venuephotos/loftprostranstvo-parallel.webp",
+      "sha256": "ad9144041018fe7b41a526af82786dd5ccf298b2cec0de1f209c01442934ec08",
+      "raw": 55552,
+      "encoded": 55552,
+      "gzip": false
+    },
+    "/media/size39/b52a6677c3e02de4-320.webp": {
+      "source": "../../v56release/site/media/size39/b52a6677c3e02de4-320.webp",
+      "sha256": "54400b6d8367c66e0d1c033bbddc2cfce743ef7ba94fedbf0fb0ec0cb45a8854",
+      "raw": 12338,
+      "encoded": 12338,
+      "gzip": false
+    },
+    "/media/size39/6650272cf0b7347d-320.webp": {
+      "source": "../../v56release/site/media/size39/6650272cf0b7347d-320.webp",
+      "sha256": "854fd9735840480ee0a6117d36b50696566ddf3290bd7577c32051a69752036f",
+      "raw": 3500,
+      "encoded": 3500,
+      "gzip": false
+    },
+    "/media/size39/7b1c3a0db4e3c3b4-320.webp": {
+      "source": "../../v56release/site/media/size39/7b1c3a0db4e3c3b4-320.webp",
+      "sha256": "071367472047da0b8730bf17a88bdd1951a19c5c7cd38c058b57faf1c1668b0d",
+      "raw": 22390,
+      "encoded": 22390,
+      "gzip": false
+    },
+    "/media/brand133/roll.webp": {
+      "source": "../../v225/tent/media/brand133/roll.webp",
+      "sha256": "85e96e710190c380f1a2f01fb4cbb1cecb7136d7f02765d475b6ca7f127f3444",
+      "raw": 10292,
+      "encoded": 10292,
+      "gzip": false
+    },
+    "/media/v14/telegram.svg": {
+      "source": "../../v56release/site/media/v14/telegram.svg",
+      "sha256": "7b080be41fce3ff2ffec2d7d8cadfe4c07a3f22991b96f9226939b0215897355",
+      "raw": 351,
+      "encoded": 263,
+      "gzip": true
+    },
+    "/media/v14/max.svg": {
+      "source": "../../v56release/site/media/v14/max.svg",
+      "sha256": "37a78f8eadac9d391dc0762f3e6eb872bab34d3c3e939af0d7c1a88d889a3a6b",
+      "raw": 1201,
+      "encoded": 693,
+      "gzip": true
+    }
+  }
+}

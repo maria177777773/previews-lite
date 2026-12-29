@@ -1,0 +1,49 @@
+[
+  {
+    "path": "katalog/generatory/index.html",
+    "before": "6cdf60ce693c5fafb2daf40932370683fd99609c495f906988b6c238a9ce86b3",
+    "after": "bc75e4367e083bd61e8c6dfc79f47f0ba4b7ab61aa673698f5b4457175afdc03",
+    "faq": 7,
+    "power": 0,
+    "rows": 16,
+    "baseRatesUnchanged": 16,
+    "dotsRemoved": 11,
+    "deliveryUnchanged": true
+  },
+  {
+    "path": "katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/index.html",
+    "before": "8ac3308a2d26f81bd586603b23116f9d5dc883e915cd977f50a932353a692780",
+    "after": "80fd89a64e5b74b071774a573cb792fd2d42a507a6bbb807f6dcf36e87832449",
+    "faq": 6,
+    "power": 16,
+    "rate": 2600,
+    "unit": "за смену",
+    "hour": 235,
+    "sha256": "8cbf60f19373c0a4a5d81be6becdb52edf333e6b9374466f9518b94ea5e30382",
+    "source": "https://www.art-active24.ru/dizelnyy-generator-16-kvt/"
+  },
+  {
+    "path": "katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/index.html",
+    "before": "0b9fed7eafcb63163400430faec54f95cba93f26b37941dc9f2435dd86266e8f",
+    "after": "67c21c6f166cd772ce2e12598ffe6f2336bdb735536d15cb032ce8754a9da39c",
+    "faq": 5,
+    "power": 20,
+    "rate": 4900,
+    "unit": "за смену",
+    "hour": 235,
+    "sha256": "8727bed23b4ab40dbfa119365e528e31c8cb1e73b90fb6fc879c114c6307f1cc",
+    "source": "https://www.art-active24.ru/dizelnyy-generator-20-kvt-dca-30s/"
+  },
+  {
+    "path": "katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/index.html",
+    "before": "1ad1ec3619709cfea0d7480a688dbeefcff9ead7afeb33b24b4baa2bdd310894",
+    "after": "0686cfdfd81af793f49063799a42ebd68f77c0113c28f5a7b1432bc5eac0e9fb",
+    "faq": 5,
+    "power": 30,
+    "rate": 6500,
+    "unit": "за 6 часов",
+    "hour": 270,
+    "sha256": "00f1591eeeb1c3e863008749cd26291bc128f4ef8fb0bb81d48ece5d5a936430",
+    "source": "https://arenda-attrakcionov.ru/dizelnyy-generator-30-kvt-dca-45s/"
+  }
+]
