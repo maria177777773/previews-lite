@@ -8,12 +8,13 @@
 
 **Версия 3 от 15.12.2026 (`ploshchadki-v3.json`), брать её вместо v2.** Состав записей как в v2 (2 684, те же 56 со `skryt: true`). Изменения: 63 записи с `prava_foto: arenda-plus` получили `foto`: файл `prokat/venuephotos/hall-<id>.jpg` (путь от `astra-1212/`); каждое фото сверено с галереей площадки на сайте «Аренда Плюс», адрес страницы в новом поле `foto_istochnik`. У `apple-hill-ploshchadka-dvorik` и `iskraholl-banketnyy-zal` стоит `prava_foto: arenda-plus` (обе площадки есть на arenda-attrakcionov.ru), в `foto` три фото партнёра из папки `data/ploshchadki/foto/`. Итого фото есть у 374 записей, право `arenda-plus` у 375; без фото осталась «Пространство весна» (70000001029885452). Значение `sajt-ploshchadki` по-прежнему не используется.
 
-**Версия 4 от 29.12.2026 (`ploshchadki-v4.json`), брать её вместо v3.** Состав записей как в v3. Изменены восемь записей: три по вопросу Codex к П1.3 и пять по П2.7, сверено 29.12.2026:
+**Версия 4 от 29.12.2026 (`ploshchadki-v4.json`), брать её вместо v3.** Состав записей как в v3. Изменены 13 записей: три по вопросу Codex к П1.3 и десять по П2.7, сверено 29.12.2026:
 
 - `the-white-park-bolshoj-shater`: `ploshchad_m2` 730 вместо 800, источник thewhitepark.ru. 800 м² там указаны как веранда. Добавлен `sajt`.
 - `baza-otdyha-petrovskiy-bereg`: добавлены `adres` и `gorod`, в `metki` добавлены `parking` и `besedki`. Источники: petrovskij-bereg.ru и страница партнёра. `ploshchad_m2` 5000 это число партнёра, на сайте площадки его нет: там арочный шатёр 1 000 м² (без тента) и территория 5 га.
 - `yahtklub-troitskoe`: `ploshchad_m2` теперь `null`. 100 м² стоят только у партнёра, к чему они относятся, там не сказано; территория по его странице 2,5 га. Адрес дополнен селом и округом. Вместимость 600 тоже только от партнёра.
 - 29.12.2026, вечер, сверено с lofthall.ru: станции у `banksy-hall` (МЦК ЗИЛ), `contrabanda-hall-v-loft5` и `small-hall-v-loft5` (Автозаводская), `main-hall-v-loft8` (Площадь Ильича), `iventprostranstvo-loft10` (Стахановская, вместимость 3 000 вместо 4 000).
+- 29.12.2026, 21:00, вместимость приведена к странице площадки и сверена с её сайтом: `chateau-loft` 500, `main-hall-v-loft8` 1 500, `montblanc-hall` 600, `secret-loft` 50, `wood-hall` 70 (lofthall.ru); `konferenc-zal-otel-aeropolis` 70 человек и 80 м² вместо 120 и 140 (aeropolis.ru, по выдаче поиска).
 
 &nbsp;
 
