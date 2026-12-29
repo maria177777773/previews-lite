@@ -149,6 +149,40 @@
 
 &nbsp;
 
+### Блок П2. Сильнее конкурентов на страницах, где мы уступаем (Claude, 29.12). ПОСЛЕ П1
+
+Порядок: сначала закрыть П1. До выпусков 05.01.2027 по этому блоку только готовить на копии. Режим выпусков из П1.0 действует, каждая страница меняется одним выпуском. Новых карточек товаров не заводить, вид экранов, фильтры, форму и адреса страниц не менять. Фильтр по цене и основные размеры на сайте уже есть, их не трогать.
+
+Откуда блок: сравнение 23 страниц с тремя партнёрами и лидерами выдачи 29.12. Экраны у нас сильнее, шесть страниц наравне, шестнадцать слабее. Главные причины, которые можно закрыть без новых данных: рисунки вместо фото, мало кадров, страницы без товаров с ценами.
+
+- [ ] **П2.1. Рисунки вместо фото: 95 товаров.** Список с адресами: «Приложение 3» в конце файла. Сцены 33, аттракционы 27, экраны и оргтехника 23, фотозоны 5, кейтеринг 5, шатры 1, звук 1. Для каждого найти живое фото той же модели и того же размера у «Аренды Плюс», «Арт Актива» или «ПроИнтерактива» по правилам ФП3. Точного кадра нет: рисунок оставить, строку пометить «фото нет», похожую модель за нашу не выдавать. Начать со сцен: там рисунков больше всего. Заменить кадр в карточке, плитках, разметке и `sitemap-images.xml`.
+
+Готово, когда: в таблице у каждой из 95 строк стоит адрес источника или «фото нет», найденные кадры на домене, каждый открывается с кодом 200. Перед выпуском положить в отчёт лист «было, стало»: его смотрит Claude.
+
+- [ ] **П2.2. Генераторы и караоке: показать фото, которые уже есть.** На /katalog/generatory/ 16 моделей в таблице без кадров, хотя у 13 карточек фото уже стоит. На /katalog/karaoke/ 11 моделей, фото есть у 10. Добавить маленький кадр слева от названия модели в той же строке, на телефоне тоже. Одинаковый размер у всех строк. У трёх генераторов (16, 20 и 30 кВт) и у «Караоке-машины» сейчас рисунок: искать фото по П2.1, до замены строка без кадра.
+
+Готово, когда: на обеих страницах кадр есть у каждой модели с фото, снимки 1440 и 390 в отчёте, горизонтальной прокрутки нет.
+
+- [ ] **П2.3. По 2-3 кадра на карточку.** Сейчас в среднем 1,1-1,9 кадра, у партнёров 1,7-7,1. Порядок: сцены, шатры, мебель, стулья, столы, кейтеринг. В каждом разделе сначала 30 первых товаров списка. Кадры: общий вид, деталь или другой ракурс, вещь на мероприятии без узнаваемых лиц крупным планом. Один и тот же снимок в другом кадрировании вторым кадром не считается.
+
+Готово, когда: таблица «раздел, карточек с одним кадром было и стало, источник каждого нового кадра».
+
+- [ ] **П2.4. /katalog/pufy/: показать всё, что уже есть в каталоге.** На странице 4 модели, у партнёров 104-144. Найти в нашей мебели пуфы, банкетки и кресла-мешки, которых нет на этой странице, и добавить существующие карточки. Адреса карточек не менять, дублей не создавать.
+
+Готово, когда: число моделей было и стало, список добавленных адресов. Если в каталоге больше ничего нет, так и написать.
+
+- [ ] **П2.5. /svadba/ и /korporativ/: товары с фото и ценой.** Сейчас товары видны только строками внутри наборов. Под наборами добавить блок «Можно взять отдельно» из 12 существующих плиток каталога. Свадьба: шатры, стулья, столы, арки и декор, свет, танцпол. Корпоратив: сцена, экран, звук, свет, столы, барная стойка. Плитка обычная, как в каталоге. На /korporativ/ добавить порядок заказа в 4 шага только по тому, как заказ устроен на сайте сейчас.
+
+Готово, когда: на каждой странице 12 плиток, цена совпадает с карточкой, снимки 1440 и 390 в отчёте.
+
+- [ ] **П2.6. Монтаж и доставка: собрать то, что известно.** Для 23 страниц таблица «страница, что сказано о доставке, что о монтаже, источник, чего не хватает». Одинаковые вопросы не должны иметь разных ответов на разных страницах. Цены доставки, залог, предоплату, срок брони и адрес склада не писать: этих данных от владельца нет.
+
+Готово, когда: таблица в `P2-2912/`, противоречия исправлены по источнику, недостающее одним списком в «Вопросы к Claude».
+
+**Не входит в П2:** отзывы (настоящих пока нет, придумывать нельзя), публичный адрес, новые товары, реклама, снятие паузы с отправки заявок. По ним решает владелец, вопросы Claude передаст сам.
+
+&nbsp;
+
 ### Блок ФП. Фото: проверка живого сайта и правила по оценкам владельца (23.12)
 
 - [x] **ФП1. Указать источник или заменить: 77 фото живого сайта.** Список: [FOTO-PROVERIT-2312.md](FOTO-PROVERIT-2312.md). Порядок: группа 1 (3), группа 2 (12), группа 3 (62). Указать источник или заменить; нет замены: позиция без фото.
@@ -739,6 +773,108 @@ ls prokat/para26.html prokat/forms.html 2>/dev/null | wc -l   # сейчас 2, 
 5. Проверка на 1440 и 390: расписание недели 24.08, статистика, карточка кандидата. Итог: ссылка, как войти, шпаргалка показа на 5 строк, как выключить демо после защиты.
 
 Запреты: боевую панель и данные Насти не трогать, кандидатам ни одного сообщения, данные кандидатов и ключи в этот репозиторий не класть.
+
+## Приложение 3. 95 товаров с рисунком вместо фото (к П2.1)
+
+| № | Товар | Адрес | Рисунок |
+|---|---|---|---|
+| 1 | VR Hot DJ | /katalog/attrakciony/vr-hot-dj/ | /media/collection37/ps-e45e0b00.svg |
+| 2 | VR «Веселая готовка» | /katalog/attrakciony/vr-veselaya-gotovka/ | /media/collection37/ps-c2986e57.svg |
+| 3 | VR «Музыкальная битва на барабанах» | /katalog/attrakciony/vr-muzykal-naya-bitva-na-barabanah/ | /media/collection37/ps-4e17ec4b.svg |
+| 4 | VR «Музыкальный джедай» | /katalog/attrakciony/vr-muzykal-nyy-dzheday/ | /media/collection37/ps-6f920c00.svg |
+| 5 | VR «Спецназ» | /katalog/attrakciony/vr-spetsnaz/ | /media/collection37/ps-6c1e1795.svg |
+| 6 | VR Хоккей | /katalog/attrakciony/vr-hokkey/ | /media/collection37/ps-ce58162a.svg |
+| 7 | Аэробейсбол | /katalog/attrakciony/aerobeysbol/ | /media/collection37/ps-cf85a387.svg |
+| 8 | Баланс борд | /katalog/attrakciony/balans-bord/ | /media/collection37/ps-435ed1af.svg |
+| 9 | Бильярд СССР | /katalog/attrakciony/bil-yard-sssr/ | /media/collection37/ps-58f5e96c.svg |
+| 10 | Боулинг интерактивный | /katalog/attrakciony/bouling-interaktivnyy/ | /media/collection37/ps-e1127f98.svg |
+| 11 | Волейбол командный | /katalog/attrakciony/voleybol-komandnyy/ | /media/collection37/ps-313116b1.svg |
+| 12 | Выездной кинотеатр | /katalog/attrakciony/vyezdnoy-kinoteatr/ | /media/collection37/ps-b2b86a9b.svg |
+| 13 | Дойная коза | /katalog/attrakciony/doynaya-koza/ | /media/collection37/ps-1774fce6.svg |
+| 14 | Коврик танцевальный | /katalog/attrakciony/kovrik-tantseval-nyy/ | /media/collection37/ps-05962523.svg |
+| 15 | Лабиринт круглый | /katalog/attrakciony/labirint-kruglyy/ | /media/collection37/ps-d8524a28.svg |
+| 16 | Мастер-класс «Самокрутки» | /katalog/attrakciony/master-klass-samokrutki/ | /media/collection37/ps-416f377e.svg |
+| 17 | Пейнтбольный тир | /katalog/attrakciony/peyntbol-nyy-tir/ | /media/collection37/ps-0324316a.svg |
+| 18 | Силомер «Велосипед» | /katalog/attrakciony/silomer-velosiped/ | /media/collection37/ps-51b0a9d4.svg |
+| 19 | Силомер «Герман» | /katalog/attrakciony/silomer-german/ | /media/collection37/ps-88efa5a7.svg |
+| 20 | Силомер «Гребля» | /katalog/attrakciony/silomer-greblya/ | /media/collection37/ps-d739da8b.svg |
+| 21 | Силомер «Наркотикам – бой!» | /katalog/attrakciony/silomer-narkotikam-boy/ | /media/collection37/ps-fd24f76b.svg |
+| 22 | Силомер «Футбол» | /katalog/attrakciony/silomer-futbol/ | /media/collection37/ps-790d792f.svg |
+| 23 | Силомер «Хоккей» | /katalog/attrakciony/silomer-hokkey/ | /media/collection37/ps-1f1536a3.svg |
+| 24 | Силомер вертикальный | /katalog/attrakciony/silomer-vertikal-nyy/ | /media/collection37/ps-28bdfc38.svg |
+| 25 | Теннис «Мини понг» | /katalog/attrakciony/tennis-mini-pong/ | /media/collection37/ps-e55c2c53.svg |
+| 26 | Флэтбол | /katalog/attrakciony/fletbol/ | /media/collection37/ps-92094970.svg |
+| 27 | Шаффлборд (Шайборд) | /katalog/attrakciony/shafflbord-shaybord/ | /media/collection37/ps-98d77726.svg |
+| 28 | Интерактивный стол 32 дюйма FHD | /katalog/ekrany/interaktivnyy-stol-32-dyuyma-fhd/ | /media/collection37/ps-9c9e777f.svg |
+| 29 | Ноутбук HP 6910P | /katalog/ekrany/noutbuk-hp-6910p/ | /media/collection37/ps-cd8faa61.svg |
+| 30 | Ноутбук HP Pavilion G7 | /katalog/ekrany/noutbuk-hp-pavilion-g7/ | /media/collection37/ps-493a9f32.svg |
+| 31 | Ноутбук Lenovo B590 | /katalog/ekrany/noutbuk-lenovo-b590/ | /media/collection37/ps-55fe0f89.svg |
+| 32 | Ноутбук Packard Bell Easynote TS11 | /katalog/ekrany/noutbuk-packard-bell-easynote-ts11/ | /media/collection37/ps-306b4fc7.svg |
+| 33 | Принтер Brother DCP-L2550DW | /katalog/ekrany/printer-brother-dcp-l2550dw/ | /media/collection37/ps-18cd7322.svg |
+| 34 | Принтер Brother HL-L2300D | /katalog/ekrany/printer-brother-hl-l2300d/ | /media/collection37/ps-4c6b1171.svg |
+| 35 | Принтер Brother HL-L2320D | /katalog/ekrany/printer-brother-hl-l2320d/ | /media/collection37/ps-dc1744d5.svg |
+| 36 | Принтер Canon imageCLASS LBP6030w | /katalog/ekrany/printer-canon-imageclass-lbp6030w/ | /media/collection37/ps-884606fd.svg |
+| 37 | Принтер Canon imageCLASS MF445dw | /katalog/ekrany/printer-canon-imageclass-mf445dw/ | /media/collection37/ps-70b34c42.svg |
+| 38 | Принтер Epson EcoTank L3150 | /katalog/ekrany/printer-epson-ecotank-l3150/ | /media/collection37/ps-5a49d047.svg |
+| 39 | Принтер Epson WorkForce AL-M200DN | /katalog/ekrany/printer-epson-workforce-al-m200dn/ | /media/collection37/ps-735b448d.svg |
+| 40 | Принтер HP LaserJet Pro M102w | /katalog/ekrany/printer-hp-laserjet-pro-m102w/ | /media/collection37/ps-2ecd8be0.svg |
+| 41 | Принтер HP LaserJet Pro M15w | /katalog/ekrany/printer-hp-laserjet-pro-m15w/ | /media/collection37/ps-37f81a9d.svg |
+| 42 | Принтер HP LaserJet Pro M203dw | /katalog/ekrany/printer-hp-laserjet-pro-m203dw/ | /media/collection37/ps-f1f4317c.svg |
+| 43 | Принтер HP LaserJet Pro M404n | /katalog/ekrany/printer-hp-laserjet-pro-m404n/ | /media/collection37/ps-0b5026ee.svg |
+| 44 | Принтер Samsung Xpress M2020 | /katalog/ekrany/printer-samsung-xpress-m2020/ | /media/collection37/ps-6c0a23b6.svg |
+| 45 | Принтер Samsung Xpress M2070W | /katalog/ekrany/printer-samsung-xpress-m2070w/ | /media/collection37/ps-c0ceb198.svg |
+| 46 | Проектор Barco HDX-W20 FLEX | /katalog/ekrany/proektor-barco-hdx-w20-flex/ | /media/collection37/ps-2a660872.svg |
+| 47 | Проектор Barco RLM W14 | /katalog/ekrany/proektor-barco-rlm-w14/ | /media/collection37/ps-5c5873f7.svg |
+| 48 | Проектор Sanyo PLC-XF45 | /katalog/ekrany/proektor-sanyo-plc-xf45/ | /media/collection37/ps-b623475b.svg |
+| 49 | Проектор Sanyo PLC-XF47 | /katalog/ekrany/proektor-sanyo-plc-xf47/ | /media/collection37/ps-6ae696dc.svg |
+| 50 | Фотопринтер DNP DS-RX1HS | /katalog/ekrany/fotoprinter-dnp-ds-rx1hs/ | /media/collection37/ps-04b93491.svg |
+| 51 | VK фотопринтер | /katalog/fotozony/vk-fotoprinter/ | /media/collection37/ps-1f5ec1ed.svg |
+| 52 | Гигантская селфи-палка | /katalog/fotozony/gigantskaya-selfi-palka/ | /media/collection37/ps-f2607bb5.svg |
+| 53 | Изготовление букв и цифр 115 см | /katalog/fotozony/izgotovlenie-bukv-i-tsifr-115-sm/ | /media/collection37/ps-2708d6c5.svg |
+| 54 | Пресс-волл телескопический | /katalog/fotozony/press-voll-teleskopicheskiy/ | /media/collection37/ps-f968e8d4.svg |
+| 55 | Фотозона «Сердечки» | /katalog/fotozony/fotozona-serdechki/ | /media/collection37/ps-096244f2.svg |
+| 56 | Станция «Русская печь» | /katalog/kejtering/stantsiya-russkaya-pech/ | /media/collection37/ps-921128f0.svg |
+| 57 | Бойлер с системой для варки кофе | /katalog/kejtering/boyler-s-sistemoy-dlya-varki-kofe/ | /media/collection37/ps-fa677c57.svg |
+| 58 | Вода | /katalog/kejtering/voda/ | /media/collection37/ps-2dd6f3bd.svg |
+| 59 | Шумовка | /katalog/kejtering/shumovka/ | /media/collection37/ps-19389327.svg |
+| 60 | Классический кальян | /katalog/kejtering/klassicheskiy-kal-yan/ | /media/collection37/ps-53a8af64.svg |
+| 61 | Корнер киоск (2х4 м) | /katalog/shatry/korner-kiosk-2x4-m/ | /media/collection37/ps-ca06f645.svg |
+| 62 | Арочная сцена 10 × 8 м «Металлик» | /katalog/stseny/arochnaya-stsena-10x8-m-metallik/ | /media/collection37/ps-d594f553.svg |
+| 63 | Арочная сцена 12 × 10 м «Металлик» | /katalog/stseny/arochnaya-stsena-12x10-metallik/ | /media/collection37/ps-3fda9bd1.svg |
+| 64 | Двускатная сцена 14 × 10 м «Металлик» | /katalog/stseny/dvuskatnaya-stsena-14x10-metallik/ | /media/collection37/ps-0c3f4d02.svg |
+| 65 | Односкатная сцена 10 × 8 м «Металлик» | /katalog/stseny/odnoskatnaya-stsena-10x8-m-metallik/ | /media/collection37/ps-92cb804d.svg |
+| 66 | Односкатная сцена 12 × 10 м «Металлик» | /katalog/stseny/odnoskatnaya-stsena-12x10-metallik/ | /media/collection37/ps-03efa4c7.svg |
+| 67 | Односкатная сцена 14 × 10 м «Металлик» | /katalog/stseny/odnoskatnaya-stsena-14x10-metallik/ | /media/collection37/ps-b22b7a87.svg |
+| 68 | Односкатная сцена 8 × 6 м «Металлик» | /katalog/stseny/odnoskatnaya-stsena-8x6-metallik/ | /media/collection37/ps-95ce6621.svg |
+| 69 | Автомобильный подиум 4 × 6 м | /katalog/stseny/avtomobil-nyy-podium-4x6/ | /media/collection37/ps-102c5e1a.svg |
+| 70 | Автомобильный подиум «Круглый» D=3 м | /katalog/stseny/avtomobil-nyy-podium-kruglyy-d-3-m/ | /media/collection37/ps-b17d4eeb.svg |
+| 71 | Автомобильный подиум «Круглый» D=6 м | /katalog/stseny/avtomobil-nyy-podium-kruglyy-d-6-m/ | /media/collection37/ps-22f32a72.svg |
+| 72 | Подиум 1 × 1 м | /katalog/stseny/podium-1x1/ | /media/collection37/ps-9f4cfecd.svg |
+| 73 | Подиум 2 × 1 м | /katalog/stseny/podium-2x1/ | /media/collection37/ps-d2ae2bb7.svg |
+| 74 | Подиум 3 × 2 м | /katalog/stseny/podium-3x2/ | /media/collection37/ps-1ab49f75.svg |
+| 75 | Подиум 4 × 4 м | /katalog/stseny/podium-4x4/ | /media/collection37/ps-9765872b.svg |
+| 76 | Подиум 6 × 7 м | /katalog/stseny/podium-6x7/ | /media/collection37/ps-5e1b6d47.svg |
+| 77 | Подиум 8 × 8 м | /katalog/stseny/podium-8x8/ | /media/collection37/ps-1d4f0702.svg |
+| 78 | Подиум 8 × 6 м | /katalog/stseny/podium-8x6/ | /media/collection37/ps-8ead3eec.svg |
+| 79 | Подиум U-образный | /katalog/stseny/podium-u-obraznyy/ | /media/collection37/ps-5c3fb763.svg |
+| 80 | Подиум Y-образный | /katalog/stseny/podium-y-obraznyy/ | /media/collection37/ps-257bb815.svg |
+| 81 | Подиум для показа мод 10 × 4 м | /katalog/stseny/podium-dlya-pokaza-mod-10x4/ | /media/collection37/ps-1a515c09.svg |
+| 82 | Подиум со ступеньками 8 × 2 м | /katalog/stseny/podium-so-stupen-kami-8x2/ | /media/collection37/ps-aac068d9.svg |
+| 83 | Подиум «Закруглённый» 4 × 3 м | /katalog/stseny/podium-zakruglennyy-4x3/ | /media/collection37/ps-18006af2.svg |
+| 84 | Подиум «Круглый» D=2 м | /katalog/stseny/podium-kruglyy-d-2-m/ | /media/collection37/ps-bd27236c.svg |
+| 85 | Перила для станка | /katalog/stseny/perila-dlya-stanka/ | /media/collection37/ps-4c00312e.svg |
+| 86 | Подиум четверть круга 100х1/4 | /katalog/stseny/podium-chetvert-kruga-100x1-4/ | /media/collection37/ps-5c013a8a.svg |
+| 87 | Дизельный генератор 16 кВт / DCA 25S | /katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/ | /media/collection37/ps-9a11ab34.svg |
+| 88 | Дизельный генератор 20 кВт / DCA 30S | /katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/ | /media/collection37/ps-4c377579.svg |
+| 89 | Дизельный генератор 30 кВт / DCA 45S | /katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/ | /media/collection37/ps-953a9dd2.svg |
+| 90 | Силовая коммутация до 20 кВт | /katalog/stseny/silovaya-kommutatsiya-do-20-kvt/ | /media/collection37/ps-0391862b.svg |
+| 91 | Силовая коммутация до 40 кВт | /katalog/stseny/silovaya-kommutatsiya-do-40-kvt/ | /media/collection37/ps-643da8f0.svg |
+| 92 | Силовая коммутация до 80 кВт | /katalog/stseny/silovaya-kommutatsiya-do-80-kvt/ | /media/collection37/ps-1754d4ee.svg |
+| 93 | СЕЕ 125А 400V | /katalog/stseny/see-125a-400v/ | /media/collection37/ps-83fb9793.svg |
+| 94 | Баллон с пропаном 24л для газового обогревателя | /katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/ | /media/collection37/ps-de8273b2.svg |
+| 95 | Караоке-машина | /katalog/zvuk/karaoke-mashina/ | /media/collection37/ps-20ef616e.svg |
+
+&nbsp;
 
 ## Вопросы к Claude
 
