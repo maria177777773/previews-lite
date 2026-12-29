@@ -1,4 +1,4 @@
-﻿№,Адрес,Заголовок H1,HTTP GET,Роботы,Запрет на индексацию в HTTP или meta,Canonical,На себя,В sitemap,Число H1,Разделов проверено,Пустых блоков,Повторов в блоке,Совпадений с соседними карточками,Проверено,Исправлено на сайте,Доноров сейчас,Из них с главной,"Откуда сейчас, до трёх примеров",Новые доноры в черновике,Доноров в черновике,С главной в черновике,Из разделов в черновике,Дополнительно при согласовании canonical,Статус,Время GET UTC
+﻿№,Адрес,Заголовок H1,HTTP GET,Роботы,Запрет на индексацию в HTTP или meta,Canonical,На себя,В sitemap,Число H1,Разделов проверено,Пустых блоков,Повторов в блоке,Совпадений с соседними карточками,Проверено,Исправлено на сайте,Доноров сейчас,Из них с главной,"Откуда сейчас, до трёх примеров",Новые доноры в черновике,Доноров в черновике,С главной в черновике,Из разделов в черновике,Куда считаем ссылки,Размер или цвет,Имя с ценой в тексте основной страницы,"Цена варианта от, руб. за сутки","Цена основного от, руб. за сутки",Ссылки в обе стороны,"Телефон, почта, Telegram и Max совпадают","Выбор варианта, цена и название в форме на 390 и 1440 px",Статус,Время GET UTC
 1,https://prokat-stolitsa.ru/brending/,Брендинг,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/brending/,да,да,1,9,0,0,0,да,нет,21,нет,"https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/katalog/barnye-stoyki/
 https://prokat-stolitsa.ru/katalog/dekor/",,21,нет,"https://prokat-stolitsa.ru/katalog/
@@ -8,45 +8,45 @@ https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/stulya/
-https://prokat-stolitsa.ru/katalog/svet/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/svet/",https://prokat-stolitsa.ru/brending/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 2,https://prokat-stolitsa.ru/den-bankovskogo-rabotnika/,Готовые наборы для Дня банковского работника,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/den-bankovskogo-rabotnika/,да,да,1,7,0,0,0,да,нет,6,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/fotobudki/
 https://prokat-stolitsa.ru/prazdniki/",,6,да,"https://prokat-stolitsa.ru/katalog/fotobudki/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/den-bankovskogo-rabotnika/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 3,https://prokat-stolitsa.ru/den-energetika/,Готовые наборы для Дня энергетика,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/den-energetika/,да,да,1,7,0,0,0,да,нет,6,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/dekor/
 https://prokat-stolitsa.ru/katalog/fotobudki/",,6,да,"https://prokat-stolitsa.ru/katalog/dekor/
 https://prokat-stolitsa.ru/katalog/fotobudki/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/den-energetika/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 4,https://prokat-stolitsa.ru/den-goroda-moskvy/,Готовые наборы для Дня города Москвы,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/den-goroda-moskvy/,да,да,1,7,0,0,0,да,нет,5,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/prazdniki/
-https://prokat-stolitsa.ru/katalog/attrakciony/apparat-yabloki-v-karameli/",,5,да,https://prokat-stolitsa.ru/prazdniki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/apparat-yabloki-v-karameli/",,5,да,https://prokat-stolitsa.ru/prazdniki/,https://prokat-stolitsa.ru/den-goroda-moskvy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 5,https://prokat-stolitsa.ru/den-kompanii/,Готовые наборы для дня компании,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/den-kompanii/,да,да,1,7,0,0,0,да,нет,11,нет,"https://prokat-stolitsa.ru/prazdniki/
 https://prokat-stolitsa.ru/katalog/attrakciony/byk-rodeo/
-https://prokat-stolitsa.ru/katalog/attrakciony/darts/",,11,нет,https://prokat-stolitsa.ru/prazdniki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/darts/",,11,нет,https://prokat-stolitsa.ru/prazdniki/,https://prokat-stolitsa.ru/den-kompanii/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 6,https://prokat-stolitsa.ru/den-kosmonavtiki/,Готовые наборы для Дня космонавтики,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/den-kosmonavtiki/,да,да,1,7,0,0,0,да,нет,14,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/prazdniki/
-https://prokat-stolitsa.ru/katalog/attrakciony/vr-gorizonty-vselennoy/",,14,да,https://prokat-stolitsa.ru/prazdniki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/vr-gorizonty-vselennoy/",,14,да,https://prokat-stolitsa.ru/prazdniki/,https://prokat-stolitsa.ru/den-kosmonavtiki/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 7,https://prokat-stolitsa.ru/didzhital/,Аренда роботов и интерактива,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/didzhital/,да,да,1,10,0,0,0,да,нет,6,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/didzhital/fotobudka-s-neyroset-yu/",,6,да,https://prokat-stolitsa.ru/katalog/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/didzhital/fotobudka-s-neyroset-yu/",,6,да,https://prokat-stolitsa.ru/katalog/,https://prokat-stolitsa.ru/didzhital/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 8,https://prokat-stolitsa.ru/gender-pati/,Готовые наборы для гендер-пати,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/gender-pati/,да,да,1,7,0,0,0,да,нет,5,нет,"https://prokat-stolitsa.ru/katalog/fotozony/
 https://prokat-stolitsa.ru/prazdniki/
 https://prokat-stolitsa.ru/katalog/fotozony/fotozona-rozovaya/",,5,нет,"https://prokat-stolitsa.ru/katalog/fotozony/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/gender-pati/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 9,https://prokat-stolitsa.ru/koncert-festival/,Готовые наборы для концерта и фестиваля,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/koncert-festival/,да,да,1,7,0,0,0,да,нет,9,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/stseny/
 https://prokat-stolitsa.ru/katalog/stulya/",,9,да,"https://prokat-stolitsa.ru/katalog/stseny/
 https://prokat-stolitsa.ru/katalog/stulya/
 https://prokat-stolitsa.ru/katalog/svet/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/koncert-festival/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 10,https://prokat-stolitsa.ru/korporativ/,Готовые наборы для корпоратива,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/korporativ/,да,да,1,7,0,0,0,да,нет,8,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/prazdniki/
-https://prokat-stolitsa.ru/katalog/attrakciony/karusel-yarmarochnaya/",,8,да,https://prokat-stolitsa.ru/prazdniki/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/attrakciony/karusel-yarmarochnaya/",,8,да,https://prokat-stolitsa.ru/prazdniki/,https://prokat-stolitsa.ru/korporativ/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 11,https://prokat-stolitsa.ru/novyj-god/,Готовые наборы для Нового года,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/novyj-god/,да,да,1,7,0,0,0,да,нет,17,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/prazdniki/",,17,да,"https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/novyj-god/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 12,https://prokat-stolitsa.ru/ploshchadki/,Подбор площадки для мероприятия,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/ploshchadki/,да,да,1,6,0,0,0,да,нет,13,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/23-fevralya/
 https://prokat-stolitsa.ru/9-maya/",,13,да,"https://prokat-stolitsa.ru/23-fevralya/
@@ -59,198 +59,198 @@ https://prokat-stolitsa.ru/hellouin/
 https://prokat-stolitsa.ru/maslenitsa/
 https://prokat-stolitsa.ru/rozhdestvo/
 https://prokat-stolitsa.ru/sportivnoe-meropriyatie/
-https://prokat-stolitsa.ru/timbilding/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/timbilding/",https://prokat-stolitsa.ru/ploshchadki/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 13,https://prokat-stolitsa.ru/prazdnik-na-ulice/,Готовые наборы для праздника на улице,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/prazdnik-na-ulice/,да,да,1,7,0,0,0,да,нет,13,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/mebel/",,13,да,"https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/stoly/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/prazdnik-na-ulice/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 14,https://prokat-stolitsa.ru/svadba/,Готовые наборы для свадьбы,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/svadba/,да,да,1,7,0,0,0,да,нет,20,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/katalog/dekor/",,20,да,"https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/katalog/dekor/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/stulya/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/svadba/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 15,https://prokat-stolitsa.ru/tatyanin-den/,Готовые наборы для Татьяниного дня,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/tatyanin-den/,да,да,1,7,0,0,0,да,нет,3,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/prazdniki/",,3,да,"https://prokat-stolitsa.ru/katalog/mebel/
-https://prokat-stolitsa.ru/prazdniki/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/prazdniki/",https://prokat-stolitsa.ru/tatyanin-den/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 16,https://prokat-stolitsa.ru/katalog/attrakciony/,Аренда аттракционов,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/,да,да,1,9,0,0,0,да,нет,404,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/23-fevralya/
 https://prokat-stolitsa.ru/den-zashchity-detej/",,404,да,"https://prokat-stolitsa.ru/23-fevralya/
 https://prokat-stolitsa.ru/den-zashchity-detej/
 https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/sportivnoe-meropriyatie/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/sportivnoe-meropriyatie/",https://prokat-stolitsa.ru/katalog/attrakciony/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 17,https://prokat-stolitsa.ru/katalog/elki/,Аренда ёлок,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/elki/,да,да,1,9,0,0,0,да,нет,10,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/rozhdestvo/",,10,да,"https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/rozhdestvo/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/rozhdestvo/",https://prokat-stolitsa.ru/katalog/elki/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 18,https://prokat-stolitsa.ru/katalog/pufy/,Аренда кресел-мешков и пуфов,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/pufy/,да,да,1,11,0,0,0,да,нет,3,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/stulya/
-https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",,3,да,https://prokat-stolitsa.ru/katalog/stulya/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",,3,да,https://prokat-stolitsa.ru/katalog/stulya/,https://prokat-stolitsa.ru/katalog/pufy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 19,https://prokat-stolitsa.ru/katalog/shatry/,Аренда шатров и тентов,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/,да,да,1,12,0,0,0,да,нет,66,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/katalog/kejtering/dizel-naya-pushka-master-140-kvt/",,66,да,https://prokat-stolitsa.ru/katalog/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/kejtering/dizel-naya-pushka-master-140-kvt/",,66,да,https://prokat-stolitsa.ru/katalog/,https://prokat-stolitsa.ru/katalog/shatry/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 20,https://prokat-stolitsa.ru/katalog/zvuk/,Аренда звука,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/zvuk/,да,да,1,10,0,0,0,да,нет,45,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/9-maya/
 https://prokat-stolitsa.ru/katalog/",,45,да,"https://prokat-stolitsa.ru/9-maya/
-https://prokat-stolitsa.ru/katalog/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/",https://prokat-stolitsa.ru/katalog/zvuk/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 21,https://prokat-stolitsa.ru/personal/administrator/,Администратор на мероприятие,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/personal/administrator/,да,да,1,9,0,0,0,да,нет,212,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/personal/
-https://prokat-stolitsa.ru/didzhital/fotobudka-s-neyroset-yu/",,212,да,https://prokat-stolitsa.ru/personal/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/didzhital/fotobudka-s-neyroset-yu/",,212,да,https://prokat-stolitsa.ru/personal/,https://prokat-stolitsa.ru/personal/administrator/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 22,https://prokat-stolitsa.ru/personal/animator/,Аниматор на детский праздник,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/personal/animator/,да,да,1,9,0,0,0,да,нет,47,нет,"https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/personal/",https://prokat-stolitsa.ru/,48,да,"https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/personal/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/personal/",https://prokat-stolitsa.ru/personal/animator/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 23,https://prokat-stolitsa.ru/personal/didzhey-na-svad-bu/,Диджей на свадьбу,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/personal/didzhey-na-svad-bu/,да,да,1,9,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/personal/
 https://prokat-stolitsa.ru/personal/ofitsiant/
-https://prokat-stolitsa.ru/personal/veduschiy-na-svad-bu/",,3,нет,https://prokat-stolitsa.ru/personal/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/personal/veduschiy-na-svad-bu/",,3,нет,https://prokat-stolitsa.ru/personal/,https://prokat-stolitsa.ru/personal/didzhey-na-svad-bu/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 24,https://prokat-stolitsa.ru/personal/fotograf/,Фотограф на мероприятие,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/personal/fotograf/,да,да,1,9,0,0,0,да,нет,229,нет,"https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/personal/",,229,нет,"https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/
-https://prokat-stolitsa.ru/personal/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/personal/",https://prokat-stolitsa.ru/personal/fotograf/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 25,https://prokat-stolitsa.ru/personal/veduschiy/,Ведущий на корпоратив и праздник,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/personal/veduschiy/,да,да,1,9,0,0,0,да,нет,244,нет,"https://prokat-stolitsa.ru/personal/
 https://prokat-stolitsa.ru/katalog/attrakciony/4-v-ryad/
-https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey-na-14-fevralya/",,244,нет,https://prokat-stolitsa.ru/personal/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey-na-14-fevralya/",,244,нет,https://prokat-stolitsa.ru/personal/,https://prokat-stolitsa.ru/personal/veduschiy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:21Z
 26,https://prokat-stolitsa.ru/katalog/attrakciony/5-palok/,5 палок,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/5-palok/,да,да,1,8,0,0,0,да,нет,5,нет,"https://prokat-stolitsa.ru/katalog/attrakciony/kol-tso-estafetnoe/
 https://prokat-stolitsa.ru/katalog/attrakciony/komandnye-vesy/
-https://prokat-stolitsa.ru/katalog/attrakciony/kostyum-dlya-estafet-brevna/",,5,нет,,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/kostyum-dlya-estafet-brevna/",,5,нет,,https://prokat-stolitsa.ru/katalog/attrakciony/5-palok/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 27,https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey/,Аэрохоккей,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey/,да,да,1,9,0,0,0,да,нет,15,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/den-zashchity-detej/
 https://prokat-stolitsa.ru/sportivnoe-meropriyatie/",,15,да,"https://prokat-stolitsa.ru/den-zashchity-detej/
 https://prokat-stolitsa.ru/sportivnoe-meropriyatie/
-https://prokat-stolitsa.ru/timbilding/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/timbilding/",https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 28,https://prokat-stolitsa.ru/katalog/attrakciony/batut-s-gorkoy-zoopark/,Батут с горкой «Зоопарк»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/batut-s-gorkoy-zoopark/,да,да,1,9,0,0,0,да,нет,6,нет,"https://prokat-stolitsa.ru/den-zashchity-detej/
 https://prokat-stolitsa.ru/katalog/attrakciony/batut-boks/
-https://prokat-stolitsa.ru/katalog/attrakciony/batut-s-gorkoy-gubka/",,6,нет,https://prokat-stolitsa.ru/den-zashchity-detej/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/batut-s-gorkoy-gubka/",,6,нет,https://prokat-stolitsa.ru/den-zashchity-detej/,https://prokat-stolitsa.ru/katalog/attrakciony/batut-s-gorkoy-zoopark/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 29,https://prokat-stolitsa.ru/katalog/attrakciony/bouling-pingviny/,Боулинг «Пингвины»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/bouling-pingviny/,да,да,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/attrakciony/bouling-gusarskiy/,"https://prokat-stolitsa.ru/katalog/attrakciony/bouling-interaktivnyy/
-https://prokat-stolitsa.ru/katalog/attrakciony/naduvnoy-pingvin/",3,нет,,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/naduvnoy-pingvin/",3,нет,,https://prokat-stolitsa.ru/katalog/attrakciony/bouling-pingviny/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:19Z
 30,https://prokat-stolitsa.ru/katalog/attrakciony/hanoyskaya-bashnya/,Эстафета «Ханойская башня»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/hanoyskaya-bashnya/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/attrakciony/kachayuscheesya-brevno-propast/
 https://prokat-stolitsa.ru/katalog/attrakciony/lazer/
-https://prokat-stolitsa.ru/katalog/attrakciony/naydi-otlichiya/",,3,нет,,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/naydi-otlichiya/",,3,нет,,https://prokat-stolitsa.ru/katalog/attrakciony/hanoyskaya-bashnya/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 31,https://prokat-stolitsa.ru/katalog/attrakciony/kacheli-samovar-hohloma/,Качели «Самовар хохлома»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/kacheli-samovar-hohloma/,да,да,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/attrakciony/kacheli-samovar-paleh/,"https://prokat-stolitsa.ru/katalog/attrakciony/naduvnye-kacheli/
-https://prokat-stolitsa.ru/rozhdestvo/",3,нет,https://prokat-stolitsa.ru/rozhdestvo/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/rozhdestvo/",3,нет,https://prokat-stolitsa.ru/rozhdestvo/,https://prokat-stolitsa.ru/katalog/attrakciony/kacheli-samovar-hohloma/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:19Z
 32,https://prokat-stolitsa.ru/katalog/attrakciony/lodochki/,Эстафета «Лодочки»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/lodochki/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/attrakciony/koleso/
-https://prokat-stolitsa.ru/katalog/attrakciony/zerkala/",https://prokat-stolitsa.ru/katalog/attrakciony/kol-tso-estafetnoe/,3,нет,,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/zerkala/",https://prokat-stolitsa.ru/katalog/attrakciony/kol-tso-estafetnoe/,3,нет,,https://prokat-stolitsa.ru/katalog/attrakciony/lodochki/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:19Z
 33,https://prokat-stolitsa.ru/katalog/attrakciony/nastol-nyy-kerling/,Настольный керлинг,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/nastol-nyy-kerling/,да,да,1,9,0,0,0,да,нет,12,нет,"https://prokat-stolitsa.ru/timbilding/
 https://prokat-stolitsa.ru/katalog/attrakciony/beysbol-nastol-nyy/
-https://prokat-stolitsa.ru/katalog/attrakciony/drotikovyy-tir/",,12,нет,https://prokat-stolitsa.ru/timbilding/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/drotikovyy-tir/",,12,нет,https://prokat-stolitsa.ru/timbilding/,https://prokat-stolitsa.ru/katalog/attrakciony/nastol-nyy-kerling/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 34,https://prokat-stolitsa.ru/katalog/attrakciony/pampersy-dlya-estafet/,Памперсы для эстафет,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/pampersy-dlya-estafet/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/attrakciony/kostyum-dlya-estafet-brevna/
-https://prokat-stolitsa.ru/katalog/attrakciony/tonnel-dlya-estafet/",https://prokat-stolitsa.ru/katalog/attrakciony/estafeta-kolokol-chik/,3,нет,,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/tonnel-dlya-estafet/",https://prokat-stolitsa.ru/katalog/attrakciony/estafeta-kolokol-chik/,3,нет,,https://prokat-stolitsa.ru/katalog/attrakciony/pampersy-dlya-estafet/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:19Z
 35,https://prokat-stolitsa.ru/katalog/attrakciony/vr-timbilding-saper/,VR-тимбилдинг «Сапёр»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/attrakciony/vr-timbilding-saper/,да,да,1,9,0,0,0,да,нет,4,нет,"https://prokat-stolitsa.ru/timbilding/
 https://prokat-stolitsa.ru/katalog/attrakciony/vr-el-fiyskie-luchniki/
-https://prokat-stolitsa.ru/katalog/attrakciony/vr-graffiti/",,4,нет,https://prokat-stolitsa.ru/timbilding/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/vr-graffiti/",,4,нет,https://prokat-stolitsa.ru/timbilding/,https://prokat-stolitsa.ru/katalog/attrakciony/vr-timbilding-saper/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 36,https://prokat-stolitsa.ru/katalog/dekor/apparat-dlya-varki-kukuruzy/,Аппарат для варки кукурузы,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/dekor/apparat-dlya-varki-kukuruzy/,да,да,1,9,0,0,0,да,нет,3,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/dekor/",,3,да,"https://prokat-stolitsa.ru/detskij-prazdnik/
-https://prokat-stolitsa.ru/katalog/dekor/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/dekor/",https://prokat-stolitsa.ru/katalog/dekor/apparat-dlya-varki-kukuruzy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 37,https://prokat-stolitsa.ru/katalog/dekor/arka-almaz/,Арка Алмаз,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/dekor/arka-almaz/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/dekor/
-https://prokat-stolitsa.ru/katalog/dekor/arka-dlya-roz/",https://prokat-stolitsa.ru/katalog/dekor/arka-mnogogrannik/,3,нет,https://prokat-stolitsa.ru/katalog/dekor/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/dekor/arka-dlya-roz/",https://prokat-stolitsa.ru/katalog/dekor/arka-mnogogrannik/,3,нет,https://prokat-stolitsa.ru/katalog/dekor/,https://prokat-stolitsa.ru/katalog/dekor/arka-almaz/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:19Z
 38,https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-244x142-sm/,Экран для проектора на раме 244х142 см,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-244x142-sm/,да,да,1,9,0,0,0,да,нет,28,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/katalog/dekor/",,28,да,"https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/katalog/dekor/
 https://prokat-stolitsa.ru/katalog/fotobudki/
-https://prokat-stolitsa.ru/katalog/stseny/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/stseny/",https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-244x142-sm/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 39,https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-305x229-sm/,Экран для проектора на раме 305х229 см,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-305x229-sm/,да,да,1,9,0,0,0,да,нет,6,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/stseny/",,6,да,"https://prokat-stolitsa.ru/katalog/kejtering/
-https://prokat-stolitsa.ru/katalog/stseny/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/stseny/",https://prokat-stolitsa.ru/katalog/ekrany/ekran-dlya-proektora-na-rame-305x229-sm/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 40,https://prokat-stolitsa.ru/katalog/elki/elka-iskusstvennaya-zasnezhennaya-240-sm/,Ёлка искусственная заснеженная 240 см,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/elki/elka-iskusstvennaya-zasnezhennaya-240-sm/,да,да,1,9,0,0,0,да,нет,7,нет,"https://prokat-stolitsa.ru/rozhdestvo/
 https://prokat-stolitsa.ru/katalog/elki/el-iskusstvennaya-white/
-https://prokat-stolitsa.ru/katalog/elki/elka-iskusstvennaya-180-sm/",,7,нет,https://prokat-stolitsa.ru/rozhdestvo/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/elki/elka-iskusstvennaya-180-sm/",,7,нет,https://prokat-stolitsa.ru/rozhdestvo/,https://prokat-stolitsa.ru/katalog/elki/elka-iskusstvennaya-zasnezhennaya-240-sm/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:19Z
 41,https://prokat-stolitsa.ru/katalog/fotobudki/3d-selfi-360-na-svad-bu/,3D-селфи 360° на свадьбу,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotobudki/3d-selfi-360-na-svad-bu/,да,да,1,9,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/fotobudki/
 https://prokat-stolitsa.ru/katalog/fotobudki/3d-selfi-360/
-https://prokat-stolitsa.ru/katalog/fotobudki/fotozona-svadebnoe-video-selfi-360-gradusov/",,3,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotobudki/fotozona-svadebnoe-video-selfi-360-gradusov/",,3,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,https://prokat-stolitsa.ru/katalog/fotobudki/3d-selfi-360-na-svad-bu/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 42,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-na-svad-bu/,Фотобудка-фотоаппарат на свадьбу,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-na-svad-bu/,да,да,1,8,0,0,0,да,нет,5,нет,"https://prokat-stolitsa.ru/katalog/fotobudki/
 https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat/
-https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-oval-naya-na-svad-bu/",,5,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-oval-naya-na-svad-bu/",,5,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-na-svad-bu/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 43,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-svadebnyy/,Фотобудка «Фотоаппарат Свадебный»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-svadebnyy/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/fotobudki/
-https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat/",https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-kvadratnaya-na-svad-bu/,3,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat/",https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-kvadratnaya-na-svad-bu/,3,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-fotoapparat-svadebnyy/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 44,https://prokat-stolitsa.ru/katalog/fotobudki/svadebnaya-fotobudka-standart-kvadrat/,Свадебная фотобудка Standart Квадрат,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotobudki/svadebnaya-fotobudka-standart-kvadrat/,да,да,1,9,0,0,0,да,нет,10,нет,"https://prokat-stolitsa.ru/katalog/fotobudki/
 https://prokat-stolitsa.ru/katalog/dekor/dekor-girlyandy/
-https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-kvadratnaya-na-svad-bu/",,10,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotobudki/fotobudka-kvadratnaya-na-svad-bu/",,10,нет,https://prokat-stolitsa.ru/katalog/fotobudki/,https://prokat-stolitsa.ru/katalog/fotobudki/svadebnaya-fotobudka-standart-kvadrat/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 45,https://prokat-stolitsa.ru/katalog/fotozony/dekorativnaya-derevyannaya-fotozona/,Декоративная деревянная фотозона,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotozony/dekorativnaya-derevyannaya-fotozona/,да,да,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/fotozony/,"https://prokat-stolitsa.ru/katalog/fotozony/fotozona-iz-tsvetov/
-https://prokat-stolitsa.ru/katalog/fotozony/fotozona-russkaya-derevnya/",3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotozony/fotozona-russkaya-derevnya/",3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,https://prokat-stolitsa.ru/katalog/fotozony/dekorativnaya-derevyannaya-fotozona/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 46,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-sibirskiy-les/,Фотозона «Сибирский лес»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-sibirskiy-les/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/fotozony/
-https://prokat-stolitsa.ru/katalog/fotozony/fotozona-novogodnyaya-sibirskiy-les/",https://prokat-stolitsa.ru/katalog/fotozony/fotozona-novogodnyaya-arka/,3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotozony/fotozona-novogodnyaya-sibirskiy-les/",https://prokat-stolitsa.ru/katalog/fotozony/fotozona-novogodnyaya-arka/,3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-sibirskiy-les/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 47,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-sssr/,Фотозона «Тантамарески СССР»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-sssr/,да,да,1,9,0,0,0,да,нет,5,нет,"https://prokat-stolitsa.ru/katalog/fotozony/
 https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-novogodnie/
-https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-veselye/",,5,нет,https://prokat-stolitsa.ru/katalog/fotozony/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-veselye/",,5,нет,https://prokat-stolitsa.ru/katalog/fotozony/,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-tantamareski-sssr/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 48,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-zerkal-naya-otkrytka-na-svad-bu/,Фотозона «Зеркальная открытка» на свадьбу,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-zerkal-naya-otkrytka-na-svad-bu/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/fotozony/
 https://prokat-stolitsa.ru/katalog/fotozony/fotozona-zerkal-naya-otkrytka/
-https://prokat-stolitsa.ru/katalog/fotozony/zerkal-naya-fotozona/",,3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotozony/zerkal-naya-fotozona/",,3,нет,https://prokat-stolitsa.ru/katalog/fotozony/,https://prokat-stolitsa.ru/katalog/fotozony/fotozona-zerkal-naya-otkrytka-na-svad-bu/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 49,https://prokat-stolitsa.ru/katalog/kejtering/apparat-ponchikovyy-frityur/,Фритюрница для пончиков,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/kejtering/apparat-ponchikovyy-frityur/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/kejtering/apparat-dlya-churros/",,3,нет,"https://prokat-stolitsa.ru/fankeytering/
-https://prokat-stolitsa.ru/katalog/kejtering/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/apparat-ponchikovyy-frityur/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 50,https://prokat-stolitsa.ru/katalog/kejtering/bar-drakula/,Бар Дракула,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/kejtering/bar-drakula/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/bar-reinkarnatsiya/,3,нет,"https://prokat-stolitsa.ru/fankeytering/
-https://prokat-stolitsa.ru/katalog/kejtering/",,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/bar-drakula/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 51,https://prokat-stolitsa.ru/katalog/kejtering/belaya-razbornaya-barnaya-stoyka/,Белая разборная барная стойка,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/kejtering/belaya-razbornaya-barnaya-stoyka/,да,да,1,9,0,0,0,да,нет,75,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/barnye-stoyki/
 https://prokat-stolitsa.ru/katalog/kejtering/",,75,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/barnye-stoyki/
-https://prokat-stolitsa.ru/katalog/kejtering/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/belaya-razbornaya-barnaya-stoyka/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 52,https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-260-l/,Холодильник 260 л,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-260-l/,да,да,1,8,0,0,0,да,нет,7,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-180-l/",,7,нет,"https://prokat-stolitsa.ru/fankeytering/
-https://prokat-stolitsa.ru/katalog/kejtering/",,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-260-l/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 53,https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-700-l/,Холодильник 700 л,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-700-l/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/fankeytering/
 https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-335-l/,3,нет,"https://prokat-stolitsa.ru/fankeytering/
-https://prokat-stolitsa.ru/katalog/kejtering/",,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/kejtering/",https://prokat-stolitsa.ru/katalog/kejtering/holodil-nik-700-l/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 54,https://prokat-stolitsa.ru/katalog/mebel/art-ob-ekt-pole-chudes/,Арт объект Поле чудес,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/art-ob-ekt-pole-chudes/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/mebel/
-https://prokat-stolitsa.ru/katalog/mebel/boy-meshkami-na-brevne/",https://prokat-stolitsa.ru/katalog/attrakciony/shou-pole-chudes/,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/mebel/boy-meshkami-na-brevne/",https://prokat-stolitsa.ru/katalog/attrakciony/shou-pole-chudes/,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/art-ob-ekt-pole-chudes/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 55,https://prokat-stolitsa.ru/katalog/mebel/banketka-iz-poddonov-derevyannaya-s-chernoy-podushkoy/,Банкетка из поддонов деревянная с чёрной подушкой,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/banketka-iz-poddonov-derevyannaya-s-chernoy-podushkoy/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/mebel/dekorativnaya-podushka-s-myagkim-vorsom/
-https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/banketka-iz-poddonov-derevyannaya-s-chernoy-podushkoy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 56,https://prokat-stolitsa.ru/katalog/mebel/banketka-lakonichnost-belaya/,Банкетка Лаконичность белая,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/banketka-lakonichnost-belaya/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/mebel/
-https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",https://prokat-stolitsa.ru/katalog/mebel/kreslo-beloe/,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/mebel/puf-geometriya-belyy/",https://prokat-stolitsa.ru/katalog/mebel/kreslo-beloe/,3,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/banketka-lakonichnost-belaya/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 57,https://prokat-stolitsa.ru/katalog/mebel/banketka-loft/,Банкетка LOFT,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/banketka-loft/,да,да,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/mebel/,"https://prokat-stolitsa.ru/katalog/mebel/divan-swan-chernyy/
-https://prokat-stolitsa.ru/katalog/mebel/stellazh-loft/",3,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Ссылки только в черновике,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/mebel/stellazh-loft/",3,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/banketka-loft/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 58,https://prokat-stolitsa.ru/katalog/mebel/bloknot-dlya-flipcharta/,Блокнот для флипчарта,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/bloknot-dlya-flipcharta/,да,да,1,9,0,0,0,да,нет,51,нет,"https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/attrakciony/aktiviti/
-https://prokat-stolitsa.ru/katalog/attrakciony/attraktsion-bitva-robotov/",,51,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/attrakciony/attraktsion-bitva-robotov/",,51,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/bloknot-dlya-flipcharta/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 59,https://prokat-stolitsa.ru/katalog/mebel/divan-liam-beige/,Диван Liam Beige,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/divan-liam-beige/,да,да,1,9,0,0,0,да,нет,9,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/katalog/mebel/
-https://prokat-stolitsa.ru/katalog/fotozony/fotozona-8-marta/",,9,да,https://prokat-stolitsa.ru/katalog/mebel/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/fotozony/fotozona-8-marta/",,9,да,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/divan-liam-beige/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 60,https://prokat-stolitsa.ru/katalog/mebel/stellazh-orfeo-bol-shoy/,Стеллаж Orfeo большой,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/mebel/stellazh-orfeo-bol-shoy/,да,да,1,8,0,0,0,да,нет,4,нет,"https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/mebel/shkaf-teplovoy-18-polos/
-https://prokat-stolitsa.ru/katalog/mebel/stellazh-orfeo-malyy/",,4,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Условие выполнено на сайте,2026-12-29T15:38:27Z
+https://prokat-stolitsa.ru/katalog/mebel/stellazh-orfeo-malyy/",,4,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/mebel/stellazh-orfeo-bol-shoy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 61,https://prokat-stolitsa.ru/katalog/shatry/arka-shater/,Арка-шатер,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/arka-shater/,да,да,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-6x6/,"https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-10x10/
-https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-5x5/",3,нет,,,Ссылки только в черновике,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-5x5/",3,нет,,https://prokat-stolitsa.ru/katalog/shatry/arka-shater/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 62,https://prokat-stolitsa.ru/katalog/shatry/arochnyy-shater-iz-ferm-6x4-chernyy/,Арочный шатёр из ферм 6x4 Чёрный,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/arochnyy-shater-iz-ferm-6x4-chernyy/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/shatry/shater-odnoskatnyy-iz-ferm-6x4-chernyy/
-https://prokat-stolitsa.ru/katalog/shatry/shater-tonnel-nyy-iz-ferm-8x6-chernyy/",https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-iz-ferm-6x4-metallik/,3,нет,,,Ссылки только в черновике,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/shatry/shater-tonnel-nyy-iz-ferm-8x6-chernyy/",https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-iz-ferm-6x4-metallik/,3,нет,,https://prokat-stolitsa.ru/katalog/shatry/arochnyy-shater-iz-ferm-6x4-chernyy/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
 63,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-prozrachnyy-shater-10x10/,Деревянный прозрачный шатёр 10х10,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-prozrachnyy-shater-10x10/,да,да,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-prozrachnyy-shater-8x8/
-https://prokat-stolitsa.ru/katalog/shatry/prozrachnyy-derevyannyy-shater-6x6/",https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/,3,нет,,,Ссылки только в черновике,2026-12-29T15:38:28Z
-64,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-10x10/,Деревянный шатер 10x10,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/,нет,нет,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-prozrachnyy-shater-8x8/
-https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/",,2,нет,,https://prokat-stolitsa.ru/katalog/shatry/shater-pavil-on-8x10/,"Вариант вне карты, нужен ответ по canonical",2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/shatry/prozrachnyy-derevyannyy-shater-6x6/",https://prokat-stolitsa.ru/katalog/shatry/prozrachnyy-shater-sfera-9x9/,3,нет,,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-prozrachnyy-shater-10x10/,,,,,,,,Ссылки только в черновике,2026-12-29T15:49:20Z
+64,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-10x10/,Деревянный шатер 10x10,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/,нет,нет,1,8,0,0,0,да,нет,1,нет,https://prokat-stolitsa.ru/katalog/shatry/prozrachnyy-derevyannyy-shater-6x6/,"https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-6x6/
+https://prokat-stolitsa.ru/katalog/shatry/shater-kayt-6x6/",3,нет,,https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/,10 × 10 м,Деревянный шатер 10x10 · от 238 000 ₽,238000,174000,да,да,да,объединена с https://prokat-stolitsa.ru/katalog/shatry/derevyannyy-shater-6x6/,2026-12-29T15:49:20Z
 65,https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-4x4/,Шатер Пагода 4х4,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-4x4/,да,да,1,8,0,0,0,да,нет,89,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/brending/shatry/
-https://prokat-stolitsa.ru/katalog/attrakciony/avos-ka/",,89,да,,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/attrakciony/avos-ka/",,89,да,,https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-4x4/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 66,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-expo-d100/,Банкетный стол Expo D100,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-expo-d100/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-blooma/
-https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-katushka/",,3,нет,https://prokat-stolitsa.ru/katalog/stoly/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-katushka/",,3,нет,https://prokat-stolitsa.ru/katalog/stoly/,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-expo-d100/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 67,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-homer-100-white/,Банкетный стол Homer 100 White,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-homer-100-white/,да,да,1,8,0,0,0,да,нет,10,нет,"https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/dekor/derevyannye-bukvy-s-lampochkami/
-https://prokat-stolitsa.ru/katalog/shatry/pagoda-london-5x5-m-s-ostekleniem/",,10,нет,https://prokat-stolitsa.ru/katalog/stoly/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
-68,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-belyy/,Банкетный стол Nordic белый,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-chernyy/,нет,нет,1,9,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/stoly/
+https://prokat-stolitsa.ru/katalog/shatry/pagoda-london-5x5-m-s-ostekleniem/",,10,нет,https://prokat-stolitsa.ru/katalog/stoly/,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-homer-100-white/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
+68,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-belyy/,Банкетный стол Nordic белый,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-chernyy/,нет,нет,1,9,0,0,0,да,нет,4,нет,"https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-blooma/
-https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-katushka/",,3,нет,https://prokat-stolitsa.ru/katalog/stoly/,,"Вариант вне карты, нужен ответ по canonical",2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-katushka/",,4,нет,https://prokat-stolitsa.ru/katalog/stoly/,https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-chernyy/,Белый,Банкетный стол Nordic белый · от 1 500 ₽,1500,1500,да,да,да,объединена с https://prokat-stolitsa.ru/katalog/stoly/banketnyy-stol-nordic-chernyy/,2026-12-29T15:49:20Z
 69,https://prokat-stolitsa.ru/katalog/stoly/barnyy-stol-lakonichnost-s-beloy-stoleshnitsey/,Барный стол Лаконичность с белой столешницей,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/barnyy-stol-lakonichnost-s-beloy-stoleshnitsey/,да,да,1,8,0,0,0,да,нет,4,нет,"https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/stoly/kokteyl-nyy-stol-high-cube-chernyy/
-https://prokat-stolitsa.ru/katalog/stoly/stol-vysokiy-cube-loft-white/",,4,нет,https://prokat-stolitsa.ru/katalog/stoly/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/stoly/stol-vysokiy-cube-loft-white/",,4,нет,https://prokat-stolitsa.ru/katalog/stoly/,https://prokat-stolitsa.ru/katalog/stoly/barnyy-stol-lakonichnost-s-beloy-stoleshnitsey/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 70,https://prokat-stolitsa.ru/katalog/stoly/stol-rozana-belyy/,Стол Rozana Белый,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stoly/stol-rozana-belyy/,да,да,1,8,0,0,0,да,нет,46,нет,"https://prokat-stolitsa.ru/katalog/stoly/
 https://prokat-stolitsa.ru/katalog/attrakciony/aktiviti/
-https://prokat-stolitsa.ru/katalog/attrakciony/avtomat-s-igrushkami/",,46,нет,https://prokat-stolitsa.ru/katalog/stoly/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/attrakciony/avtomat-s-igrushkami/",,46,нет,https://prokat-stolitsa.ru/katalog/stoly/,https://prokat-stolitsa.ru/katalog/stoly/stol-rozana-belyy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 71,https://prokat-stolitsa.ru/katalog/stseny/arochnaya-stsena-6x4-m-chernaya/,Арочная сцена 6 × 4 м в чёрном цвете,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stseny/arochnaya-stsena-6x4-m-chernaya/,да,да,1,9,0,0,0,да,нет,6,нет,"https://prokat-stolitsa.ru/katalog/stseny/
 https://prokat-stolitsa.ru/katalog/stseny/stsena-6x4-m-iz-ferm/
-https://prokat-stolitsa.ru/katalog/stseny/stsena-arochnaya-14x10-metallik/",,6,нет,https://prokat-stolitsa.ru/katalog/stseny/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/stseny/stsena-arochnaya-14x10-metallik/",,6,нет,https://prokat-stolitsa.ru/katalog/stseny/,https://prokat-stolitsa.ru/katalog/stseny/arochnaya-stsena-6x4-m-chernaya/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 72,https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-8-kvt/,Дизельный генератор 8 кВт,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-8-kvt/,да,да,1,9,0,0,0,да,нет,13,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/9-maya/
 https://prokat-stolitsa.ru/den-materi/",,13,да,"https://prokat-stolitsa.ru/9-maya/
@@ -260,7 +260,7 @@ https://prokat-stolitsa.ru/detskij-prazdnik/
 https://prokat-stolitsa.ru/katalog/stseny/
 https://prokat-stolitsa.ru/maslenitsa/
 https://prokat-stolitsa.ru/sportivnoe-meropriyatie/
-https://prokat-stolitsa.ru/timbilding/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/timbilding/",https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-8-kvt/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 73,https://prokat-stolitsa.ru/katalog/stseny/stsena-arochnaya-6x4-metallik/,Арочная сцена 6 × 4 м «Металлик»,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stseny/stsena-arochnaya-6x4-metallik/,да,да,1,10,0,0,0,да,нет,18,нет,"https://prokat-stolitsa.ru/23-fevralya/
 https://prokat-stolitsa.ru/9-maya/
 https://prokat-stolitsa.ru/den-rozhdeniya/",,18,нет,"https://prokat-stolitsa.ru/23-fevralya/
@@ -270,7 +270,7 @@ https://prokat-stolitsa.ru/den-zashchity-detej/
 https://prokat-stolitsa.ru/hellouin/
 https://prokat-stolitsa.ru/katalog/stseny/
 https://prokat-stolitsa.ru/maslenitsa/
-https://prokat-stolitsa.ru/rozhdestvo/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/rozhdestvo/",https://prokat-stolitsa.ru/katalog/stseny/stsena-arochnaya-6x4-metallik/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 74,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,Стул Кьявари прозрачный,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,да,да,1,10,0,0,0,да,нет,311,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/23-fevralya/
 https://prokat-stolitsa.ru/den-materi/",,311,да,"https://prokat-stolitsa.ru/23-fevralya/
@@ -282,45 +282,61 @@ https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/katalog/dekor/
 https://prokat-stolitsa.ru/katalog/kejtering/
 https://prokat-stolitsa.ru/katalog/stulya/
-https://prokat-stolitsa.ru/rozhdestvo/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
-75,https://prokat-stolitsa.ru/katalog/stulya/chiavari-mahogany/,Стул Кьявари под красное дерево,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,нет,нет,1,9,0,0,0,да,нет,7,да,"https://prokat-stolitsa.ru/
+https://prokat-stolitsa.ru/rozhdestvo/",https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
+75,https://prokat-stolitsa.ru/katalog/stulya/chiavari-mahogany/,Стул Кьявари под красное дерево,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,нет,нет,1,9,0,0,0,да,нет,311,да,"https://prokat-stolitsa.ru/
+https://prokat-stolitsa.ru/23-fevralya/
+https://prokat-stolitsa.ru/den-materi/",,311,да,"https://prokat-stolitsa.ru/23-fevralya/
+https://prokat-stolitsa.ru/den-materi/
+https://prokat-stolitsa.ru/den-rozhdeniya/
+https://prokat-stolitsa.ru/detskij-prazdnik/
+https://prokat-stolitsa.ru/hellouin/
+https://prokat-stolitsa.ru/katalog/
 https://prokat-stolitsa.ru/katalog/dekor/
-https://prokat-stolitsa.ru/katalog/stoly/",,7,да,"https://prokat-stolitsa.ru/katalog/dekor/
-https://prokat-stolitsa.ru/katalog/stoly/
-https://prokat-stolitsa.ru/katalog/stulya/",,"Вариант вне карты, нужен ответ по canonical",2026-12-29T15:38:28Z
-76,https://prokat-stolitsa.ru/katalog/stulya/chiavari-smoke/,Стул Кьявари дымчатый,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,нет,нет,1,10,0,0,0,да,нет,13,да,"https://prokat-stolitsa.ru/
-https://prokat-stolitsa.ru/9-maya/
-https://prokat-stolitsa.ru/katalog/stulya/",,13,да,"https://prokat-stolitsa.ru/9-maya/
-https://prokat-stolitsa.ru/katalog/stulya/",,"Вариант вне карты, нужен ответ по canonical",2026-12-29T15:38:28Z
-77,https://prokat-stolitsa.ru/katalog/stulya/ps-7af07eda/,Стул Гост чёрный,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/ps-780419d7/,нет,нет,1,8,0,0,0,да,нет,2,нет,"https://prokat-stolitsa.ru/katalog/stulya/
-https://prokat-stolitsa.ru/katalog/stulya/ps-2d3a38a3/",,2,нет,https://prokat-stolitsa.ru/katalog/stulya/,https://prokat-stolitsa.ru/katalog/stulya/ps-5da1b206/,"Вариант вне карты, нужен ответ по canonical",2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/kejtering/
+https://prokat-stolitsa.ru/katalog/stulya/
+https://prokat-stolitsa.ru/rozhdestvo/",https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,Красное дерево,Стул Кьявари под красное дерево · от 380 ₽,380,250,да,да,да,объединена с https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,2026-12-29T15:49:20Z
+76,https://prokat-stolitsa.ru/katalog/stulya/chiavari-smoke/,Стул Кьявари дымчатый,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,нет,нет,1,10,0,0,0,да,нет,311,да,"https://prokat-stolitsa.ru/
+https://prokat-stolitsa.ru/23-fevralya/
+https://prokat-stolitsa.ru/den-materi/",,311,да,"https://prokat-stolitsa.ru/23-fevralya/
+https://prokat-stolitsa.ru/den-materi/
+https://prokat-stolitsa.ru/den-rozhdeniya/
+https://prokat-stolitsa.ru/detskij-prazdnik/
+https://prokat-stolitsa.ru/hellouin/
+https://prokat-stolitsa.ru/katalog/
+https://prokat-stolitsa.ru/katalog/dekor/
+https://prokat-stolitsa.ru/katalog/kejtering/
+https://prokat-stolitsa.ru/katalog/stulya/
+https://prokat-stolitsa.ru/rozhdestvo/",https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,Дымчатый,Стул Кьявари дымчатый · от 280 ₽,280,250,да,да,да,объединена с https://prokat-stolitsa.ru/katalog/stulya/chiavari-crystal/,2026-12-29T15:49:20Z
+77,https://prokat-stolitsa.ru/katalog/stulya/ps-7af07eda/,Стул Гост чёрный,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/stulya/ps-780419d7/,нет,нет,1,8,0,0,0,да,нет,32,нет,"https://prokat-stolitsa.ru/katalog/stulya/
+https://prokat-stolitsa.ru/katalog/attrakciony/4-v-ryad/
+https://prokat-stolitsa.ru/katalog/attrakciony/bashnya/",,32,нет,https://prokat-stolitsa.ru/katalog/stulya/,https://prokat-stolitsa.ru/katalog/stulya/ps-780419d7/,Чёрный,Стул Гост чёрный · от 470 ₽,470,250,да,да,да,объединена с https://prokat-stolitsa.ru/katalog/stulya/ps-780419d7/,2026-12-29T15:49:20Z
 78,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-tsvetov-s-podsvetkoy/,Буквы и цифры из цветов с подсветкой,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-tsvetov-s-podsvetkoy/,да,да,1,8,0,0,0,да,нет,3,нет,"https://prokat-stolitsa.ru/katalog/svet/
 https://prokat-stolitsa.ru/katalog/svet/aeromen-kolonna-s-podsvetkoy/
-https://prokat-stolitsa.ru/katalog/svet/led-shar-diametrom-1-5m-shag-2-5/",,3,нет,https://prokat-stolitsa.ru/katalog/svet/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/svet/led-shar-diametrom-1-5m-shag-2-5/",,3,нет,https://prokat-stolitsa.ru/katalog/svet/,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-tsvetov-s-podsvetkoy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 79,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-zhivyh-tsvetov-s-podsvetkoy/,Буквы и цифры из живых цветов с подсветкой,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-zhivyh-tsvetov-s-podsvetkoy/,да,да,1,9,0,0,0,да,нет,6,нет,"https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/svet/",,6,нет,"https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/katalog/mebel/
-https://prokat-stolitsa.ru/katalog/svet/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/svet/",https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-iz-zhivyh-tsvetov-s-podsvetkoy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 80,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-s-neonovoy-podsvetkoy/,Буквы и цифры с неоновой подсветкой,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-s-neonovoy-podsvetkoy/,да,да,1,9,0,0,0,да,нет,5,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/den-rozhdeniya/
 https://prokat-stolitsa.ru/katalog/svet/",,5,да,"https://prokat-stolitsa.ru/den-rozhdeniya/
-https://prokat-stolitsa.ru/katalog/svet/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/svet/",https://prokat-stolitsa.ru/katalog/svet/bukvy-i-tsifry-s-neonovoy-podsvetkoy/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 81,https://prokat-stolitsa.ru/katalog/svet/sledyaschiy-prozhektor-clay-paky-shadow-qs-st-1200/,Следящий прожектор Clay Paky Shadow QS-ST 1200,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/svet/sledyaschiy-prozhektor-clay-paky-shadow-qs-st-1200/,да,да,1,9,0,0,0,да,нет,55,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/den-rozhdeniya/",,55,да,"https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/den-rozhdeniya/
 https://prokat-stolitsa.ru/katalog/svet/
-https://prokat-stolitsa.ru/maslenitsa/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/maslenitsa/",https://prokat-stolitsa.ru/katalog/svet/sledyaschiy-prozhektor-clay-paky-shadow-qs-st-1200/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 82,https://prokat-stolitsa.ru/katalog/svet/zenitnyy-prozhektor-dialighting-xq-7000/,Зенитный прожектор Dialighting XQ-7000,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/svet/zenitnyy-prozhektor-dialighting-xq-7000/,да,да,1,9,0,0,0,да,нет,6,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/hellouin/
 https://prokat-stolitsa.ru/katalog/svet/",,6,да,"https://prokat-stolitsa.ru/hellouin/
-https://prokat-stolitsa.ru/katalog/svet/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/svet/",https://prokat-stolitsa.ru/katalog/svet/zenitnyy-prozhektor-dialighting-xq-7000/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 83,https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-tv-50-i-kolonkoy-1-5-kvt/,"Караоке с ТВ 50 дюймов и колонкой 1,5 кВт",200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-tv-50-i-kolonkoy-1-5-kvt/,да,да,1,9,0,0,0,да,нет,4,нет,"https://prokat-stolitsa.ru/katalog/mebel/
 https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-plazmoy-50-i-kolonkoy-3-kvt/
-https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-tv-50-dyuymov-i-kolonka-1-5-kvt/",,4,нет,https://prokat-stolitsa.ru/katalog/mebel/,,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-tv-50-dyuymov-i-kolonka-1-5-kvt/",,4,нет,https://prokat-stolitsa.ru/katalog/mebel/,https://prokat-stolitsa.ru/katalog/zvuk/karaoke-s-tv-50-i-kolonkoy-1-5-kvt/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
 84,https://prokat-stolitsa.ru/katalog/zvuk/zvukovoy-komplekt-3kvt-na-30-90-chelovek/,Звуковой комплект 3кВт на 30-90 человек,200,"index,follow,max-image-preview:large",нет,https://prokat-stolitsa.ru/katalog/zvuk/zvukovoy-komplekt-3kvt-na-30-90-chelovek/,да,да,1,9,0,0,0,да,нет,32,да,"https://prokat-stolitsa.ru/
 https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/detskij-prazdnik/",,32,да,"https://prokat-stolitsa.ru/den-materi/
 https://prokat-stolitsa.ru/detskij-prazdnik/
-https://prokat-stolitsa.ru/personal/",,Условие выполнено на сайте,2026-12-29T15:38:28Z
+https://prokat-stolitsa.ru/personal/",https://prokat-stolitsa.ru/katalog/zvuk/zvukovoy-komplekt-3kvt-na-30-90-chelovek/,,,,,,,,Условие выполнено на сайте,2026-12-29T15:49:20Z
