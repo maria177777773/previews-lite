@@ -1,0 +1,2060 @@
+{
+  "partners": {
+    "https://arenda-attrakcionov.ru/aerobejsbol/": {
+      "status": 200,
+      "sha256": "c01c098a1229c326490e53ba966e787951c8b87f57173f5e077b9730a27b33d9",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/aeroxokkej/": {
+      "status": 200,
+      "sha256": "fe1829ba587c1d4097e163f42967d0f5c0a1ac99f4c03dbc19682708712590c0",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/armeyskie-buterbrody/": {
+      "status": 200,
+      "sha256": "d2c046330a52106934945244e81d8c10f7a6618bf08f6b0d0884cd93d3e3f916",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/avtomobilnyj-podium-4x6-m/": {
+      "status": 200,
+      "sha256": "9575356dea19db8d132914433eb71e6b4fac1e690a891590c22a7a56a3de29c3",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/avtomobilnyj-podium-kruglyj-d3-m/": {
+      "status": 200,
+      "sha256": "8249bdd5221fdac17f94ade8cec65fb9da51825db2d439f9d41d7cd1acad4ebf",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/avtomobilnyj-podium-kruglyj-d6-m/": {
+      "status": 200,
+      "sha256": "4b8413dac305f03d4fdb31aad12d4a722317a0e3d4561122c05edd0d6e128ab2",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/balans-bord/": {
+      "status": 200,
+      "sha256": "323437237bf287cef6bb233ce60916277b0e4cdbfe33d8be93f3d632e7ebf310",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/": {
+      "status": 200,
+      "sha256": "bf16ed7cc1e3a361dbe37635dc4d5d23a72a766f8794d3292be1b2ea3fb46c70",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/bandzhi-basketbol/": {
+      "status": 200,
+      "sha256": "ecb58d378fed5d34aba726e07e7601e88d8eaf878df62eda44ae77aba9290922",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/basketbol-sssr/": {
+      "status": 200,
+      "sha256": "2c970629ebf39df2cb31d18b4b617b03f60f04dafc03132c82a9bc8fd3e79066",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/biatlonnyj-tir/": {
+      "status": 200,
+      "sha256": "bdfee6e340aaad58aae30dd629f91e9e97a40154208b77ee8a837094a79733b0",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/bojler-s-sistemoj-dlya-varki-kofe/": {
+      "status": 200,
+      "sha256": "5b09c353e22bbc5a4b1f8ba67bfd1ca2f4a942a75e86f255759aa6f38c82a7c7",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/bokserskaya-lovushka/": {
+      "status": 200,
+      "sha256": "aff80010ed09af0593a5408843a933f75f8d0027181bbbf175cf75fe74112ed6",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/boulingmini/": {
+      "status": 200,
+      "sha256": "736bbe402eb3170b53fe04ff0eba283dc79aac840b0148d6ef7a4ea20507abb0",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/ccena-dvuskatnaya-6x4-metallik/": {
+      "status": 200,
+      "sha256": "086514c8c0e94fd09dc157762356c33fef98451049a5b73138924852b4664d78",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dezinfekciya-territorii/": {
+      "status": 200,
+      "sha256": "a6ee4ddb77d8b579b9772f1c2f11bb1b776a01897877f2bf5a5389475012f1b8",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dizelnyy-generator-16-kvt-dca-25s/": {
+      "status": 200,
+      "sha256": "77358e7e349e12883526df3f1381dd107e475cbb554a2c4027c16747f01b34fa",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dizelnyy-generator-20-kvt-dca-30s/": {
+      "status": 200,
+      "sha256": "82ab1bda97a6134d2e955e670b6f0b54a3f8f53aebf2c5b5f594e89375b836b8",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dizelnyy-generator-30-kvt-dca-45s/": {
+      "status": 200,
+      "sha256": "59bc7ea25b5138dc6c36bc07ce32e89fcc81961aec09615016efd2502a9b6a20",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dojnaya-korova/": {
+      "status": 200,
+      "sha256": "0dc6a60e55fe2ef531210e8fbc8eed7868114befbd60ab3c95e522c1ed06225a",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dojnaya-koza/": {
+      "status": 200,
+      "sha256": "34ef63866a8f5215d152b89d0ca84108312f955969a2d372192b3a9cca684821",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dostavka-piccy/": {
+      "status": 200,
+      "sha256": "bd48c2f1b90c4244e4a252cc79f69a71f0733b87670a731de4c60ec4aaf5add4",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/dzhenga-po-russki/": {
+      "status": 200,
+      "sha256": "b8f78cdb3aee9ba1a12ac3bbb144d831af804efcadd5fbe461f50c5cfd01d075",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/fakel-sportivnyj/": {
+      "status": 200,
+      "sha256": "dc26a6b15d572f624560411bf6c7cd0a9ebaa4f9419c87deb26c49f8fa82a51d",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/fletbol/": {
+      "status": 200,
+      "sha256": "7634b5dd20258b3f804380a6bc88b3db719033d8e0f734bb9e7b633360566187",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/florbol/": {
+      "status": 200,
+      "sha256": "3e4974b3e53765f89355178b48c1a53751b14b0d66891ccdb9e5870d5d3d0930",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/fotoprinter-dnp-ds-rx1hs/": {
+      "status": 200,
+      "sha256": "4f01e76c7f4b45a9dff39d962797a076c7a34f2c5985032b987204344a1104b2",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/gigantskaya-selfi-palka/": {
+      "status": 200,
+      "sha256": "00ca8f782e0c4435d609d7ef08dee224ed5d69f68d3ccc4da1d3e8340aa1ad36",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/grissini-s-parmskoj-vetchinoj/": {
+      "status": 200,
+      "sha256": "8297c2abb3068324a4dbc3dcf014ac3aa639a640e549a6087b79cbd7a8ab802f",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/hokkey-vr/": {
+      "status": 200,
+      "sha256": "022ea0fac3ac19370f01e835fe2c67f7be82e4b856c9ac05f0e7875210845db4",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/interaktivnyj-stol-32-dyujma-fhd/": {
+      "status": 200,
+      "sha256": "abaf1a15278757a0762d2f477eed76ba0178b549eadac7371364f45d14db1c5d",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/izgotovlenie-bukv-i-cifr-115-sm/": {
+      "status": 200,
+      "sha256": "9b67bcd1d853aaf0f444b3776e7fc89698c5e1ca74ac91128e9328e7875e5829",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/karaoke-mashina/": {
+      "status": 200,
+      "sha256": "fdd49854052c9240e62992b8fe964bac5c3d913f9375a7d1bc791090b3ff7203",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/kovrik-gimnasticheskij/": {
+      "status": 200,
+      "sha256": "9c0137eb888398f424c80a2c76712f46b39231b9ea32163adf76fa4d3d478a65",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/labirint-kruglyy/": {
+      "status": 200,
+      "sha256": "fbd73a19a2f0fbf027486e49863f8d84dcee87d71332da6cc0c470dbfa8e3976",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/led/": {
+      "status": 200,
+      "sha256": "2b141fe64811ad65e3469a7b1a745667b9a447b2a167cc0b2816afbaf92796ea",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/lozhechnyj-tir/": {
+      "status": 200,
+      "sha256": "750da8e8af32433ff1d3f65252fe9e2da85272501bed63ef7cf0de76900a8cf5",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/makaronovarka/": {
+      "status": 200,
+      "sha256": "509a1a575f92cf80728189942f68a2c830a2af0809fda2bbe06adb67f88bd322",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/maslenichnyy-stolb/": {
+      "status": 200,
+      "sha256": "78aad0de2a981a939230002a50c9d67627953be96bfb6cf461b28a275cbb6caa",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/muzykalnyy-dzheday-vr/": {
+      "status": 200,
+      "sha256": "6ef12b367930b55f8c070a77e4065b3d3076fd99bb50f4d650ee5c6a433a446e",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/noutbuk-hp-6910p/": {
+      "status": 200,
+      "sha256": "ace2295a10456c1cba360f0b4d79288429fb8cac85f8e56b5ac67b30b8ac1ebd",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/noutbuk-hp-pavilion-g7/": {
+      "status": 200,
+      "sha256": "9237c8f3dbd6c397cc30eacd9fc414678d53569e263bb71559f36632dbf012f9",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/noutbuk-lenovo-b590/": {
+      "status": 200,
+      "sha256": "b2ee65fac58ed1e4ed2247623a7fc9e4819637808c5d7f9936c5e22f59bbd927",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/noutbuk-packard-bell-easynote-ts11/": {
+      "status": 200,
+      "sha256": "61ac1409f0c7ff62d471722707e5a6c5fc4bd7cefba5a4ce18b05b748e3a8b94",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-5x5-m/": {
+      "status": 200,
+      "sha256": "124206b4c2921ebe500dae10faf4f81ef997f65bbaf022a223f103f26ecacda1",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-6x5-m/": {
+      "status": 200,
+      "sha256": "c76fcde254875a302548f18882bf87c5fa74ef254a554928abf397d3b1b2a2da",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-6x7-m/": {
+      "status": 200,
+      "sha256": "66ef0b8d3fccfad3672c3dca1dad11acca333577d20189de1352d9c86e6aacff",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-8x4-m/": {
+      "status": 200,
+      "sha256": "eeba507369049d5a7eb68576345f1c7652ac1bcadc8958225fb857daef54f716",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-8x8-m/": {
+      "status": 200,
+      "sha256": "6f142d8aa9ba556ab1bd961288d9070b82e6156b550c7145d1c6a4b3ed81d1be",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-chetvert-kruga-100x1-4/": {
+      "status": 200,
+      "sha256": "c3e329b0f84781fc78ccc701cf5e9228ebd0a5461f011b8a1b1b32894d4960de",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-kruglyj-d2-m/": {
+      "status": 200,
+      "sha256": "cebae1f93a1fa219f394e94f12d623613906ff418fda4dcb3a6ab08aef8f3abc",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/podium-zakruglyonnyj-4x3-m/": {
+      "status": 200,
+      "sha256": "cd7f419f609f15036f001da9cbf328ef9423cecf6be43068c46461f0c2217899",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/press-voll-teleskopicheskiy/": {
+      "status": 200,
+      "sha256": "40e3b0dee36cafb454c6a5abef020de225db42e95f5ec6dc175c2774e054a192",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-brother-dcp-l2550dw/": {
+      "status": 200,
+      "sha256": "56aa46fac802d239813cd630d00108be02b7a98b2da4c96b8614c472b1f07d5c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-brother-hl-l2300d/": {
+      "status": 200,
+      "sha256": "eec1510bb3eb77c614a6e44d85ccfa117a5779b5b8a96d625cc20d03cb222154",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-brother-hl-l2320d/": {
+      "status": 200,
+      "sha256": "e92d96485adb63dc839af549782dd97a85f8e2ffb77251fcc91589dbe9511c03",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-canon-imageclass-lbp6030w/": {
+      "status": 200,
+      "sha256": "39d17262438e0beffefac5390a3998d1417b5473e2be07523bea186b6e425258",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-canon-imageclass-mf445dw/": {
+      "status": 200,
+      "sha256": "25d2051e95af971d5f476b486718d22d5200561dd1841e745ae0b21bfdaf45ff",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-epson-ecotank-l3150/": {
+      "status": 200,
+      "sha256": "5c1816d1ee9e9ebaadfb76094278e796f53d6f86bbbddc204ab124762082497b",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-epson-workforce-al-m200dn/": {
+      "status": 200,
+      "sha256": "1a53966e253a8648cf01ca4eb49baf7930d118eae16e98c29e8015e3aa40862d",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m102w/": {
+      "status": 200,
+      "sha256": "a5a45b3a6c2e13ec064d4ea492a31cd777342a68403d0d0e98bad3b0e1c4f5a9",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m15w/": {
+      "status": 200,
+      "sha256": "bae8811a4365ad9784f017a9961945b4ca57adf4cf0023eb62cbbace1425ee18",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m203dw/": {
+      "status": 200,
+      "sha256": "ba27ccd87077d8f462a33dacd31daec0234c2fb5dd14e29e69000834b8435227",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m404n/": {
+      "status": 200,
+      "sha256": "ea2d70271bf75ba67a58c49beb8c55ee45667ccd02898d6960bb0e55f9aa0e0a",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-samsung-xpress-m2020/": {
+      "status": 200,
+      "sha256": "d852c5029ab5701b065bd45a2fd7b179392ab65f592b8bdd80bfe3fff9b642f3",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/printer-samsung-xpress-m2070w/": {
+      "status": 200,
+      "sha256": "0f666384ce6a2c7bb8014e2b4e8721bf511dfefcea69c5a39c9b018fe3c5c19c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/proektor-barco-hdx-w20-flex/": {
+      "status": 200,
+      "sha256": "9a9fb2f4bc33e246457622329a90fe333011eb7343577f6fcb08cc636296a5b2",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/proektor-barco-rlm-w14/": {
+      "status": 200,
+      "sha256": "d4ff36ddac9767c98bf30cf45d8d71b8d9195d4cf31b1a05fbe86918fe1a69c3",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/proektor-sanyo-plc-xf45/": {
+      "status": 200,
+      "sha256": "8f89597e25f45b34068b0dad1c98afc7dd5cafe535c596ec9bb467709633c628",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/proektor-sanyo-plc-xf47/": {
+      "status": 200,
+      "sha256": "5686f76e67d40264ed7c2faa1454beaa92af9e2c5694d0a51d4080cc535e3139",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/registraciya-na-100-chelovek/": {
+      "status": 200,
+      "sha256": "bb76ac5459022e30cd96892a36a8f3a213ae59f8817972a9c80549ff8540da0b",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sadovyj-stul-acapulco-chair-chyornyj/": {
+      "status": 200,
+      "sha256": "8410f367f9280c04801ad48ce02bcce7fff3bd00a696bcbd7c16234eb762b2dc",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-arochnaya-10x8-m-metallik/": {
+      "status": 200,
+      "sha256": "bfa01e0b4c569f68f3c993cc7ad7dc103d89857c7c8062a5d7a147206415fc20",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-arochnaya-12x10-m-metallik/": {
+      "status": 200,
+      "sha256": "e86e1f020faf39a4371fd1eda44dc140b47f5430ef8e0a5b0e5af3c1ce07e810",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-arochnaya-14x10-m-metallik/": {
+      "status": 200,
+      "sha256": "03a498a98bb0b53586b911a50b47d587acca3a6c21c1028d8151be5339b430bd",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-arochnaya-4x3-metallik/": {
+      "status": 200,
+      "sha256": "7b2e318aef4b12fd11c09987e8642d659b1f32eb02832ada39ece656a42c4411",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-arochnaya-6x4-m-metallik/": {
+      "status": 200,
+      "sha256": "d9ffd825e3eb88a837d16a520b4cc35d37ca4f94af8c20102455ecedaeda22b7",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-dvuskatnaya-10x8-m-metallik/": {
+      "status": 200,
+      "sha256": "d636c030f5a16c19dbacf1e9c72abf0a289f9a0fd9adfa0e4057ac24b68fc2f5",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-dvuskatnaya-12x10-m-metallik/": {
+      "status": 200,
+      "sha256": "3ec7cdf00df29f8cb463fae440d1d1fc4ed929df1faf71adf44bea87bc3e7b8c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-dvuskatnaya-14x10-m-metallik/": {
+      "status": 200,
+      "sha256": "b28a00bb9c797adea09da96a3d2c41c378529f1a0d8eea56c575b6a98ab359b2",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-dvuskatnaya-4x3-m-metallik/": {
+      "status": 200,
+      "sha256": "fbbf82fe08e427d19d943aa6f2a87a9c0bc207cae9561af7797be407bbdb6360",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-dvuskatnaya-8x6-metallik/": {
+      "status": 200,
+      "sha256": "9796b5365a32e4363fbd56aea4fab9303a375ee582b84ee795252de25639cbcd",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-10x8-m-metallik/": {
+      "status": 200,
+      "sha256": "4ac0ff89ccfd2ec510b2394d1b29faa29286fb983d70a3e8b4a3456d6eba8a9b",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-12x10-m-metallik/": {
+      "status": 200,
+      "sha256": "d016c4db44625ed8c2e4f8ade95f025b927e7b3fede248ed2473b36b6518eb57",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-14x10-m-metallik/": {
+      "status": 200,
+      "sha256": "4735958b78c5fa9ba1459f5173cddd5746e6b611dc2e1aeb3c72514b67f1bed1",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-4x3-chernaya/": {
+      "status": 200,
+      "sha256": "c9477a4e840542fb1d03a7a2e077a276f342b3036acc6d38af807adfac0693bf",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-6x4-m-metallik/": {
+      "status": 200,
+      "sha256": "2b17cc3a47d01535e4e4938778c2e7305e67bef1f125c64e153a7aaa44866d05",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/scena-odnoskatnaya-8x6-m-metallik/": {
+      "status": 200,
+      "sha256": "f55dc22f6d8970760ef1d56b79dc87506e71f6c3534222f0b9312c73677e9ba8",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shafflbord-shaibord/": {
+      "status": 200,
+      "sha256": "344b5e8645d85371b71b6fe277e1459fd81ab2f2daf3ec491bc751a4e11c4021",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shampura/": {
+      "status": 200,
+      "sha256": "bbd755bddc24a8838219f01722e45671fe381cfb3cc13a32d30be1ebd0094338",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shatyor-dvuskatnyy-iz-ferm-10x8-metallik/": {
+      "status": 200,
+      "sha256": "487f23aaff2f5c0719606479411650f9f8dfe66c77668d3181e823b0f895c192",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shaxmaty-nastolnye/": {
+      "status": 200,
+      "sha256": "bb008f725d0346a2bb271b5d3e45ec77fa5e2e23c2f8ef7dd7f038367aa72031",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shok-ruletka/": {
+      "status": 200,
+      "sha256": "0cc8b33d2b563923dc3076d1e05a7587ede85c01e242212f0ff9b1775e725416",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/shumovka/": {
+      "status": 200,
+      "sha256": "e153899ac248d7aaf7b9d9eaa294bf2c70cd698696ead240cd9e797cee209ca3",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-bogatyrskiy-molot/": {
+      "status": 200,
+      "sha256": "b2d8dce92d42299a513ed328b729ba5207c0972e4265201deeaccc7b54d6381f",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-futbol/": {
+      "status": 200,
+      "sha256": "636ebb98c852c38fbff2fcc7af3100431838449287fa08cfe04e068782939505",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-german/": {
+      "status": 200,
+      "sha256": "2cf418cf6cb8d6b66bc253c3fa83d2839a0dee988b71e6935ef62e490d23aabf",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-greblya/": {
+      "status": 200,
+      "sha256": "60d704b14ba1367b568e2061716ddc9fcf5563e758010128b882a52987d7d284",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-molotoboec/": {
+      "status": 200,
+      "sha256": "7f4561e055f4cac10dbd357ce0493cf1820debee9c78dc45293522215d5eaf72",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-narkotikam-boj/": {
+      "status": 200,
+      "sha256": "5041ba8972dc4a98aea5dff01039c030a4a06eecbd01d94ec15d9aee78db8c7c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-velosiped/": {
+      "status": 200,
+      "sha256": "0bf4bf6e42d0aff9a5a3967ed8a1483b08dcb5e43a0f05d60caceb9c230f3e21",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-vertikalnyj/": {
+      "status": 200,
+      "sha256": "2f71040f300129ae330e939e1b325a1b1cf372914317803f9af2096dcc34441b",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/silomer-xokkej/": {
+      "status": 200,
+      "sha256": "9f66d06119e6e60df9ea6f68a3b958b7f1eb8c29fb34fcbd794d332bcb1e3f1a",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sotejnik/": {
+      "status": 200,
+      "sha256": "c3aeea06ae1f62622cd3dc12d5d420f2d531e3f3322eb0112bfbe2dbc677a2b4",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/specnaz-vr/": {
+      "status": 200,
+      "sha256": "db7e2d1d81bb70ade20e8c2a5412ac838ec997ad4a389646ef20ce97d7b664ff",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/spidminton/": {
+      "status": 200,
+      "sha256": "95583b7a084fa7c9d910deb33bd4f82318fa4e44a8f5161df97d8ed9492ce9f9",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/stol-zhurnalnyj-homer-chyornyj/": {
+      "status": 301,
+      "location": "/banketnyj-stol-homer-chernyj-150/",
+      "excluded": "Другая модель"
+    },
+    "https://arenda-attrakcionov.ru/stul-banketnyj-cristal-light/": {
+      "status": 200,
+      "sha256": "ecbf77ea7b176e6dcd35fb27328b949bdcd5dbb3fec0327be9646f957ae250af",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/stul-barnyj-eames-belyj/": {
+      "status": 200,
+      "sha256": "ecd33e9ee7d30a075c8fb4dbc86d2ba09e626311c256f595401f38031db16029",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/stul-plastik-belyj/": {
+      "status": 200,
+      "sha256": "b7f9921b962776180e80d0280fd9db9c718b89bd854ddd60d2e62f26813ae9df",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sumo-borba/": {
+      "status": 200,
+      "sha256": "14d4d244bb19cdecd2137d9f21ed033d3907ff65eeb9665aca81768c80eeb783",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sumoxokkej/": {
+      "status": 200,
+      "sha256": "1a8d1c85e903fc087b32ae43ea6b457330c7eb590f7fa0d759f8cb5010fd3ac2",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sup-gorohovyy/": {
+      "status": 200,
+      "sha256": "37cb6834ebd3c9cd85cd2f76ff377d27e66fdb8675b3b1b6f6e81aa6d6bedf1c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sup-gribnoy/": {
+      "status": 200,
+      "sha256": "6ba5fe65f0f2238a772c79d391d30b8be8b4a8a6c25dd2ddacda75dcd484f23a",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sup-kurinyy/": {
+      "status": 200,
+      "sha256": "b543fe13c98dee18def93f5ea1100f05ceae2dbf85f65cc18f26e1e78473114c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/sup-shurpa/": {
+      "status": 200,
+      "sha256": "96fb0ddc2c6196196e8390427ed8cb169f6b8b76e9e3074411177462caaade1c",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/tancevalnyj-kovrik/": {
+      "status": 200,
+      "sha256": "94bf7f8e0ea08452bdbe8589322c7bf26c8fcb7a596e1f344e6ee0f68f4b77ec",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/tennis-mini-pong/": {
+      "status": 200,
+      "sha256": "2526a98859b615bcb7c3c054d2b8dd9c49cb8ef8a3299365d8fd0cb9b4aba567",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/termoboksy-90-l/": {
+      "status": 200,
+      "sha256": "fd8eab2bb57dbe10db1824258e5d92685399dcacb9451a2e511842a67b4b1215",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/tir-voennyj/": {
+      "status": 200,
+      "sha256": "61a6697c84913c81492db3db39632479d30bcfc7daf1f3bf2044e8829c9225a6",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/vk-fotoprinter/": {
+      "status": 200,
+      "sha256": "6d53f2cb0161661d62b9ce6c2c53f0d4ff2c9bed8c7cab91f0a0be72b5b27218",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/voda/": {
+      "status": 200,
+      "sha256": "f21c9bfa5b39d8a73c6af682c4e325353f2512755a4ec344e641f3ac9cdf10eb",
+      "hints": 0
+    },
+    "https://arenda-attrakcionov.ru/volejbol-komandnyj/": {
+      "status": 200,
+      "sha256": "c5a4f2bcab53a821902fe0ef0f4ea70dbd023e22cafc10f15366d30e895b0edf",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/aerobeysbol/": {
+      "status": 200,
+      "sha256": "01853197441c747d9d8e088e0315b2e7086502bab71aa08ecd2a52baeee93d09",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/aerohokkey/": {
+      "status": 200,
+      "sha256": "596276b32dccc69a22d8e785a37981b62c966652939f76ebd171d87c8b0d0ac9",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/arochnaya-scena-10h8-metallik/": {
+      "status": 200,
+      "sha256": "8ed0ab92651be9367fb762ca1f6c8ff355d40ff1fcb3926e405fe56485e580a5",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/arochnaya-scena-12h10-metallik/": {
+      "status": 200,
+      "sha256": "aa47c963f779e616b19e31527bad0feec353dd6e92dfd48210f2891d1470ddce",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/avtomobilnyj-podium-4h6/": {
+      "status": 200,
+      "sha256": "538488ee6655a056fc0b1ff28403ce49d68002b4971b7b45bb66a6b670b6577d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/avtomobilnyj-podium-kruglyj-d3-m/": {
+      "status": 200,
+      "sha256": "3bbc0e9042a65cea4f6961627c48e97b2fc8af7296259067bebd42e7868f0730",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/avtomobilnyj-podium-kruglyj-d6-m/": {
+      "status": 200,
+      "sha256": "8546f53cfe5de9d9551c9cf68ee660efe0424e4a3787506d4258d78b37adfc7f",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/balans-bord/": {
+      "status": 200,
+      "sha256": "012c2eee95ef1f1ab24ab5bef07bd36d700531d322706db265be305c90c3bf1d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/": {
+      "status": 200,
+      "sha256": "a12e00d2f0e3456365a8973b97e8fe9017f41690cfe078ea8bb1e57f108f85aa",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/bojler-s-sistemoj-dlya-varki-kofe/": {
+      "status": 200,
+      "sha256": "a7bb688e497d9d1649562605667bac70945a95309f895a9add3963018e152c79",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/buterbrody-armeyskie/": {
+      "status": 200,
+      "sha256": "3b65d36c8466a825ed24829b8320edc1d37529a33d385ff9efa369e1b72f64c4",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/cherniy-sadoviy-stul-acapulco-chair/": {
+      "status": 200,
+      "sha256": "9105512b5c242274c7e015611f91270979e3548cd66eac0db9290d309362fd84",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/cherniy-zhurnalniy-stol-homer/": {
+      "status": 200,
+      "sha256": "3417e2953f28010057aaaa23db28ecca4b368a8ae96c42034491423d3375fa3c",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/dizelnyj-generator-16-kvt-dca-25s/": {
+      "status": 200,
+      "sha256": "de81fc1fd2b258e6b77ac5894370d8b2bc9b6ef69b24c0ecbe329819588ffa02",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/dizelnyj-generator-20-kvt-dca-30s/": {
+      "status": 200,
+      "sha256": "4b196164f24c6e14f640b41c954ba7dabad1e63fa1e93d240bfc2fe5bbe9a9cc",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/dizelnyj-generator-30-kvt-dca-45s/": {
+      "status": 200,
+      "sha256": "d90daf14dc4d9f661da79f4f44a92f59347aae5f12597799f862dd30561bab82",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/doynaya-korova/": {
+      "status": 200,
+      "sha256": "292c12a9d4c49bc30e7c4f8478a32c805adddbabd08f25368def7dc03d9de6b3",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/doynaya-koza/": {
+      "status": 200,
+      "sha256": "78cce84fe9f976109b9d6b46092e3d1fd35ed86ae169f14908f58eef0f78472c",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/dvuskatnaya-scena-14h10-metallik/": {
+      "status": 200,
+      "sha256": "37046362b159ebdaad1385f8ecb4b9dbb7a770e95a15d37b78a687313d4d839b",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/fakel-sportivnyiy/": {
+      "status": 200,
+      "sha256": "73a1054945bb3d8bc4e32b73530770c111a4fc43305dc9072882a72e2a787f53",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/fotoprinter-dnp-ds-rx1hs/": {
+      "status": 200,
+      "sha256": "897b53b8d3b777976af2f55042aa4b5534e4f67720eea1bfb6578af5f2de3358",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/fotozona-igra-teney/": {
+      "status": 200,
+      "sha256": "be377952377c914b231e147f1eb31b52aae1917c31796d43e1bc17fb36683aab",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/fotozona-matryoshki/": {
+      "status": 200,
+      "sha256": "f7480a192c22827522ec165bdd8423964d20009477ef431815f623bf859f7a61",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/fotozona-s-letayushchimi-lepestkami/": {
+      "status": 200,
+      "sha256": "b5fda21ac84d45eed16fb524e7d04bb5ce2e3869a0a73f48771bafbd4e08fcbb",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/gigantskaya-selfi-palka/": {
+      "status": 200,
+      "sha256": "2bcbc294b30b8e80ee94a602c3d175fd199e6cc6e91670c976aeac541541ccff",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/grissini-s-parmskoy-vetchinoy/": {
+      "status": 200,
+      "sha256": "879389e41e7756a0ccdaea3eb0aa8ae0de62c516e28565278b6289029cf73cb6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/interaktivnyj-stol-32-dyujma-fhd/": {
+      "status": 200,
+      "sha256": "d2d00525b08cac296013806be701d062ca7855ca077c13eeb753a967298f73a4",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/izgotovlenie-bukv-i-cifr-115-sm/": {
+      "status": 200,
+      "sha256": "2b77394995120b8b907249856b5f7fada4387ed116ea82808e5edc7240774858",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/karaoke-mashina/": {
+      "status": 200,
+      "sha256": "49de0d4b94ad25789aa41a54abb3120fa9b84e699a07a35fadc8af33b00d1502",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/kovrik-gimnasticheskiy/": {
+      "status": 200,
+      "sha256": "5d5d43107b9c13f02fb7f0642ddebbf4532fcea83392cc212c7f42632c7c840d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/kuler-dlya-vody-nastolnyj/": {
+      "status": 200,
+      "sha256": "114277852601fba739e87fea3a8435c421523864f2538a90c94e9fcefc7f96f8",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/kurinyj-sup/": {
+      "status": 200,
+      "sha256": "6e0b67673206e58da32224b3d4bd1811a7bc7a33effcb532987cf7b4441d2b87",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/labirint-kruglyj/": {
+      "status": 200,
+      "sha256": "27377775dcea8eb78b19cf8cce746ac8ecbcebfe481f356143c85b699b3625df",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/lyod/": {
+      "status": 200,
+      "sha256": "93e4c06300965d1e4060b1dd0b9367b91bd9ead9f1af6000df065e46939ef57e",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/makaronovarka/": {
+      "status": 200,
+      "sha256": "8e46785be4339b61d3620b42235a1d84dc80ace36147ce4503cc251c3c2cc0ed",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/noutbuk-hp-6910p/": {
+      "status": 200,
+      "sha256": "890206abcee6eed1b076b849c53ac9c1ffe557d21a0bcf5a45162265904bfe11",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/noutbuk-hp-pavilion-g7/": {
+      "status": 200,
+      "sha256": "b55303d363b13470680e8776773a03714499c9a582ccb5a4b2e6fd2bdf623d48",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/noutbuk-lenovo-b590/": {
+      "status": 200,
+      "sha256": "8e6e9193d52380e4abda3b8c67c77dfc538855f44d5797b89de6700efa64bfd4",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/noutbuk-packard-bell-easynote-ts11/": {
+      "status": 200,
+      "sha256": "742fbe828aaa715e6b9d7eb2920c106f3b18eae1465a9a6fdf178fa9b74e3cb8",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/odnoskatnaya-scena-10h8-metallik/": {
+      "status": 200,
+      "sha256": "c40959f8fb8815e7fc06f1af9c215f1d8f922293dd042f06d865e3c2bb24af5d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-5h5/": {
+      "status": 200,
+      "sha256": "2ce46bab796d9aecb70e846c1e618ef9a62518dd97a612e1bab34959511c1071",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-6h5/": {
+      "status": 200,
+      "sha256": "b03c0c1465a731ec4565158fe33eba8c38d216bb5c6afe0bc8e84a98d586474c",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-6h7/": {
+      "status": 200,
+      "sha256": "2599697fcd1081955658f3fa3dc89b33a001b415a904bd88e5838dfa405ed01a",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-8h8/": {
+      "status": 200,
+      "sha256": "591706f6016064cbe28dc37227e98a45d1ec790d662336d7e1f6d256c1bee5b6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-chetvert-kruga-100h1-4/": {
+      "status": 200,
+      "sha256": "93c2ebb04996c19e7a92a783ebe70502520d2d9371727070b8ef7ddb8224cb00",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-kruglyj-d2-m/": {
+      "status": 200,
+      "sha256": "4822582c3bbb4e9ef5c6e5bd5808c19eed89c2db924859fedd5d173932d0511b",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/podium-zakruglyonnyj-4h3/": {
+      "status": 200,
+      "sha256": "15e9af30fb4e16316081288ba035744f0547efe26bf80695f68bf34ead3098f6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/press-voll-teleskopicheskij/": {
+      "status": 200,
+      "sha256": "6d84846866538a16e64f34439aa4ef5da667f34b6e5f28d6dd25b0a6c527f01e",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-brother-dcp-l2550dw/": {
+      "status": 200,
+      "sha256": "ff10a9d3524056ba756e42906880f3c5fa00a15ba47fa6022cd26132f44390a7",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-brother-hl-l2300d/": {
+      "status": 200,
+      "sha256": "bc232cfb1f756250ce325a376ba7a267b577693c63999794e215cc537edc6604",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-brother-hl-l2320d/": {
+      "status": 200,
+      "sha256": "2880328f5843527cc3beb27e6a34966a3b99bdd6a4806751cc46837e07925f4a",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-canon-imageclass-lbp6030w/": {
+      "status": 200,
+      "sha256": "ae34e4087cd8e3b34f422cbff4d953060129f0c65649e95b4328a959a22345be",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-canon-imageclass-mf445dw/": {
+      "status": 200,
+      "sha256": "8e5c39962ffa75b87b3ad84ecfb721f14e24b8d567563969a6bcf7809aa02398",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-epson-ecotank-l3150/": {
+      "status": 200,
+      "sha256": "190410c23d9ee1c13db2c3758ed6b5d5df18068615f0b8cc8079f8b2cbae1c14",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-epson-workforce-al-m200dn/": {
+      "status": 200,
+      "sha256": "24125e0cc07c0b2f5f11c3a5471503fd753652919c57cc50e0939916c10fe580",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m102w/": {
+      "status": 200,
+      "sha256": "f1555484f587fc62d9fc30708c8924265d37e56f84144df7a9b116b2fad4a565",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m15w/": {
+      "status": 200,
+      "sha256": "e970a499d0c12c3ddeda90b2f09735bd0ae72387381d0f68b006dbd8101a07c3",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m203dw/": {
+      "status": 200,
+      "sha256": "894291f2d3856a9d2fdf070acc537b0070de9216ba652f74907ffa809988d41f",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m404n/": {
+      "status": 200,
+      "sha256": "81557c5aec1a2e01de840bf2a6908206204159bf5230d50a8015cd8c0931ea93",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-samsung-xpress-m2020/": {
+      "status": 200,
+      "sha256": "493f705df34be05bf3c7401d51ce4122122feecdd45c63376d2878ac7368d0e6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/printer-samsung-xpress-m2070w/": {
+      "status": 200,
+      "sha256": "04d30fced836fae8a57d0923c361989d5fe1939c7c3abd356cc6603f90274137",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/proektor-barco-hdx-w20-flex/": {
+      "status": 200,
+      "sha256": "a77611b71a6c500f7163b410f2d3c7d03dc2d5f18e35df1991431df01da6556b",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/proektor-barco-rlm-w14/": {
+      "status": 200,
+      "sha256": "c0b8f804da0fdab6a26370543145f47cfef0670e216c50ea3be896bd62911f91",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/proektor-sanyo-plc-xf45/": {
+      "status": 200,
+      "sha256": "8053e785a0bd064140b43625579bc983be473366ba91d19d0825794dad82b9bd",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/proektor-sanyo-plc-xf47/": {
+      "status": 200,
+      "sha256": "c226230c7e52045f57190f7a25444e3f90e4ff51d92a8cbd28945a31df256e1d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/shafflbord-shaybord/": {
+      "status": 200,
+      "sha256": "a2e022f1bcbe22ea90dba65c7a1a2a5d474b9be74b60e16bb9cf22ef657194a6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/shahmatyi-nastolnyie/": {
+      "status": 200,
+      "sha256": "66bd20693e29ff50fa480e4da6a763b91d9951ab59fb432d883da9bae4e469d5",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/shampura/": {
+      "status": 200,
+      "sha256": "c639304c4da94cac115665694359f2fb88b20e39988f271cc7ce054bf5ce38db",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/shater-pagoda-5x5/": {
+      "status": 200,
+      "sha256": "68d85cf3b1397ad7b97ec343e6e16bab3aade1ef663d4b941eae3ea65236e382",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/shumovka/": {
+      "status": 200,
+      "sha256": "74dff231c8e700283b86882d3c76a020ecaf8ab04b0da2d76aed495397a5ce6b",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-football/": {
+      "status": 200,
+      "sha256": "19c163a818d4038623fc45530b24a83d586f47efd5d98fb1cf66691cd8e71d1f",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-german/": {
+      "status": 200,
+      "sha256": "c82a0b84bf99e6cba2194a1132193c61d9724f83ed20585158dc46232cda005a",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-greblya/": {
+      "status": 200,
+      "sha256": "15772280b2e15dde25d49b457a067af29be0a7b247233363be6ddfaae3e92bf6",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-hokkey/": {
+      "status": 200,
+      "sha256": "ea7158f1c4a112e2e58ba73fd7875b6dd27a097e2aa2b98fc6ef79cfbe1cbaeb",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-narkotikam-boy/": {
+      "status": 200,
+      "sha256": "caec5062d102ab204640f9963f0606703f3add10a5e582d2e6af535fb5f9d827",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-velosiped/": {
+      "status": 200,
+      "sha256": "c321c354edd8db1b3d424182e769168076560bf87132178f467d009d3bb8689a",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/silomer-vertikalnyiy/": {
+      "status": 200,
+      "sha256": "f4cba69a8057a6314a319cc3e5e7a928353675f96598324dbeb3f08167aca6d7",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/sotejnik/": {
+      "status": 200,
+      "sha256": "8421e0c51568de4c2f7eeac21c4bd1d0d75c354da470e8a889cf4cd233b91475",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/spidminton/": {
+      "status": 200,
+      "sha256": "b84e8d8fa8dfa68b2d91422d1720640df4c24169d78348ea3d9289d747740f9d",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/stul-banketnyj-cristal-light/": {
+      "status": 200,
+      "sha256": "8cf484d03a9cbbf6daf40a7c4ef389deb7847e8557b3e1b1fea3c601c9bebdb2",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/stul-barnyj-eames-belyj/": {
+      "status": 200,
+      "sha256": "7ab8d28b08058b3c5239af15f9b30c54713701c05f71342c4e0eecbe083f343b",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/stul-plastik-belyj/": {
+      "status": 200,
+      "sha256": "a7e7ac46dc64989069a67cf58750fb1fd966447e26d387e72c976dbf8b823dee",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/sup-gorohovyy/": {
+      "status": 200,
+      "sha256": "eed6827f5097bba5ab29228667ee58c1ad3c02dde0d9028ca33663cfb1e77ecc",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/sup-gribnoj/": {
+      "status": 200,
+      "sha256": "cc902a24b76f188e1117ae00e71529efcf05a8874224c34da90e6b22e00ee18a",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/sup-shurpa/": {
+      "status": 200,
+      "sha256": "d5413bfe6db4ac42bd87c7b0564635d52ca2f5d7105d465ffc0f22476fdb00ec",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/tantsevalnyiy-kovrik/": {
+      "status": 200,
+      "sha256": "87946526ac379d606622be245077e66f0759d5de2b6013a73660d275e7ac74da",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/tennis-mini-pong/": {
+      "status": 200,
+      "sha256": "cb00460b4f8eaab8430fff2d58b91ca4e48ebd27fd51782a6b75f02516580e12",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/termoboksy-90-l/": {
+      "status": 200,
+      "sha256": "3398e4a8d9e906c8584f0a0ffb6f64faec822e4104988820db8253b2b675fcff",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/vk-fotoprinter/": {
+      "status": 200,
+      "sha256": "f0dfbf4bdea05251839eb3cd5944c2b1671d959f78fb8ee0a9c479ea82f0cea4",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/voda/": {
+      "status": 200,
+      "sha256": "af2cc47e9703436c00144be48c28c30379010caa8ce2c8c94b1e9ae215e970ce",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/voleybol-komandnyiy/": {
+      "status": 200,
+      "sha256": "98920d34df070b7b1d699752808f3dca910b70a01f347610ff5634f6fb301747",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/vr-hokkej/": {
+      "status": 200,
+      "sha256": "652cf243501af23c447643012ce8e5b04b4001d17f6fd28c5755e792d163ceda",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/vr-muzykalnyy-dzheday/": {
+      "status": 200,
+      "sha256": "e894417e2fb60917dfac644c14b1ef480b5c8c35f443c8ff725a12c25facfeb0",
+      "hints": 0
+    },
+    "https://pro-interactive.ru/shop/vr-specnaz/": {
+      "status": 200,
+      "sha256": "a8faa1d57eb95ad7af4c8cef5f0b90b4f3fc35eac6e2bb5d0cbfefb2f2665930",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/aehrobejsbol/": {
+      "status": 200,
+      "sha256": "1331340582e0c541dad60c0a7f94c13d98a8622f4d6812fff2d0f47d3f5d4ceb",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/aerohokkey/": {
+      "status": 200,
+      "sha256": "0eba9e40faff221ecc7c34ec68db27e6093b5523baee8d6dd0c462b04758dd7e",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/arenda-vk-fotoprintera/": {
+      "status": 200,
+      "sha256": "205d497cf48fc1bd7005af7158637d6e8b83824a47710688fea7d65cb3c95eaf",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/armeyskie-buterbrody/": {
+      "status": 200,
+      "sha256": "8f915d07f55c6172d0ca3531acfde46653238f0d0f710c1423c3029b34956737",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/avtomobilnyj-podium-kruglyj-d3-m/": {
+      "status": 200,
+      "sha256": "8e831b01e0046ded00763c593184c088561e02bdcba08c91b45b34a6a1beba27",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/avtomobilnyj-podium-kruglyj-d6-m/": {
+      "status": 200,
+      "sha256": "f19616e3308698841c0e24aa6e0c40782a301b0f7c0a5991eb676c9fa3216c4f",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/balans-bord/": {
+      "status": 200,
+      "sha256": "d40a3bc57d99d1f9c0e08b90705e599540ea23b5a26f8f26e0d29e3c0aede0b8",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/": {
+      "status": 200,
+      "sha256": "6e29b38dc94c63ba2b8d1241fdfe1176fa1195dd77382279e704dc0dbed6efed",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/bojler-s-sistemoj-dlya-varki-kofe/": {
+      "status": 200,
+      "sha256": "34492e18ef7e8e8a225a10fa0345ae2ce309eb6d1189c717977825c67f827201",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/dizelnyy-generator-16-kvt/": {
+      "status": 200,
+      "sha256": "423e79ec6fb6a822d0356c44c60fb6b8674a161b7b46d01463848f551bad7cf8",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/dizelnyy-generator-20-kvt-dca-30s/": {
+      "status": 200,
+      "sha256": "898bb50ec609e3092abfff8ab55801a446d038e300d3ce9c41b6e18dbb6527a7",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/dizelnyy-generator-30-kvt-dca-45s/": {
+      "status": 200,
+      "sha256": "b956576254bbc2dc45923f0003e6f47fc3342e63eb2957e816b278ed4e39bbc0",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/dojnaya-korova/": {
+      "status": 200,
+      "sha256": "9f19186744174d3898a4cd2551c5c42799d6937e069a74ad1c5d92640c9f3705",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/dojnaya-koza/": {
+      "status": 200,
+      "sha256": "238434214a7b5657c95331757bc1ce3df28fb5224ab3f2bc6db6d91a62a3e529",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/fakel-sportivnyj/": {
+      "status": 200,
+      "sha256": "1476da2019f2577cfb1d1e058d4fc61b6df9f527c61d9affeafb6b1f4c9c676b",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/fotoprinter-dnp-dsrx1hs/": {
+      "status": 200,
+      "sha256": "c6c3f97fc5663645e4625caa68a5a6241cf8d3f992bc72a94a9097c63701c7d2",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/fotozona-igra-teney/": {
+      "status": 200,
+      "sha256": "e7932e2117413dbb7b0423f10c7f11ab2a4eac7f8f50947032bb5f43d6f2ed91",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/fotozona-matreshka/": {
+      "status": 200,
+      "sha256": "6997067c3400934bae29a880520206462353cba7484cc5c3336e1496a7be5dda",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/gigantskaya-selfie-palka/": {
+      "status": 200,
+      "sha256": "adae5384a97c4f34724a2216bfaa4e53da74151d56aefc48e01e9e92bfc56acf",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/gorohovyy-sup-s-kopchenostyami/": {
+      "status": 200,
+      "sha256": "453f31d65382f837665a62b6a48e97c333113731071cbd5ec21c0d9768b2c75d",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/gribnoy-sup/": {
+      "status": 200,
+      "sha256": "1f2b46ef6d0ec1a76c974ec57cbaa5dec5e11c249e9de21006c75ce94de87b7c",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/grissini-s-parmskoy-vetchinoy/": {
+      "status": 200,
+      "sha256": "efe59195cff73d418405ea18171d21c82266dc1d50d0d9546c04f2b89f2d7d29",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/interaktivnyj-stol-32-dyujma-fhd/": {
+      "status": 200,
+      "sha256": "9dec1f499fdd8ac60fe2ca876c687f1b4607129b53cfd98e8a891089e5bdd160",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/izgotovlenie-bukv-i-tsifr-115-sm/": {
+      "status": 200,
+      "sha256": "f691f96d28ee0baf6419965a1535d714bad009b40f485cf57c6914e53fa3db6a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/karaoke-mashina/": {
+      "status": 200,
+      "sha256": "c584f3c7bd6398f5a59868a108247c5f46df5ec520289afc1e0101f234412d1c",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/komandny-voleybol/": {
+      "status": 200,
+      "sha256": "f713d59b286ec14c09fffed46fa99ddd6dab9d56d7b37a2834b9c541ea615618",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/kovrik-gimnasticheskij/": {
+      "status": 200,
+      "sha256": "ff447ff4841d256923da81917fc5379a72520ca9acdda2027d1e35701d3ef1d2",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/kruglyj-labirint/": {
+      "status": 200,
+      "sha256": "052ac29db455aca540db4c82befacf7fb9e495d8f04f61dc2b6c7610f5a40f6b",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/kuler-dlya-vody-nastolnyj/": {
+      "status": 200,
+      "sha256": "a907275034436083969c7e90483c868f0ee0920865157158c2866b0771366a92",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/led/": {
+      "status": 200,
+      "sha256": "f0b5e2b51e8454eb8ea5efc654b8d74a1e33647fee2e3ee43f6fa17da03ac065",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/makaronovarka/": {
+      "status": 200,
+      "sha256": "3fa8eb6f46c2cd6d64fdb931c3e5f3769ad7bd708264e1058561fcbdc7f4cf29",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/mini-pong/": {
+      "status": 200,
+      "sha256": "26abf5ed8356c43c6cc5c8762c98a3283bf9397778a584c9348b88c380bb153b",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/noutbuk-hp-6910p/": {
+      "status": 200,
+      "sha256": "4ceccccc2588f82a2d2a4446fd28fe0843437104ae7f97597677e7901fbad5dd",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/noutbuk-hp-pavilion-g7/": {
+      "status": 200,
+      "sha256": "b5e74103e8ed83073b76cc2f8ebc6e4da4b202cf56451d7fd1e2a31f60156ebf",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/noutbuk-lenovo-b590/": {
+      "status": 200,
+      "sha256": "82250852c935dd340b5a40f9baf1f0e1f8cf08d5bb77435fde838bf602a6dcad",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/noutbuk-packard-bell-easynote-ts11/": {
+      "status": 200,
+      "sha256": "10e3bb4408eb21da21300ee654c086decc8ea4e3f4a20fc33d114edb6f4cbb84",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/podium-8x8/": {
+      "status": 200,
+      "sha256": "1b81331f02dccfdc01e31cb4e0e4dfa114446b394b917243b9f659076870edee",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/podium-chetvert-kruga-100x14/": {
+      "status": 200,
+      "sha256": "f136106bf2ee75447703b9fad16e9bcc48019651ce10d9bd4cde57f16cdb833a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/podium-kruglyj-d2-m/": {
+      "status": 200,
+      "sha256": "660378464d8f4d409c92522ce592995eba082b5c0e5cd5f95375a126ed42c7be",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/press-vol-teleskopicheskiy/": {
+      "status": 200,
+      "sha256": "76c644d8d60e458160dbe2a5d9fc6423daee5360d8817f58747f024575de6a6c",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-brother-dcp-l2550dw/": {
+      "status": 200,
+      "sha256": "a2f14fd315a27213bd064edc6fe77c88959c7c041385f77490e971bc5c4d787e",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-brother-hl-l2300d/": {
+      "status": 200,
+      "sha256": "64f6a44c68f755c3d53ced5f7c0cb168d2a4721e682c5d88082b82641f3679a1",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-brother-hl-l2320d/": {
+      "status": 200,
+      "sha256": "409349b6e918d290133b493d52e0742175866b984c6b5a547a7229c0bac20bdf",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-canon-imageclass-lbp6030w/": {
+      "status": 200,
+      "sha256": "b0de77032b20c166cc3700bc5f9ff2d8aa88d8d349c2c3b5f854df5062d459f2",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-canon-imageclass-mf445dw/": {
+      "status": 200,
+      "sha256": "d56c209fe8640d170195453d38e2495d17959a5d10f84ca6a5347974188e0ce9",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-epson-ecotank-l3150/": {
+      "status": 200,
+      "sha256": "71889a1e6aa378257be891a3119442b87d481b46586f40acb0fa06a71c2c6641",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-epson-workforce-al-m200dn/": {
+      "status": 200,
+      "sha256": "cd1f50dfa6733bd49fbd1086bd688ed1503c1f754b9ee30228aaf72e8c6b4e57",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-hp-laserjet-pro-m102w/": {
+      "status": 200,
+      "sha256": "aef8d3ce363b1c0d266e18ae4438f6c55effe34772fab5746a3a7acc76b184bb",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-hp-laserjet-pro-m15w/": {
+      "status": 200,
+      "sha256": "961937d79c53fb4d6baf9b4c9762571278d92a67a763a5161d4d01a1ff44f2c7",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-hp-laserjet-pro-m203dw/": {
+      "status": 200,
+      "sha256": "fec00fee5949bfb25374d554edc1c735014e7b0ef1431400fd2e629a09c0ae85",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-hp-laserjet-pro-m404n/": {
+      "status": 200,
+      "sha256": "e4db7fc49d37111ab4df2e20578569e83f96ee521042223bcf0ec4dcd9cb5335",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-samsung-xpress-m2020/": {
+      "status": 200,
+      "sha256": "68ce2409852b0e0238b46f2bdc5b9f32236b8f6b91a40ab0c48aa90c739deaac",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/printer-samsung-xpress-m2070w/": {
+      "status": 200,
+      "sha256": "aac4722bff9b1a7ff2da48e9df4c70609bc1be00070ccfa780e943979242ac1a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/proektor-barco-hdx-w20-flex/": {
+      "status": 200,
+      "sha256": "c6a9a408c943270296eb998ea89969b3a168a906bac9c32aad45001605c09c05",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/proektor-barco-rlm-w14/": {
+      "status": 200,
+      "sha256": "01ef16eafc475bb73fa7500ab092fa9743eaa49375b7ab6fd8aa65d37fd86ed1",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/proektor-sanyo-plc-xf45/": {
+      "status": 200,
+      "sha256": "ab902d2c284c31dc7b2e081e567a47f84da2b252af81149704d5c8b301dd86ae",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/proektor-sanyo-plc-xf47/": {
+      "status": 200,
+      "sha256": "c1881bb71f50a00258573f7b0076850d1410907f9d086ad6ae74f660f7f4fdad",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sadovyj-stul-acapulco-chair-chyornyj/": {
+      "status": 200,
+      "sha256": "a33629a308cf8dcef6b2b9eb0bd4e3f4b47ff6a578cff2462f1b7c3c4006c1a8",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sczena-4x3-m/": {
+      "status": 200,
+      "sha256": "65533d5706e0c35f54c8f95fad3414d39f06b25c03e50fc846693684205fa71d",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sczena-dvuskatnaya-10kh8-metallik/": {
+      "status": 200,
+      "sha256": "d24f422dff9be82474417ea05186260abfba7e5a900c8afe773095dc72a08b71",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sczena-dvuskatnaya-6kh4-metallik/": {
+      "status": 200,
+      "sha256": "ff0cb7379723cb26b9e3551d6cf34788d4f62cea34ec971064e3183c2796a2a2",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sczenicheskij-kompleks-8x6-m/": {
+      "status": 200,
+      "sha256": "272e193b99a33d8f328addb793088e74cd3380adc527971ebe71ffde815f825f",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shafflbord-shajbord/": {
+      "status": 200,
+      "sha256": "060052dfb3a02381a36614c6d9caf1126a9a41ba6f72c27846fa174758c45893",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shahmaty-nastolnye/": {
+      "status": 200,
+      "sha256": "2ca7f92c832b9deaaa1c5dc4e3c1f1f013bb217ca29da410cb5b83f207b92223",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shampura/": {
+      "status": 200,
+      "sha256": "b8fcd9871a78ffd2f935b81211d8151457c9fef217f4910d0873531cb421c0af",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shater-arochnyy-10x10/": {
+      "status": 200,
+      "sha256": "0b3dd754aa93af463726cbb05015d72b6ca43611b223a14697baf707f403c557",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shater-pavilon-10x10/": {
+      "status": 200,
+      "sha256": "8fc9e2d46d554c6ea6fba880ee8b4bdeb2f925ce33c7769d6bca444f839ddb50",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shatyor-dvuskatnyy-iz-ferm-10h8-metallik/": {
+      "status": 200,
+      "sha256": "381f6e21c02282cc23c61da2014d0855c99841d90fdba5852ed53948793d319a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/shumovka/": {
+      "status": 200,
+      "sha256": "badc77ffb58b3bbf8f639237dc6feb703eceac76d5b950125ddf9b92d45aee8a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-futbol/": {
+      "status": 200,
+      "sha256": "d52a7ff9bb75cfb85607b41ecd244b89054696f7d57ac420db98110fc78674b3",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-german/": {
+      "status": 200,
+      "sha256": "3e75f247ed4e0796669b1b7c1c3895a7e8026e0a315d91ce1bf45d7efbc92bb4",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-greblya/": {
+      "status": 200,
+      "sha256": "7ae60cd56639eae8472cd242f6357d73d1cb187cc33a8caa80c5c859ef142bc9",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-hokkej/": {
+      "status": 200,
+      "sha256": "c37a7dafb7c92c78b087040d83b7f30d76b01456aa504ab6336358a1293130ab",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-narkotikam-boj/": {
+      "status": 200,
+      "sha256": "83272a5a00f29007b2df7653020d54c22d9861309240b029c557da516251cc3a",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-velosiped/": {
+      "status": 200,
+      "sha256": "da47b832b908983ff98c8abf2367eec54343f74ad176f3c364b16fea02b77d0b",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/silomer-vertikalnyj/": {
+      "status": 200,
+      "sha256": "d2767da6f8078e7a4f7ccdf460022845a8305f0cefb25290048a02721fee7943",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sotejnik/": {
+      "status": 200,
+      "sha256": "4dc99ff6154334228b774993fa1f54909698b112011c8c5aff7e162a32a71898",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/spidminton/": {
+      "status": 200,
+      "sha256": "87aa1740b25432a2634e17efefe3d16e107cbc9fb00459a430cf67cd267eed87",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/stol-zhurnalnyj-homer-chyornyj/": {
+      "status": 200,
+      "sha256": "2033bf8ec3712d1849a060a32fec9e57458bfcfecbbf19a6d37078d3f1972bb5",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/stul-banketnyj-cristal-light/": {
+      "status": 200,
+      "sha256": "3dbf993c497169a273048735629d057b282108063025473cc70078475727e6e1",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/stul-barnyj-eames-belyj/": {
+      "status": 200,
+      "sha256": "699d7e5a25b1a0b45fd7d060aa34727496932a0f417d377151c897e479404ffb",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/stul-plastik-belyj/": {
+      "status": 200,
+      "sha256": "9bc611fb090f3073f9ac93bff93c719320d33a9b85b3696fea9c3adfaa59c546",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sup-kurinyy/": {
+      "status": 200,
+      "sha256": "a8c0766b5b891dde80a4e009f5fb91912cbb97445c53d71201aaee542386f363",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/sup-shurpa/": {
+      "status": 200,
+      "sha256": "4e2f7c063367ab23e4742938604f576dd7cea8b9aec9b26a7c4f1f566b1625b0",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/tancevalnyj-kovrik/": {
+      "status": 200,
+      "sha256": "2ab5180de6ed47f0c43bcb452551e8dc2b873bb5aaab1f005c875ee56630f1e0",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/termoboksy-90-l/": {
+      "status": 200,
+      "sha256": "5fc5a89d6840287de52f8bf343b9e3d71445b330fb06f97b1bb424b8e257e65d",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/virtualniy-khokkey/": {
+      "status": 200,
+      "sha256": "8c0d2d846d6ec2ab4a44a458ecc45a4504cacca482d7d769f5a35e5874b92f55",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/voda/": {
+      "status": 200,
+      "sha256": "e3fe670eb98404d3a6d0b97c61f20ed960b01587733a5f9db7de70316b91541d",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/vr-muzykalnyy-dzheday/": {
+      "status": 200,
+      "sha256": "92bd73ac8ad46df4ce25b8e317b39464e2c7ec9f2e4e3a2445a09fd9a1e2c536",
+      "hints": 0
+    },
+    "https://www.art-active24.ru/vr-spetsnaz/": {
+      "status": 200,
+      "sha256": "d13ef33fd528fe8091c2f4f4beaeccbff33b940dba24aeeea0c1ac0a060b6100",
+      "hints": 0
+    }
+  },
+  "pages": {
+    "https://prokat-stolitsa.ru/katalog/attrakciony/aerobeysbol/": [
+      "https://arenda-attrakcionov.ru/aerobejsbol/",
+      "https://pro-interactive.ru/shop/aerobeysbol/",
+      "https://www.art-active24.ru/aehrobejsbol/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/aerohokkey/": [
+      "https://arenda-attrakcionov.ru/aeroxokkej/",
+      "https://pro-interactive.ru/shop/aerohokkey/",
+      "https://www.art-active24.ru/aerohokkey/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/balans-bord/": [
+      "https://arenda-attrakcionov.ru/balans-bord/",
+      "https://pro-interactive.ru/shop/balans-bord/",
+      "https://www.art-active24.ru/balans-bord/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/basketbol-bandzhi/": [
+      "https://arenda-attrakcionov.ru/bandzhi-basketbol/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/dostavka-pitstsy/": [
+      "https://arenda-attrakcionov.ru/dostavka-piccy/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/doynaya-korova/": [
+      "https://arenda-attrakcionov.ru/dojnaya-korova/",
+      "https://pro-interactive.ru/shop/doynaya-korova/",
+      "https://www.art-active24.ru/dojnaya-korova/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/doynaya-koza/": [
+      "https://arenda-attrakcionov.ru/dojnaya-koza/",
+      "https://pro-interactive.ru/shop/doynaya-koza/",
+      "https://www.art-active24.ru/dojnaya-koza/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/dzhenga-po-russki/": [
+      "https://arenda-attrakcionov.ru/dzhenga-po-russki/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/fakel-sportivnyy/": [
+      "https://arenda-attrakcionov.ru/fakel-sportivnyj/",
+      "https://pro-interactive.ru/shop/fakel-sportivnyiy/",
+      "https://www.art-active24.ru/fakel-sportivnyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/kovrik-gimnasticheskiy/": [
+      "https://arenda-attrakcionov.ru/kovrik-gimnasticheskij/",
+      "https://pro-interactive.ru/shop/kovrik-gimnasticheskiy/",
+      "https://www.art-active24.ru/kovrik-gimnasticheskij/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/kovrik-tantseval-nyy/": [
+      "https://arenda-attrakcionov.ru/tancevalnyj-kovrik/",
+      "https://pro-interactive.ru/shop/tantsevalnyiy-kovrik/",
+      "https://www.art-active24.ru/tancevalnyj-kovrik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/kuler-dlya-vody-nastol-nyy/": [
+      "https://pro-interactive.ru/shop/kuler-dlya-vody-nastolnyj/",
+      "https://www.art-active24.ru/kuler-dlya-vody-nastolnyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/labirint-kruglyy/": [
+      "https://arenda-attrakcionov.ru/labirint-kruglyy/",
+      "https://pro-interactive.ru/shop/labirint-kruglyj/",
+      "https://www.art-active24.ru/kruglyj-labirint/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/lovushka-bokserskaya/": [
+      "https://arenda-attrakcionov.ru/bokserskaya-lovushka/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/lozhechnyy-tir/": [
+      "https://arenda-attrakcionov.ru/lozhechnyj-tir/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/maslenichnyy-stolb/": [
+      "https://arenda-attrakcionov.ru/maslenichnyy-stolb/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/shafflbord-shaybord/": [
+      "https://arenda-attrakcionov.ru/shafflbord-shaibord/",
+      "https://pro-interactive.ru/shop/shafflbord-shaybord/",
+      "https://www.art-active24.ru/shafflbord-shajbord/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/shahmaty-nastol-nye/": [
+      "https://arenda-attrakcionov.ru/shaxmaty-nastolnye/",
+      "https://pro-interactive.ru/shop/shahmatyi-nastolnyie/",
+      "https://www.art-active24.ru/shahmaty-nastolnye/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-futbol/": [
+      "https://arenda-attrakcionov.ru/silomer-futbol/",
+      "https://pro-interactive.ru/shop/silomer-football/",
+      "https://www.art-active24.ru/silomer-futbol/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-german/": [
+      "https://arenda-attrakcionov.ru/silomer-german/",
+      "https://pro-interactive.ru/shop/silomer-german/",
+      "https://www.art-active24.ru/silomer-german/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-greblya/": [
+      "https://arenda-attrakcionov.ru/silomer-greblya/",
+      "https://pro-interactive.ru/shop/silomer-greblya/",
+      "https://www.art-active24.ru/silomer-greblya/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-hokkey/": [
+      "https://arenda-attrakcionov.ru/silomer-xokkej/",
+      "https://pro-interactive.ru/shop/silomer-hokkey/",
+      "https://www.art-active24.ru/silomer-hokkej/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-molotoboets/": [
+      "https://arenda-attrakcionov.ru/silomer-molotoboec/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-narkotikam-boy/": [
+      "https://arenda-attrakcionov.ru/silomer-narkotikam-boj/",
+      "https://pro-interactive.ru/shop/silomer-narkotikam-boy/",
+      "https://www.art-active24.ru/silomer-narkotikam-boj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-velosiped/": [
+      "https://arenda-attrakcionov.ru/silomer-velosiped/",
+      "https://pro-interactive.ru/shop/silomer-velosiped/",
+      "https://www.art-active24.ru/silomer-velosiped/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/silomer-vertikal-nyy/": [
+      "https://arenda-attrakcionov.ru/silomer-vertikalnyj/",
+      "https://pro-interactive.ru/shop/silomer-vertikalnyiy/",
+      "https://www.art-active24.ru/silomer-vertikalnyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/spidminton/": [
+      "https://arenda-attrakcionov.ru/spidminton/",
+      "https://pro-interactive.ru/shop/spidminton/",
+      "https://www.art-active24.ru/spidminton/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/sumo-bor-ba/": [
+      "https://arenda-attrakcionov.ru/sumo-borba/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/sumohokkey/": [
+      "https://arenda-attrakcionov.ru/sumoxokkej/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/tennis-mini-pong/": [
+      "https://arenda-attrakcionov.ru/tennis-mini-pong/",
+      "https://pro-interactive.ru/shop/tennis-mini-pong/",
+      "https://www.art-active24.ru/mini-pong/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/tir-voennyy/": [
+      "https://arenda-attrakcionov.ru/tir-voennyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/voleybol-komandnyy/": [
+      "https://arenda-attrakcionov.ru/volejbol-komandnyj/",
+      "https://pro-interactive.ru/shop/voleybol-komandnyiy/",
+      "https://www.art-active24.ru/komandny-voleybol/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/vr-hokkey/": [
+      "https://arenda-attrakcionov.ru/hokkey-vr/",
+      "https://pro-interactive.ru/shop/vr-hokkej/",
+      "https://www.art-active24.ru/virtualniy-khokkey/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/vr-muzykal-nyy-dzheday/": [
+      "https://arenda-attrakcionov.ru/muzykalnyy-dzheday-vr/",
+      "https://pro-interactive.ru/shop/vr-muzykalnyy-dzheday/",
+      "https://www.art-active24.ru/vr-muzykalnyy-dzheday/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/attrakciony/vr-spetsnaz/": [
+      "https://arenda-attrakcionov.ru/specnaz-vr/",
+      "https://pro-interactive.ru/shop/vr-specnaz/",
+      "https://www.art-active24.ru/vr-spetsnaz/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/fotoprinter-dnp-ds-rx1hs/": [
+      "https://arenda-attrakcionov.ru/fotoprinter-dnp-ds-rx1hs/",
+      "https://pro-interactive.ru/shop/fotoprinter-dnp-ds-rx1hs/",
+      "https://www.art-active24.ru/fotoprinter-dnp-dsrx1hs/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/interaktivnyy-stol-32-dyuyma-fhd/": [
+      "https://arenda-attrakcionov.ru/interaktivnyj-stol-32-dyujma-fhd/",
+      "https://pro-interactive.ru/shop/interaktivnyj-stol-32-dyujma-fhd/",
+      "https://www.art-active24.ru/interaktivnyj-stol-32-dyujma-fhd/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/noutbuk-hp-6910p/": [
+      "https://arenda-attrakcionov.ru/noutbuk-hp-6910p/",
+      "https://pro-interactive.ru/shop/noutbuk-hp-6910p/",
+      "https://www.art-active24.ru/noutbuk-hp-6910p/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/noutbuk-hp-pavilion-g7/": [
+      "https://arenda-attrakcionov.ru/noutbuk-hp-pavilion-g7/",
+      "https://pro-interactive.ru/shop/noutbuk-hp-pavilion-g7/",
+      "https://www.art-active24.ru/noutbuk-hp-pavilion-g7/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/noutbuk-lenovo-b590/": [
+      "https://arenda-attrakcionov.ru/noutbuk-lenovo-b590/",
+      "https://pro-interactive.ru/shop/noutbuk-lenovo-b590/",
+      "https://www.art-active24.ru/noutbuk-lenovo-b590/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/noutbuk-packard-bell-easynote-ts11/": [
+      "https://arenda-attrakcionov.ru/noutbuk-packard-bell-easynote-ts11/",
+      "https://pro-interactive.ru/shop/noutbuk-packard-bell-easynote-ts11/",
+      "https://www.art-active24.ru/noutbuk-packard-bell-easynote-ts11/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-brother-dcp-l2550dw/": [
+      "https://arenda-attrakcionov.ru/printer-brother-dcp-l2550dw/",
+      "https://pro-interactive.ru/shop/printer-brother-dcp-l2550dw/",
+      "https://www.art-active24.ru/printer-brother-dcp-l2550dw/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-brother-hl-l2300d/": [
+      "https://arenda-attrakcionov.ru/printer-brother-hl-l2300d/",
+      "https://pro-interactive.ru/shop/printer-brother-hl-l2300d/",
+      "https://www.art-active24.ru/printer-brother-hl-l2300d/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-brother-hl-l2320d/": [
+      "https://arenda-attrakcionov.ru/printer-brother-hl-l2320d/",
+      "https://pro-interactive.ru/shop/printer-brother-hl-l2320d/",
+      "https://www.art-active24.ru/printer-brother-hl-l2320d/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-canon-imageclass-lbp6030w/": [
+      "https://arenda-attrakcionov.ru/printer-canon-imageclass-lbp6030w/",
+      "https://pro-interactive.ru/shop/printer-canon-imageclass-lbp6030w/",
+      "https://www.art-active24.ru/printer-canon-imageclass-lbp6030w/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-canon-imageclass-mf445dw/": [
+      "https://arenda-attrakcionov.ru/printer-canon-imageclass-mf445dw/",
+      "https://pro-interactive.ru/shop/printer-canon-imageclass-mf445dw/",
+      "https://www.art-active24.ru/printer-canon-imageclass-mf445dw/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-epson-ecotank-l3150/": [
+      "https://arenda-attrakcionov.ru/printer-epson-ecotank-l3150/",
+      "https://pro-interactive.ru/shop/printer-epson-ecotank-l3150/",
+      "https://www.art-active24.ru/printer-epson-ecotank-l3150/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-epson-workforce-al-m200dn/": [
+      "https://arenda-attrakcionov.ru/printer-epson-workforce-al-m200dn/",
+      "https://pro-interactive.ru/shop/printer-epson-workforce-al-m200dn/",
+      "https://www.art-active24.ru/printer-epson-workforce-al-m200dn/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-hp-laserjet-pro-m102w/": [
+      "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m102w/",
+      "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m102w/",
+      "https://www.art-active24.ru/printer-hp-laserjet-pro-m102w/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-hp-laserjet-pro-m15w/": [
+      "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m15w/",
+      "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m15w/",
+      "https://www.art-active24.ru/printer-hp-laserjet-pro-m15w/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-hp-laserjet-pro-m203dw/": [
+      "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m203dw/",
+      "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m203dw/",
+      "https://www.art-active24.ru/printer-hp-laserjet-pro-m203dw/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-hp-laserjet-pro-m404n/": [
+      "https://arenda-attrakcionov.ru/printer-hp-laserjet-pro-m404n/",
+      "https://pro-interactive.ru/shop/printer-hp-laserjet-pro-m404n/",
+      "https://www.art-active24.ru/printer-hp-laserjet-pro-m404n/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-samsung-xpress-m2020/": [
+      "https://arenda-attrakcionov.ru/printer-samsung-xpress-m2020/",
+      "https://pro-interactive.ru/shop/printer-samsung-xpress-m2020/",
+      "https://www.art-active24.ru/printer-samsung-xpress-m2020/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/printer-samsung-xpress-m2070w/": [
+      "https://arenda-attrakcionov.ru/printer-samsung-xpress-m2070w/",
+      "https://pro-interactive.ru/shop/printer-samsung-xpress-m2070w/",
+      "https://www.art-active24.ru/printer-samsung-xpress-m2070w/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/proektor-barco-hdx-w20-flex/": [
+      "https://arenda-attrakcionov.ru/proektor-barco-hdx-w20-flex/",
+      "https://pro-interactive.ru/shop/proektor-barco-hdx-w20-flex/",
+      "https://www.art-active24.ru/proektor-barco-hdx-w20-flex/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/proektor-barco-rlm-w14/": [
+      "https://arenda-attrakcionov.ru/proektor-barco-rlm-w14/",
+      "https://pro-interactive.ru/shop/proektor-barco-rlm-w14/",
+      "https://www.art-active24.ru/proektor-barco-rlm-w14/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/proektor-sanyo-plc-xf45/": [
+      "https://arenda-attrakcionov.ru/proektor-sanyo-plc-xf45/",
+      "https://pro-interactive.ru/shop/proektor-sanyo-plc-xf45/",
+      "https://www.art-active24.ru/proektor-sanyo-plc-xf45/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/proektor-sanyo-plc-xf47/": [
+      "https://arenda-attrakcionov.ru/proektor-sanyo-plc-xf47/",
+      "https://pro-interactive.ru/shop/proektor-sanyo-plc-xf47/",
+      "https://www.art-active24.ru/proektor-sanyo-plc-xf47/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/ekrany/registratsiya-na-100-chelovek/": [
+      "https://arenda-attrakcionov.ru/registraciya-na-100-chelovek/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/fotozona-igra-teney/": [
+      "https://pro-interactive.ru/shop/fotozona-igra-teney/",
+      "https://www.art-active24.ru/fotozona-igra-teney/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/fotozona-matreshka/": [
+      "https://pro-interactive.ru/shop/fotozona-matryoshki/",
+      "https://www.art-active24.ru/fotozona-matreshka/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/fotozona-s-letayuschimi-lepestkami/": [
+      "https://pro-interactive.ru/shop/fotozona-s-letayushchimi-lepestkami/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/gigantskaya-selfi-palka/": [
+      "https://arenda-attrakcionov.ru/gigantskaya-selfi-palka/",
+      "https://pro-interactive.ru/shop/gigantskaya-selfi-palka/",
+      "https://www.art-active24.ru/gigantskaya-selfie-palka/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/izgotovlenie-bukv-i-tsifr-115-sm/": [
+      "https://arenda-attrakcionov.ru/izgotovlenie-bukv-i-cifr-115-sm/",
+      "https://pro-interactive.ru/shop/izgotovlenie-bukv-i-cifr-115-sm/",
+      "https://www.art-active24.ru/izgotovlenie-bukv-i-tsifr-115-sm/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/press-voll-teleskopicheskiy/": [
+      "https://arenda-attrakcionov.ru/press-voll-teleskopicheskiy/",
+      "https://pro-interactive.ru/shop/press-voll-teleskopicheskij/",
+      "https://www.art-active24.ru/press-vol-teleskopicheskiy/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/fotozony/vk-fotoprinter/": [
+      "https://arenda-attrakcionov.ru/vk-fotoprinter/",
+      "https://pro-interactive.ru/shop/vk-fotoprinter/",
+      "https://www.art-active24.ru/arenda-vk-fotoprintera/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/boyler-s-sistemoy-dlya-varki-kofe/": [
+      "https://arenda-attrakcionov.ru/bojler-s-sistemoj-dlya-varki-kofe/",
+      "https://pro-interactive.ru/shop/bojler-s-sistemoj-dlya-varki-kofe/",
+      "https://www.art-active24.ru/bojler-s-sistemoj-dlya-varki-kofe/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/buterbrody-armeyskie/": [
+      "https://arenda-attrakcionov.ru/armeyskie-buterbrody/",
+      "https://pro-interactive.ru/shop/buterbrody-armeyskie/",
+      "https://www.art-active24.ru/armeyskie-buterbrody/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/grissini-s-parmskoy-vetchinoy/": [
+      "https://arenda-attrakcionov.ru/grissini-s-parmskoj-vetchinoj/",
+      "https://pro-interactive.ru/shop/grissini-s-parmskoy-vetchinoy/",
+      "https://www.art-active24.ru/grissini-s-parmskoy-vetchinoy/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/led/": [
+      "https://arenda-attrakcionov.ru/led/",
+      "https://pro-interactive.ru/shop/lyod/",
+      "https://www.art-active24.ru/led/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/makaronovarka/": [
+      "https://arenda-attrakcionov.ru/makaronovarka/",
+      "https://pro-interactive.ru/shop/makaronovarka/",
+      "https://www.art-active24.ru/makaronovarka/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/shampura/": [
+      "https://arenda-attrakcionov.ru/shampura/",
+      "https://pro-interactive.ru/shop/shampura/",
+      "https://www.art-active24.ru/shampura/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/shumovka/": [
+      "https://arenda-attrakcionov.ru/shumovka/",
+      "https://pro-interactive.ru/shop/shumovka/",
+      "https://www.art-active24.ru/shumovka/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/soteynik/": [
+      "https://arenda-attrakcionov.ru/sotejnik/",
+      "https://pro-interactive.ru/shop/sotejnik/",
+      "https://www.art-active24.ru/sotejnik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/sup-gorohovyy/": [
+      "https://arenda-attrakcionov.ru/sup-gorohovyy/",
+      "https://pro-interactive.ru/shop/sup-gorohovyy/",
+      "https://www.art-active24.ru/gorohovyy-sup-s-kopchenostyami/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/sup-gribnoy/": [
+      "https://arenda-attrakcionov.ru/sup-gribnoy/",
+      "https://pro-interactive.ru/shop/sup-gribnoj/",
+      "https://www.art-active24.ru/gribnoy-sup/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/sup-kurinyy/": [
+      "https://arenda-attrakcionov.ru/sup-kurinyy/",
+      "https://pro-interactive.ru/shop/kurinyj-sup/",
+      "https://www.art-active24.ru/sup-kurinyy/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/sup-shurpa/": [
+      "https://arenda-attrakcionov.ru/sup-shurpa/",
+      "https://pro-interactive.ru/shop/sup-shurpa/",
+      "https://www.art-active24.ru/sup-shurpa/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/termoboksy-90-l/": [
+      "https://arenda-attrakcionov.ru/termoboksy-90-l/",
+      "https://pro-interactive.ru/shop/termoboksy-90-l/",
+      "https://www.art-active24.ru/termoboksy-90-l/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/kejtering/voda/": [
+      "https://arenda-attrakcionov.ru/voda/",
+      "https://pro-interactive.ru/shop/voda/",
+      "https://www.art-active24.ru/voda/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/shatry/shater-arochnyy-10x10/": [
+      "https://www.art-active24.ru/shater-arochnyy-10x10/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/shatry/shater-dvuskatnyy-iz-ferm-10x8-metallik/": [
+      "https://arenda-attrakcionov.ru/shatyor-dvuskatnyy-iz-ferm-10x8-metallik/",
+      "https://www.art-active24.ru/shatyor-dvuskatnyy-iz-ferm-10h8-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/shatry/shater-pagoda-5x5-m/": [
+      "https://pro-interactive.ru/shop/shater-pagoda-5x5/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/shatry/shater-pavil-on-10x10/": [
+      "https://www.art-active24.ru/shater-pavilon-10x10/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stoly/stol-zhurnal-nyy-homer-chernyy/": [
+      "https://arenda-attrakcionov.ru/stol-zhurnalnyj-homer-chyornyj/",
+      "https://pro-interactive.ru/shop/cherniy-zhurnalniy-stol-homer/",
+      "https://www.art-active24.ru/stol-zhurnalnyj-homer-chyornyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/arochnaya-stsena-10x8-m-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-arochnaya-10x8-m-metallik/",
+      "https://pro-interactive.ru/shop/arochnaya-scena-10h8-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/arochnaya-stsena-12x10-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-arochnaya-12x10-m-metallik/",
+      "https://pro-interactive.ru/shop/arochnaya-scena-12h10-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/avtomobil-nyy-podium-4x6/": [
+      "https://arenda-attrakcionov.ru/avtomobilnyj-podium-4x6-m/",
+      "https://pro-interactive.ru/shop/avtomobilnyj-podium-4h6/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/avtomobil-nyy-podium-kruglyy-d-3-m/": [
+      "https://arenda-attrakcionov.ru/avtomobilnyj-podium-kruglyj-d3-m/",
+      "https://pro-interactive.ru/shop/avtomobilnyj-podium-kruglyj-d3-m/",
+      "https://www.art-active24.ru/avtomobilnyj-podium-kruglyj-d3-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/avtomobil-nyy-podium-kruglyy-d-6-m/": [
+      "https://arenda-attrakcionov.ru/avtomobilnyj-podium-kruglyj-d6-m/",
+      "https://pro-interactive.ru/shop/avtomobilnyj-podium-kruglyj-d6-m/",
+      "https://www.art-active24.ru/avtomobilnyj-podium-kruglyj-d6-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/": [
+      "https://arenda-attrakcionov.ru/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/",
+      "https://pro-interactive.ru/shop/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/",
+      "https://www.art-active24.ru/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/dezinfektsiya-territorii/": [
+      "https://arenda-attrakcionov.ru/dezinfekciya-territorii/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/": [
+      "https://arenda-attrakcionov.ru/dizelnyy-generator-16-kvt-dca-25s/",
+      "https://pro-interactive.ru/shop/dizelnyj-generator-16-kvt-dca-25s/",
+      "https://www.art-active24.ru/dizelnyy-generator-16-kvt/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/": [
+      "https://arenda-attrakcionov.ru/dizelnyy-generator-20-kvt-dca-30s/",
+      "https://pro-interactive.ru/shop/dizelnyj-generator-20-kvt-dca-30s/",
+      "https://www.art-active24.ru/dizelnyy-generator-20-kvt-dca-30s/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/": [
+      "https://arenda-attrakcionov.ru/dizelnyy-generator-30-kvt-dca-45s/",
+      "https://pro-interactive.ru/shop/dizelnyj-generator-30-kvt-dca-45s/",
+      "https://www.art-active24.ru/dizelnyy-generator-30-kvt-dca-45s/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/dvuskatnaya-stsena-14x10-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-dvuskatnaya-14x10-m-metallik/",
+      "https://pro-interactive.ru/shop/dvuskatnaya-scena-14h10-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/odnoskatnaya-stsena-10x8-m-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-odnoskatnaya-10x8-m-metallik/",
+      "https://pro-interactive.ru/shop/odnoskatnaya-scena-10h8-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-5x5/": [
+      "https://arenda-attrakcionov.ru/podium-5x5-m/",
+      "https://pro-interactive.ru/shop/podium-5h5/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-6x5/": [
+      "https://arenda-attrakcionov.ru/podium-6x5-m/",
+      "https://pro-interactive.ru/shop/podium-6h5/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-6x7/": [
+      "https://arenda-attrakcionov.ru/podium-6x7-m/",
+      "https://pro-interactive.ru/shop/podium-6h7/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-8x4/": [
+      "https://arenda-attrakcionov.ru/podium-8x4-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-8x8/": [
+      "https://arenda-attrakcionov.ru/podium-8x8-m/",
+      "https://pro-interactive.ru/shop/podium-8h8/",
+      "https://www.art-active24.ru/podium-8x8/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-chetvert-kruga-100x1-4/": [
+      "https://arenda-attrakcionov.ru/podium-chetvert-kruga-100x1-4/",
+      "https://pro-interactive.ru/shop/podium-chetvert-kruga-100h1-4/",
+      "https://www.art-active24.ru/podium-chetvert-kruga-100x14/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-kruglyy-d-2-m/": [
+      "https://arenda-attrakcionov.ru/podium-kruglyj-d2-m/",
+      "https://pro-interactive.ru/shop/podium-kruglyj-d2-m/",
+      "https://www.art-active24.ru/podium-kruglyj-d2-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/podium-zakruglennyy-4x3/": [
+      "https://arenda-attrakcionov.ru/podium-zakruglyonnyj-4x3-m/",
+      "https://pro-interactive.ru/shop/podium-zakruglyonnyj-4h3/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/stsena-dvuskatnaya-10x8-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-dvuskatnaya-10x8-m-metallik/",
+      "https://www.art-active24.ru/sczena-dvuskatnaya-10kh8-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/stsena-dvuskatnaya-4x3-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-dvuskatnaya-4x3-m-metallik/",
+      "https://www.art-active24.ru/sczena-4x3-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/stsena-dvuskatnaya-6x4-metallik/": [
+      "https://arenda-attrakcionov.ru/ccena-dvuskatnaya-6x4-metallik/",
+      "https://www.art-active24.ru/sczena-dvuskatnaya-6kh4-metallik/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stseny/stsena-dvuskatnaya-8x6-metallik/": [
+      "https://arenda-attrakcionov.ru/scena-dvuskatnaya-8x6-metallik/",
+      "https://www.art-active24.ru/sczenicheskij-kompleks-8x6-m/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stulya/ps-2ae24119/": [
+      "https://arenda-attrakcionov.ru/stul-banketnyj-cristal-light/",
+      "https://pro-interactive.ru/shop/stul-banketnyj-cristal-light/",
+      "https://www.art-active24.ru/stul-banketnyj-cristal-light/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stulya/ps-41563f11/": [
+      "https://arenda-attrakcionov.ru/stul-plastik-belyj/",
+      "https://pro-interactive.ru/shop/stul-plastik-belyj/",
+      "https://www.art-active24.ru/stul-plastik-belyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stulya/ps-482c54e5/": [
+      "https://arenda-attrakcionov.ru/sadovyj-stul-acapulco-chair-chyornyj/",
+      "https://pro-interactive.ru/shop/cherniy-sadoviy-stul-acapulco-chair/",
+      "https://www.art-active24.ru/sadovyj-stul-acapulco-chair-chyornyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/stulya/ps-4d9ca79b/": [
+      "https://arenda-attrakcionov.ru/stul-barnyj-eames-belyj/",
+      "https://pro-interactive.ru/shop/stul-barnyj-eames-belyj/",
+      "https://www.art-active24.ru/stul-barnyj-eames-belyj/"
+    ],
+    "https://prokat-stolitsa.ru/katalog/zvuk/karaoke-mashina/": [
+      "https://arenda-attrakcionov.ru/karaoke-mashina/",
+      "https://pro-interactive.ru/shop/karaoke-mashina/",
+      "https://www.art-active24.ru/karaoke-mashina/"
+    ]
+  }
+}

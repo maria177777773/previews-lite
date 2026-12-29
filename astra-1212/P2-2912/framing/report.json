@@ -637,7 +637,7 @@
     "views": [
       {
         "src": "media/p2-2912/ps-dc1744d5-c27a4809a3.jpg",
-        "mode": "original",
+        "mode": "white",
         "alt": "Принтер Brother HL-L2320D",
         "box": [
           358.796875,
@@ -650,7 +650,7 @@
         "fit": "contain",
         "filter": "none",
         "position": "50% 50%",
-        "mix": "normal",
+        "mix": "multiply",
         "bg": "none",
         "blur": "none",
         "overflow": 0
@@ -1888,7 +1888,7 @@
     "views": [
       {
         "src": "media/p2-2912/ps-dc1744d5-c27a4809a3.jpg",
-        "mode": "original",
+        "mode": "white",
         "alt": "Принтер Brother HL-L2320D",
         "box": [
           657.96875,
@@ -1901,7 +1901,7 @@
         "fit": "contain",
         "filter": "none",
         "position": "50% 50%",
-        "mix": "normal",
+        "mix": "multiply",
         "bg": "none",
         "blur": "none",
         "overflow": 0

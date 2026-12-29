@@ -1,0 +1,33 @@
+{
+  "source": "https://www.art-active24.ru/dizelnyy-generator-20-kvt-dca-30s/",
+  "supplier": "https://www.art-active24.ru/images/upload/dizelnyy-generator-20-kvt--dca-30s-foto-2024.jpg",
+  "sha256": "834be4d03792e81f6df2c37b85eacb1725b16afbcf99658f8e3af9b8ff3917bb",
+  "size": 249849,
+  "dimensions": [
+    800,
+    600
+  ],
+  "proof": {
+    "product": [
+      "https://prokat-stolitsa.ru/media/p2-dca/ps-4c377579-834be4d037.jpg"
+    ],
+    "og": "https://prokat-stolitsa.ru/media/p2-dca/ps-4c377579-834be4d037.jpg",
+    "preload": "media/p2-dca/ps-4c377579-834be4d037.jpg",
+    "sitemap": "https://prokat-stolitsa.ru/media/p2-dca/ps-4c377579-834be4d037.jpg",
+    "rate": 4900,
+    "hour": 235
+  },
+  "inputs": {
+    "media/p2-dca/ps-4c377579-834be4d037.jpg": "dca/supplier.jpg",
+    "sitemap-images.xml": "gallery/patch/sitemap-images.xml",
+    "katalog/generatory/index.html": "charges/patch/katalog/generatory/index.html",
+    "katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/index.html": "framing/patch/katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/index.html",
+    "katalog/stseny/dezinfektsiya-territorii/index.html": "priority-check/katalog/stseny/dezinfektsiya-territorii/index.html",
+    "katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/index.html": "charges/patch/katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/index.html",
+    "katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/index.html": "charges/patch/katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/index.html",
+    "katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/index.html": "charges/patch/katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/index.html",
+    "katalog/stseny/index.html": "priority-check/katalog/stseny/index.html",
+    "stock.js": "draft/stock.js",
+    "view.js": "gallery/patch/view.js"
+  }
+}

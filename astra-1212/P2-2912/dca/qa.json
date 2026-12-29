@@ -1,0 +1,404 @@
+[
+  {
+    "width": 390,
+    "file": "katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "b354245d32e50735f06cd5133829b5c888054597608cff712c4d978c91224eae",
+    "main": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        299,
+        224
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "kit": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        114,
+        85
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "zoom": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        358,
+        574
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "normal"
+    },
+    "search": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        143,
+        107
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/generatory/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "8585424729101ef9b59c5293c885c87e96f8bb6a16b591a7238eacd64d5d4f7a",
+    "table": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        64,
+        64
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "normal"
+    },
+    "linked": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        299,
+        224
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "f85adcc9c9a5cc8c3bffed15f22d59e90f763b0f8fe71d5a00927a762fbdb3ca",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        145,
+        109
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/stseny/dezinfektsiya-territorii/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "e527de7ed3df1171fcbb9d0fdb97a6e1cfea5f7d2fba5e354258edad123d9175",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        145,
+        109
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "c56938b9515a7eb76dd6a7a6710a4d0be2ae9319ffc26e29d138b8debef2427b",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        145,
+        109
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "original": "media/collection37/ps-9a11ab34.svg",
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "1bddf44900ff61ca84d0ca67e530ff058d10746f98449cb83cbeb69652c3995a",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        145,
+        109
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "original": "media/collection37/ps-953a9dd2.svg",
+    "overflow": 0
+  },
+  {
+    "width": 390,
+    "file": "katalog/stseny/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "052ce82e823ec9731cef0face6cc40540b3ce06681fbf05bba9ea95294e0cf60",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        173,
+        130
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/dizel-nyy-generator-20-kvt-dca-30s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "b354245d32e50735f06cd5133829b5c888054597608cff712c4d978c91224eae",
+    "main": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        548,
+        411
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "kit": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        215,
+        161
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "zoom": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        1044,
+        612
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "normal"
+    },
+    "search": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        201,
+        151
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/generatory/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "8585424729101ef9b59c5293c885c87e96f8bb6a16b591a7238eacd64d5d4f7a",
+    "table": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        72,
+        72
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "normal"
+    },
+    "linked": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        548,
+        411
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "f85adcc9c9a5cc8c3bffed15f22d59e90f763b0f8fe71d5a00927a762fbdb3ca",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        260,
+        195
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/dezinfektsiya-territorii/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "e527de7ed3df1171fcbb9d0fdb97a6e1cfea5f7d2fba5e354258edad123d9175",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        260,
+        195
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/dizel-nyy-generator-16-kvt-dca-25s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "c56938b9515a7eb76dd6a7a6710a4d0be2ae9319ffc26e29d138b8debef2427b",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        260,
+        195
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "original": "media/collection37/ps-9a11ab34.svg",
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/dizel-nyy-generator-30-kvt-dca-45s/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "1bddf44900ff61ca84d0ca67e530ff058d10746f98449cb83cbeb69652c3995a",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        260,
+        195
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "original": "media/collection37/ps-953a9dd2.svg",
+    "overflow": 0
+  },
+  {
+    "width": 1440,
+    "file": "katalog/stseny/index.html",
+    "errors": [],
+    "missing": [],
+    "source": "052ce82e823ec9731cef0face6cc40540b3ce06681fbf05bba9ea95294e0cf60",
+    "tile": {
+      "path": "/media/p2-dca/ps-4c377579-834be4d037.jpg",
+      "visible": [
+        274,
+        205
+      ],
+      "native": [
+        800,
+        600
+      ],
+      "fit": "contain",
+      "blend": "multiply"
+    },
+    "overflow": 0
+  }
+]

@@ -1,9 +1,8 @@
 [
   {
     "page": "/brending/",
-    "base": "priority-check/brending/index.html",
+    "base": "joint/site/brending/index.html",
     "sha256": "a9b55893aa925a8113d9920cfdff74348ccdc3403ed7d0fa8ed56189303d9ba2",
-    "overlay": [],
     "faq": 11,
     "questions": 12,
     "topicQuotes": [
@@ -17,9 +16,8 @@
   },
   {
     "page": "/katalog/attrakciony/",
-    "base": "priority-check/katalog/attrakciony/index.html",
+    "base": "joint/site/katalog/attrakciony/index.html",
     "sha256": "16129ecc711f2ebcc6eccc01b006bd3350227e2f16da8752668c15ae15421ad3",
-    "overlay": [],
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -31,9 +29,8 @@
   },
   {
     "page": "/katalog/barnye-stoyki/",
-    "base": "priority-check/katalog/barnye-stoyki/index.html",
+    "base": "joint/site/katalog/barnye-stoyki/index.html",
     "sha256": "ee2d20871e024749ab549981fec5373d1d75205dc5162d08e44b2cb408e73d77",
-    "overlay": [],
     "faq": 5,
     "questions": 5,
     "topicQuotes": [
@@ -43,9 +40,8 @@
   },
   {
     "page": "/katalog/dekor/",
-    "base": "priority-check/katalog/dekor/index.html",
+    "base": "joint/site/katalog/dekor/index.html",
     "sha256": "7493f76aaee53e2acc040f1aad61260c310b253ca165878101797de221bb75fa",
-    "overlay": [],
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -55,9 +51,8 @@
   },
   {
     "page": "/katalog/ekrany/",
-    "base": "priority-check/katalog/ekrany/index.html",
+    "base": "joint/site/katalog/ekrany/index.html",
     "sha256": "61ddec6ff75cb1c0eba2309a7313752a031ff5d7cd2641d4dc881c3b19f0a300",
-    "overlay": [],
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -69,9 +64,8 @@
   },
   {
     "page": "/katalog/elki/",
-    "base": "priority-check/katalog/elki/index.html",
+    "base": "joint/site/katalog/elki/index.html",
     "sha256": "907a99fc728e5496193fba4120116a2fc65bcd198ed449ef63d6174b338f3c75",
-    "overlay": [],
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -82,9 +76,8 @@
   },
   {
     "page": "/katalog/fotobudki/",
-    "base": "priority-check/katalog/fotobudki/index.html",
+    "base": "joint/site/katalog/fotobudki/index.html",
     "sha256": "a4f5dc30298c106618c4beec9a7b66073b7324066d0bb52f447aef4e883debd0",
-    "overlay": [],
     "faq": 12,
     "questions": 12,
     "topicQuotes": [
@@ -96,9 +89,8 @@
   },
   {
     "page": "/katalog/fotozony/",
-    "base": "priority-check/katalog/fotozony/index.html",
+    "base": "joint/site/katalog/fotozony/index.html",
     "sha256": "59148b1465210dd47f5161474306ff933db06b24e5584fdbb4d437c4ceaf85bc",
-    "overlay": [],
     "faq": 6,
     "questions": 6,
     "topicQuotes": [
@@ -111,15 +103,8 @@
   },
   {
     "page": "/katalog/generatory/",
-    "base": "priority-check/katalog/generatory/index.html",
-    "sha256": "6cdf60ce693c5fafb2daf40932370683fd99609c495f906988b6c238a9ce86b3",
-    "overlay": [
-      {
-        "file": "charges/patch/katalog/generatory/index.html",
-        "sha256": "bc75e4367e083bd61e8c6dfc79f47f0ba4b7ab61aa673698f5b4457175afdc03",
-        "added": []
-      }
-    ],
+    "base": "joint/site/katalog/generatory/index.html",
+    "sha256": "8585424729101ef9b59c5293c885c87e96f8bb6a16b591a7238eacd64d5d4f7a",
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -131,9 +116,8 @@
   },
   {
     "page": "/katalog/karaoke/",
-    "base": "priority-check/katalog/karaoke/index.html",
+    "base": "joint/site/katalog/karaoke/index.html",
     "sha256": "5214c29c5f75285119335de332693c0b2b1e1cde32e5c21833fb6a4fe62f864b",
-    "overlay": [],
     "faq": 5,
     "questions": 5,
     "topicQuotes": [
@@ -145,9 +129,8 @@
   },
   {
     "page": "/katalog/kejtering/",
-    "base": "priority-check/katalog/kejtering/index.html",
+    "base": "joint/site/katalog/kejtering/index.html",
     "sha256": "127acf9b9c0b2ae7b3bfbc5a292b07353f4f885980886dcbdd78d9adb3845d5f",
-    "overlay": [],
     "faq": 8,
     "questions": 8,
     "topicQuotes": [
@@ -159,9 +142,8 @@
   },
   {
     "page": "/katalog/mebel/",
-    "base": "priority-check/katalog/mebel/index.html",
+    "base": "joint/site/katalog/mebel/index.html",
     "sha256": "f80aaf4172f5d849a73ce99b1f7e70009c5dfbd7a2f10ef048fc44b42f56aae5",
-    "overlay": [],
     "faq": 7,
     "questions": 7,
     "topicQuotes": [
@@ -171,15 +153,8 @@
   },
   {
     "page": "/katalog/pufy/",
-    "base": "priority-check/katalog/pufy/index.html",
-    "sha256": "bc7320a23d400e16e90369f26b12db24cd0c5d5bda5b0fe61cff0de26dfc7dbe",
-    "overlay": [
-      {
-        "file": "pufy/patch/katalog/pufy/index.html",
-        "sha256": "a162862296969aa86bf6d36ab0ae8a7b45a3c6dc3cc4798dffb0c71ddf078c53",
-        "added": []
-      }
-    ],
+    "base": "joint/site/katalog/pufy/index.html",
+    "sha256": "b35e78bd7724bde909a1020d484aff4bb67d6c9a72d12ac3d90bee7e6cc7c174",
     "faq": 11,
     "questions": 11,
     "topicQuotes": [
@@ -192,9 +167,8 @@
   },
   {
     "page": "/katalog/shatry/",
-    "base": "priority-check/katalog/shatry/index.html",
+    "base": "joint/site/katalog/shatry/index.html",
     "sha256": "5e177624cd9e8cabdeb135ce97620b702a349746dccc2d495863f759ab33b483",
-    "overlay": [],
     "faq": 11,
     "questions": 11,
     "topicQuotes": [
@@ -207,9 +181,8 @@
   },
   {
     "page": "/katalog/stoly/",
-    "base": "priority-check/katalog/stoly/index.html",
+    "base": "joint/site/katalog/stoly/index.html",
     "sha256": "7e2a96642460445e00c3126fe4698cca196f4f47af2aff4f0c38097fa921894d",
-    "overlay": [],
     "faq": 6,
     "questions": 6,
     "topicQuotes": [
@@ -219,9 +192,8 @@
   },
   {
     "page": "/katalog/stseny/",
-    "base": "priority-check/katalog/stseny/index.html",
-    "sha256": "c1af7e3c19f39138ba4deb13256ed67c354d14beee9957ada80ff566364a8bc0",
-    "overlay": [],
+    "base": "joint/site/katalog/stseny/index.html",
+    "sha256": "052ce82e823ec9731cef0face6cc40540b3ce06681fbf05bba9ea95294e0cf60",
     "faq": 6,
     "questions": 6,
     "topicQuotes": [
@@ -236,9 +208,8 @@
   },
   {
     "page": "/katalog/stulya/",
-    "base": "priority-check/katalog/stulya/index.html",
+    "base": "joint/site/katalog/stulya/index.html",
     "sha256": "0684223d3494d4c325030d72bd2972ea1c9587a5a889f225ebabf6d10a949693",
-    "overlay": [],
     "faq": 12,
     "questions": 12,
     "topicQuotes": [
@@ -251,9 +222,8 @@
   },
   {
     "page": "/katalog/svet/",
-    "base": "priority-check/katalog/svet/index.html",
+    "base": "joint/site/katalog/svet/index.html",
     "sha256": "03865acda38af069e5c12ff4025325a226ffacbbadae88ae006df7241c2848f8",
-    "overlay": [],
     "faq": 6,
     "questions": 6,
     "topicQuotes": [
@@ -263,9 +233,8 @@
   },
   {
     "page": "/katalog/zvuk/",
-    "base": "priority-check/katalog/zvuk/index.html",
+    "base": "joint/site/katalog/zvuk/index.html",
     "sha256": "f141458e2adfeeb1099d205f481895a217bbd9e05704378c027f8dfd1397666b",
-    "overlay": [],
     "faq": 8,
     "questions": 8,
     "topicQuotes": [
@@ -275,18 +244,8 @@
   },
   {
     "page": "/korporativ/",
-    "base": "priority-check/korporativ/index.html",
-    "sha256": "177cedc51ef35364ab85dd473fb7db5df856bbe4ab4c1b6cea45425e4cbafdb6",
-    "overlay": [
-      {
-        "file": "events/patch/korporativ/index.html",
-        "sha256": "85e79cdec261e9d9461c53f8aaa2230e565e13b146747d1ff04f622ee55bbf84",
-        "added": [
-          "Сообщите дату менеджеру и отправьте запрос в Telegram или Max. Менеджер проверит наличие и рассчитает доставку.",
-          "Мы привезём и установим оборудование, а после праздника заберём его."
-        ]
-      }
-    ],
+    "base": "joint/site/korporativ/index.html",
+    "sha256": "2229294323ea0dcc987fda24368f02bde2960ac96a5d1194ff83ea622d250409",
     "faq": 5,
     "questions": 7,
     "topicQuotes": [
@@ -299,15 +258,8 @@
   },
   {
     "page": "/ploshchadki/",
-    "base": "priority-check/ploshchadki/index.html",
-    "sha256": "b5eded4f8e498cfbdccabf459648908e97ebba012869964fa21ebfbe494be1c3",
-    "overlay": [
-      {
-        "file": "speedcheck/patch/ploshchadki/index.html",
-        "sha256": "bf443b5eeb4005d08cd4e27f20a9e7fb7951cf0872ab5f80b76a65e880472c5c",
-        "added": []
-      }
-    ],
+    "base": "joint/site/ploshchadki/index.html",
+    "sha256": "bf443b5eeb4005d08cd4e27f20a9e7fb7951cf0872ab5f80b76a65e880472c5c",
     "faq": 13,
     "questions": 13,
     "topicQuotes": [
@@ -321,15 +273,8 @@
   },
   {
     "page": "/svadba/",
-    "base": "priority-check/svadba/index.html",
-    "sha256": "9060242d49af9e358084152eb57d7b02cd40428bdeffd0af1e995e13155bb8e4",
-    "overlay": [
-      {
-        "file": "events/patch/svadba/index.html",
-        "sha256": "4f4587bda55046bbc91c738d63eaed88f2215944f491790900a9d50cb452e726",
-        "added": []
-      }
-    ],
+    "base": "joint/site/svadba/index.html",
+    "sha256": "4cb236f7b9a848ed72b6100328c67ae369bf890e5462ef1249f63ec1bc7f0dda",
     "faq": 8,
     "questions": 10,
     "topicQuotes": [
@@ -340,10 +285,36 @@
     "deliveryLinks": 1
   },
   {
+    "page": "/katalog/",
+    "base": "conditions/ref/katalog/index.html",
+    "sha256": "f610da5f1642e888b51eba2e43fc24bd4da9bf9754208fac984f3f462b1e353f",
+    "faq": 2,
+    "questions": 2,
+    "topicQuotes": [
+      "Доставка и оплата",
+      "Условия проката",
+      "Где искать комплект, если оборудование нужно для целого праздника?"
+    ],
+    "deliveryLinks": 0
+  },
+  {
+    "page": "/gotovye-nabory/",
+    "base": "conditions/ref/gotovye-nabory/index.html",
+    "sha256": "f6ea2e77242ea5a916e922563644736fbf99fb92355e9ea4847b7aec71a36dd0",
+    "faq": 8,
+    "questions": 8,
+    "topicQuotes": [
+      "Доставку считаем отдельно по адресу и типу машины.",
+      "При заказе от 350 000 ₽ доставка бесплатная.",
+      "Для расчёта монтажа и расстановки пришлите план площадки и время заезда.",
+      "Рассчитать доставку"
+    ],
+    "deliveryLinks": 0
+  },
+  {
     "page": "/usloviya/",
-    "base": "delivery/base/usloviya/index.html",
+    "base": "conditions/ref/usloviya/index.html",
     "sha256": "042d2ae59726c0d0c4d57fe6e1d3bebfb48fb5eb5ed29a7bdde3df2ec5189a49",
-    "overlay": [],
     "faq": 8,
     "questions": 8,
     "topicQuotes": [
