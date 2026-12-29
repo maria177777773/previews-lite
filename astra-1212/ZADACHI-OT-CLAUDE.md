@@ -187,7 +187,41 @@
 
 Готово, когда: на 21 странице условие совпадает с /usloviya/ слово в слово по сумме, ссылка ведёт прямо к расчёту, повторов фразы на одной странице нет.
 
-**Не входит в П2:** отзывы (настоящих пока нет, придумывать нельзя), публичный адрес, новые товары, реклама, снятие паузы с отправки заявок. По ним решает владелец, вопросы Claude передаст сам.
+**Не входит в П2:** отзывы (настоящих пока нет, придумывать нельзя), публичный адрес, новые товары (они в блоке П3), реклама, снятие паузы с отправки заявок. По ним решает владелец, вопросы Claude передаст сам.
+
+&nbsp;
+
+### Блок П3. Ассортимент: чего нет у нас и есть у партнёров (Claude, 29.12). ПОСЛЕ П2
+
+Порядок: П1, потом П2, потом П3. Таблицы и карточки можно готовить на копии, как только закончены задачи П2. Первый выпуск не раньше 12.01.2027. Режим выпусков из П1.0 действует.
+
+Откуда блок: в пуфах у нас 4 модели против 104-144 у партнёров, в мебели 223 против 921-1 347, в столах 66 против 228-302, в стульях 152 против 268-278, в барных стойках 11 против 34-48, в звуке 87 против 220-343, в свете 52 против 160-165. Это главная причина, почему эти страницы слабее.
+
+Общие правила блока:
+
+1. Одна модель, одна карточка. Цвета и размеры одной модели это варианты внутри карточки, отдельных адресов для них не заводить. В Яндексе сейчас 1 123 наших страницы из 2 824, сотни похожих карточек сделают хуже.
+2. Берём только то, что есть хотя бы у двух из трёх партнёров («Аренда Плюс», «ПроИнтерактив», «Арт Актив») и чего нет у нас. Перед добавлением искать синонимы в каталоге: позиция может стоять под другим названием.
+3. В каждой карточке: от 2 живых кадров этой модели по правилам ФП3, размеры и характеристики от партнёра с адресом источника, своё описание, 2 своих вопроса с ответами. Нет живого кадра или размеров: карточку не выпускать.
+4. Цена: «по запросу», как в версиях 48 и 50. Цены партнёров на сайт не переносить, но записать в таблицу отдельной колонкой: правило цены Claude уточнит у владельца.
+5. Существующие адреса, вид экранов, фильтры и форму не менять. Новая карточка сразу попадает в свой раздел, карту сайта и `sitemap-images.xml`.
+
+- [ ] **П3.1. Таблица отбора.** Семь разделов: пуфы, мебель, столы, стулья, барные стойки, звук, свет. Колонки: модель, раздел, у кого из партнёров есть (адреса), сколько живых кадров, размеры, цена партнёра, варианты, решение «берём» или «нет» с причиной. Файл `P3-2912/otbor.csv`.
+
+Готово, когда: в таблице все модели, которые есть у двух и более партнёров, по каждой решение, повторов с нашим каталогом нет.
+
+- [ ] **П3.2. Первая партия, не больше 50 карточек.** Пуфы 20, микрофоны и радиомикрофоны 6, барные стойки 8, столы 8 (среди них DJ-стол), свет 8 (стробоскоп, блиндер, профильный прожектор, другие ходовые модели). Если подходящих моделей меньше, партию не добивать.
+
+Готово, когда: лист первой партии лежит в `P3-2912/`, Claude посмотрел его и написал «можно выпускать». После выпуска каждый адрес отвечает 200, стоит в карте сайта и виден в своём разделе.
+
+- [ ] **П3.3. Остальные позиции из сравнения.** Список: «Приложение 4» в конце файла, 87 позиций. Для каждой пометка: «есть под другим названием», «берём» или «не берём» с причиной. Людей (фотограф, ведущий, аниматор, бармен, фокусник, шаржист, гадалка, модель, грузчики), холодные фонтаны, пневматический тир, самогонный аппарат, верёвочный парк, фудтрак и туалетные кабины не добавлять: по ним нужен ответ владельца или партнёра.
+
+Готово, когда: у всех 87 позиций есть пометка, «берём» собраны во вторую партию на копии.
+
+- [ ] **П3.4. Следующие партии.** Вторую партию и дальше выпускать только после ответа Claude. Он через 14 дней после первой проверит, сколько новых карточек попало в индекс Яндекса.
+
+Готово, когда: Claude записал результат проверки в этот раздел.
+
+**Не входит в П3:** приём заявок, реклама, цены, отзывы, адрес, новые разделы каталога.
 
 &nbsp;
 
@@ -881,6 +915,100 @@ ls prokat/para26.html prokat/forms.html 2>/dev/null | wc -l   # сейчас 2, 
 | 93 | СЕЕ 125А 400V | /katalog/stseny/see-125a-400v/ | /media/collection37/ps-83fb9793.svg |
 | 94 | Баллон с пропаном 24л для газового обогревателя | /katalog/stseny/ballon-s-propanom-24l-dlya-gazovogo-obogrevatelya/ | /media/collection37/ps-de8273b2.svg |
 | 95 | Караоке-машина | /katalog/zvuk/karaoke-mashina/ | /media/collection37/ps-20ef616e.svg |
+
+&nbsp;
+
+## Приложение 4. 87 позиций, которых нет у нас и есть у партнёров (к П3.3)
+
+| № | Раздел | Позиция | Где есть | Адреса |
+|---|---|---|---|---|
+| 1 | attrakciony | Гигантский футбол (большой мяч) | у всех трёх | https://pro-interactive.ru/shop/futbol-gigantskiy/ https://arenda-attrakcionov.ru/futbol-gigantskij/ https://www.art-active24.ru/futbol-gigantskij/ |
+| 2 | attrakciony | Скользкий (мыльный) футбол | у всех трёх | https://pro-interactive.ru/shop/futbol-skolzkiy/ https://arenda-attrakcionov.ru/futbol-skolzkij-futbol/ https://www.art-active24.ru/skolzkij-mokryj-futbol/ |
+| 3 | attrakciony | Городки | у всех трёх | https://pro-interactive.ru/shop/gorodki/ https://arenda-attrakcionov.ru/gorodki/ https://www.art-active24.ru/gorodki-professionalnye/ |
+| 4 | attrakciony | Твистер (гигантский, надувной, уличный) | у всех трёх | https://pro-interactive.ru/shop/tvister-naduvnoy/ https://arenda-attrakcionov.ru/tvister-ulichnyy/ https://www.art-active24.ru/tvister-ulichnyy/ |
+| 5 | attrakciony | Гигантский тетрис-башня | у всех трёх | https://pro-interactive.ru/shop/gigantskaya-igra-tetrisbashnya/ https://arenda-attrakcionov.ru/gigantskaya-igra-dzhenga-tetrisbashnya/ https://www.art-active24.ru/gigantskaya-tetris-bashnya-detskaya/ |
+| 6 | attrakciony | Гигантская штанга | у всех трёх | https://pro-interactive.ru/shop/shtanga-gigantskaya/ https://arenda-attrakcionov.ru/shtanga-gigantskaya/ https://www.art-active24.ru/shtanga-gigantskaya/ |
+| 7 | attrakciony | Настольные скачки (тотализатор) | у всех трёх | https://pro-interactive.ru/shop/nastolnyie-skachki/ https://arenda-attrakcionov.ru/nastolnye-skachki/ https://www.art-active24.ru/nastolnye-skachki/ |
+| 8 | attrakciony | DJ Hero / Guitar Hero | у всех трёх | https://pro-interactive.ru/shop/dj-hero/ https://arenda-attrakcionov.ru/guitar-hero-arenda-attrakciona/ https://www.art-active24.ru/guitar-hero/ |
+| 9 | attrakciony | Ретро-приставки (Dendy, Nintendo, Sega) | у всех трёх | https://pro-interactive.ru/shop/pristavka-dendy/ https://arenda-attrakcionov.ru/pristavka-dendy/ https://www.art-active24.ru/igrovaya-pristavka-dendy/ |
+| 10 | attrakciony | Светодиодный танцпол | у всех трёх | https://pro-interactive.ru/shop/svetodiodnyj-tancpol-bildf-50/ https://arenda-attrakcionov.ru/led-podiumy-i-svetyashchiesya-tancpoly/ https://www.art-active24.ru/tancpol-mobilnyy-laminirovannyy/ |
+| 11 | attrakciony | Водный тир | у всех трёх | https://pro-interactive.ru/shop/vodnyiy-tir-kapitoshka/ https://arenda-attrakcionov.ru/vodnyy-tir-kapitoshka/ https://www.art-active24.ru/vodnyj-tir-kapitoshka/ |
+| 12 | attrakciony | Водная катапульта (блоб) | у всех трёх | https://pro-interactive.ru/shop/prodazha-vodnoy-katapulty-blob/ https://arenda-attrakcionov.ru/vodnaya-katapulta-blob/ https://www.art-active24.ru/naduvnaya-vodnaya-katapulta-blob/ |
+| 13 | attrakciony | Верёвочный парк (мобильный) | у всех трёх | https://pro-interactive.ru/shop/vyezdnoy-veryovochnyy-park-mobilnyy/ https://arenda-attrakcionov.ru/vyezdnoy-veryovochnyy-park-mobilnyy/ https://www.art-active24.ru/mobilnyy-verevochnyy-park-panda/ |
+| 14 | attrakciony | Вышибалы по-русски | у всех трёх | https://pro-interactive.ru/shop/vyishibalyi-po-russki/ https://arenda-attrakcionov.ru/vyshibaly-po-russki/ https://www.art-active24.ru/vyshibaly-po-russki/ |
+| 15 | attrakciony | Отжимания и турник на счёт | у всех трёх | https://pro-interactive.ru/shop/otzhimaniya-na-perekladine/ https://arenda-attrakcionov.ru/schetchik-otzhimaniy/ https://www.art-active24.ru/otzhimaniya-na-perekladine/ |
+| 16 | attrakciony | Скамья для пресса | у всех трёх | https://pro-interactive.ru/shop/skamya-dlya-pressa/ https://arenda-attrakcionov.ru/skamya-dlya-pressa/ https://www.art-active24.ru/skamya-dlya-pressa/ |
+| 17 | attrakciony | Самокаты (командный самокат) | у всех трёх | https://pro-interactive.ru/shop/komandnyiy-samokat/ https://arenda-attrakcionov.ru/komandnyj-samokat/ https://www.art-active24.ru/samokat-komandnyj/ |
+| 18 | attrakciony | Прокат коньков | у всех трёх | https://pro-interactive.ru/shop/prokat-konkov/ https://arenda-attrakcionov.ru/prokat-konkov/ https://www.art-active24.ru/prokat-konkov/ |
+| 19 | attrakciony | Блок-частокол (гигантский) | у всех трёх | https://pro-interactive.ru/shop/blok-chastokol/ https://arenda-attrakcionov.ru/blok-chastokol/ https://www.art-active24.ru/blok-chastokol/ |
+| 20 | attrakciony | Пневматический тир | у всех трёх | https://pro-interactive.ru/shop/pnevmaticheskiy-tir/ https://arenda-attrakcionov.ru/pnevmaticheskij-tir/ https://www.art-active24.ru/pnevmaticheskij-tir/ |
+| 21 | attrakciony | Бампербол (футбол в шарах) | у всех трёх | https://pro-interactive.ru/shop/bamperbol/ https://arenda-attrakcionov.ru/bamperbol-futbol/ https://www.art-active24.ru/futbol-bamperbol/ |
+| 22 | attrakciony | Комната страха | у всех трёх | https://pro-interactive.ru/shop/komnata-straha/ https://arenda-attrakcionov.ru/vyezdnaya-komnata-straha/ https://www.art-active24.ru/vyezdnaya-komnata-straha/ |
+| 23 | attrakciony | Крио-шоу | у всех трёх | https://pro-interactive.ru/shop/krio-shou/ https://arenda-attrakcionov.ru/krio-shou/ https://www.art-active24.ru/krio-shou/ |
+| 24 | attrakciony | Бумажное шоу | у всех трёх | https://pro-interactive.ru/shop/bumazhnoe-shou/ https://arenda-attrakcionov.ru/bumazhnoe-shou/ https://www.art-active24.ru/bumazhnoe-shou/ |
+| 25 | attrakciony | Напёрсточник | у всех трёх | https://pro-interactive.ru/shop/naperstochnik/ https://arenda-attrakcionov.ru/naperstochnik/ https://www.art-active24.ru/naperstochnik/ |
+| 26 | attrakciony | Гадалка, таролог, нумеролог, астролог | у всех трёх | https://pro-interactive.ru/shop/gadalka/ https://arenda-attrakcionov.ru/gadalka/ https://www.art-active24.ru/gadalka/ |
+| 27 | attrakciony | Метафорические карты и «Лила» | у всех трёх | https://pro-interactive.ru/shop/metaforicheskie-karty/ https://arenda-attrakcionov.ru/metaforicheskie-karty/ https://www.art-active24.ru/metaforicheskie-karty/ |
+| 28 | attrakciony | Фокусник | у всех трёх | https://pro-interactive.ru/shop/fokusnik/ https://arenda-attrakcionov.ru/fokusnik/ https://www.art-active24.ru/fokusnik/ |
+| 29 | attrakciony | Шаржист | у всех трёх | https://pro-interactive.ru/shop/sharzhist/ https://arenda-attrakcionov.ru/sharzhist/ https://www.art-active24.ru/sharzhist/ |
+| 30 | attrakciony | Денежная кабина и денежная метель | у всех трёх | https://pro-interactive.ru/shop/denezhnaya-kabina/ https://arenda-attrakcionov.ru/denezhnaya-kabina-belaya/ https://www.art-active24.ru/denezhnaya-kabina/ |
+| 31 | attrakciony | Кнопки для викторин и батлов | у всех трёх | https://pro-interactive.ru/shop/besprovodnye-knopki-dlya-viktorin/ https://arenda-attrakcionov.ru/knopki-dlya-viktorin/ https://www.art-active24.ru/besprovodnye-knopki-dlya-viktorin-so-zvukom/ |
+| 32 | attrakciony | «Живая картина», живой портрет | у всех трёх | https://pro-interactive.ru/shop/zhivaya-kartina/ https://arenda-attrakcionov.ru/zhivoj-portret/ https://www.art-active24.ru/zhivoy-portret/ |
+| 33 | attrakciony | Интерактивный арканоид | у всех трёх | https://pro-interactive.ru/shop/interaktivnyj-arkanoid/ https://arenda-attrakcionov.ru/interaktivnyj-arkanoid/ https://www.art-active24.ru/interaktivnyy-arkanoid/ |
+| 34 | attrakciony | Пятнашки (напольные) | у всех трёх | https://pro-interactive.ru/shop/pyatnashki/ https://arenda-attrakcionov.ru/pyatnashki/ https://www.art-active24.ru/pyatnashki/ |
+| 35 | attrakciony | Плетение кос | у всех трёх | https://pro-interactive.ru/shop/pletenie-kos/ https://arenda-attrakcionov.ru/igra-pletenie-kos/ https://www.art-active24.ru/pletenie-kos/ |
+| 36 | attrakciony | Ростовые куклы | у всех трёх | https://pro-interactive.ru/shop/rostovyie-kuklyi/ https://arenda-attrakcionov.ru/rostovye-kukly/ https://www.art-active24.ru/rostovye-kukly/ |
+| 37 | dekor | Бархатные задники, кулисы и пологи | у всех трёх | https://pro-interactive.ru/shop/barhatnyj-zadnik-s-drapirovkoj-150-200-sm-sinij/ https://arenda-attrakcionov.ru/barhatnyj-zadnik-s-drapirovkoj-150-200-sm-sinij/ https://www.art-active24.ru/barhatnyy-zadnik-s-drapirovkoy-siniy/ |
+| 38 | ekrany | Бегущая строка (проектор) | у всех трёх | https://pro-interactive.ru/shop/proektor-begushchej-stroki-american-dj-messenger/ https://arenda-attrakcionov.ru/proektor-begushchey-stroki-american-dj-led-messenger/ https://www.art-active24.ru/proektor-begushchey-stroki-american-dj-led-messenger/ |
+| 39 | fotobudki | Фотомагниты | у всех трёх | https://pro-interactive.ru/shop/fotomagnity/ https://arenda-attrakcionov.ru/fotomagnity/ https://www.art-active24.ru/fotomagnity/ |
+| 40 | fotobudki | ИИ-фотобудка с нейросетью | у всех трёх | https://pro-interactive.ru/shop/ii-fotobudka-temnyj-dvojnik/ https://arenda-attrakcionov.ru/ii-fotobudka-temnyj-dvojnik/ https://www.art-active24.ru/ii-fotobudka-temnyj-dvojnik/ |
+| 41 | fotobudki | Фотоаппарат моментальной печати (Instax) | у всех трёх | https://pro-interactive.ru/shop/fotoapparat-momentalnoy-pechati-instaks/ https://arenda-attrakcionov.ru/fotoapparat-momentalnoy-pechati-instaks/ https://www.art-active24.ru/fotoapparat-momentalnoy-pechati-instaks/ |
+| 42 | kejtering | Шоколадный фонтан | у всех трёх | https://pro-interactive.ru/shop/shokoladnyj-fontan-bolshoj/ https://arenda-attrakcionov.ru/fontan-dlya-shokolada-3-yarusa/ https://www.art-active24.ru/shokoladnyy-fontan/ |
+| 43 | kejtering | Аппарат попкорна | у всех трёх | https://pro-interactive.ru/shop/apparat-popkorn/ https://arenda-attrakcionov.ru/apparat-popkorn/ https://www.art-active24.ru/apparat-popkorn/ |
+| 44 | kejtering | Сладкая вата (аппарат, шоу) | у всех трёх | https://pro-interactive.ru/shop/shou-sladkoy-vaty/ https://arenda-attrakcionov.ru/sladkaya-vata/ https://www.art-active24.ru/shou-sladkoy-vaty/ |
+| 45 | kejtering | Вспениватель молока | у всех трёх | https://pro-interactive.ru/shop/vspenivatel-moloka/ https://arenda-attrakcionov.ru/vspenivatel-moloka/ https://www.art-active24.ru/vspenivatel-moloka/ |
+| 46 | kejtering | Самогонный аппарат | у всех трёх | https://pro-interactive.ru/shop/apparat-samogonnyj/ https://arenda-attrakcionov.ru/apparat-samogonnyj/ https://www.art-active24.ru/apparat-samogonnyj/ |
+| 47 | kejtering | Раклетница, раклет-бар | у всех трёх | https://pro-interactive.ru/shop/raklet-bar/ https://arenda-attrakcionov.ru/raklet-bar/ https://www.art-active24.ru/bar-raklet-cheese/ |
+| 48 | kejtering | Коптильня, смокер | у всех трёх | https://pro-interactive.ru/shop/smoker-koptilnya/ https://arenda-attrakcionov.ru/smoker-koptilnya/ https://www.art-active24.ru/smoker-koptilnya/ |
+| 49 | kejtering | Мантоварка | у всех трёх | https://pro-interactive.ru/shop/mantovarka-dobrynya-d-26-sm/ https://arenda-attrakcionov.ru/mantovarka-dobrynya-d26-sm/ https://www.art-active24.ru/mantovarka-dobrynya-26-sm/ |
+| 50 | kejtering | Фудтрак | у всех трёх | https://pro-interactive.ru/shop/fudtrak-seryy/ https://arenda-attrakcionov.ru/arenda-fudtraka/ https://www.art-active24.ru/arenda-fudtraka/ |
+| 51 | kejtering | Сервировочная тележка | у всех трёх | https://pro-interactive.ru/shop/telezhka-servirovochnaya-5-urovnej/ https://arenda-attrakcionov.ru/telezhka-servirovochnaya-5-urovnej/ https://www.art-active24.ru/telezhka-servirovochnaya-5-urovnej/ |
+| 52 | kejtering | Слайсер | у всех трёх | https://pro-interactive.ru/shop/slajser/ https://arenda-attrakcionov.ru/slajser/ https://www.art-active24.ru/slajser/ |
+| 53 | kejtering | Льдогенератор | у всех трёх | https://pro-interactive.ru/shop/ledogenerator-10-l/ https://arenda-attrakcionov.ru/ledogenerator-10-l/ https://www.art-active24.ru/arenda-ledogeneratorov/ |
+| 54 | kejtering | Микроволновка | у всех трёх | https://pro-interactive.ru/shop/mikrovolnovka/ https://arenda-attrakcionov.ru/mikrovolnovka/ https://www.art-active24.ru/mikrovolnovka/ |
+| 55 | kejtering | Посудомоечная машина | у всех трёх | https://pro-interactive.ru/shop/posudomoechnaya-mashina/ https://arenda-attrakcionov.ru/posudomoechnaya-mashina/ https://www.art-active24.ru/posudomoechnaya-mashina/ |
+| 56 | kejtering | Соковыжималка | у всех трёх | https://pro-interactive.ru/shop/sokovyzhimalka/ https://arenda-attrakcionov.ru/sokovyzhimalka/ https://www.art-active24.ru/sokovyzhimalka/ |
+| 57 | kejtering | Авторские настойки, настойки-бар | у всех трёх | https://pro-interactive.ru/shop/nastoyka-oblepiha/ https://arenda-attrakcionov.ru/nastoyki/ https://www.art-active24.ru/nastoyki/ |
+| 58 | kejtering | Кенди-бар | у всех трёх | https://pro-interactive.ru/shop/kendi-bar-hellouin/ https://arenda-attrakcionov.ru/kendi-bar/ https://www.art-active24.ru/kendi-bar/ |
+| 59 | mebel | DJ-стол | у всех трёх | https://pro-interactive.ru/shop/dj-stol-v-vide-magnitofona-akai-gx-77/ https://arenda-attrakcionov.ru/dj-stol-transformer-case/ https://www.art-active24.ru/dj-stol-transformer-case/ |
+| 60 | shatry | Ангар каркасно-тентовый | у всех трёх | https://pro-interactive.ru/shop/angar-karkasno-tentovyy-15x30-m/ https://arenda-attrakcionov.ru/angar-karkasno-tentovyy-15x30-m/ https://www.art-active24.ru/angar-karkasnotentovyy-15x30-m/ |
+| 61 | stseny | Пьедестал почёта | у всех трёх | https://pro-interactive.ru/shop/pedestal-pochyota/ https://arenda-attrakcionov.ru/pedestal-pochyota/ https://www.art-active24.ru/pedestal-pocheta/ |
+| 62 | stseny | Трап алюминиевый раскладной | у всех трёх | https://pro-interactive.ru/shop/trap-mobilnyj-raskladnoj-alyuminievyj/ https://arenda-attrakcionov.ru/trap-mobilnyy-raskladnoy-alyuminievyy/ https://www.art-active24.ru/raskladnoy-alyuminievyy-mobilnyy-trap/ |
+| 63 | stseny | Кабельные капы, кабель-каналы, кабельный трап | у всех трёх | https://pro-interactive.ru/shop/kabelnyy-kanal-kapa-3-h-kanalnaya/ https://arenda-attrakcionov.ru/kapa-3-h-kanalnaya/ https://www.art-active24.ru/kabelnyy-trap/ |
+| 64 | stulya | Прозрачный стул Ghost (Louis Ghost) | у всех трёх | https://pro-interactive.ru/shop/stul-ghost-clear/ https://arenda-attrakcionov.ru/stul-ghost-clear/ https://www.art-active24.ru/stul-ghost-clear/ |
+| 65 | svet | Стробоскопы | у всех трёх | https://pro-interactive.ru/shop/stroboskop-svetodiodnyj-350-vt/ https://arenda-attrakcionov.ru/arenda-stroboskopa/ https://www.art-active24.ru/arenda-stroboskopa/ |
+| 66 | svet | Блиндеры | у всех трёх | https://pro-interactive.ru/shop/blajnder-panel-teatralnaya-blinder-8/ https://arenda-attrakcionov.ru/portman-3-trekhlampovyy-blinder/ https://www.art-active24.ru/portman-3-trekhlampovyy-blinder/ |
+| 67 | svet | Театральные и профильные прожекторы | у всех трёх | https://pro-interactive.ru/shop/profilnyj-prozhektor-etc-s4-36/ https://arenda-attrakcionov.ru/profilnyy-prozhektor-etc-s4-36-profile/ https://www.art-active24.ru/profilnyy-prozhektor-etc-s4-36-profile/ |
+| 68 | svet | Холодные фонтаны (искромёт) | у всех трёх | https://pro-interactive.ru/shop/holodnyj-fontant-iskromet-sparkular/ https://arenda-attrakcionov.ru/kholodnye-bezdymnye-fontany-sparkular/ https://www.art-active24.ru/kholodnye-bezdymnye-fontany-sparkular/ |
+| 69 | zvuk | Микрофоны и радиомикрофоны | у всех трёх | https://pro-interactive.ru/shop/mikrofon-shure-sm-58/ https://arenda-attrakcionov.ru/arenda-mikrofonov/ https://www.art-active24.ru/arenda-mikrofonov/ |
+| 70 | zvuk | Электрогитары, бас и акустические гитары | у всех трёх | https://pro-interactive.ru/shop/bas-gitara-fender-jazz-bass/ https://arenda-attrakcionov.ru/gitara-v-arendu/ https://www.art-active24.ru/gitara-v-arendu/ |
+| 71 | zvuk | Саксофон, горн, укулеле | у всех трёх | https://pro-interactive.ru/shop/saksofon-alt-weltklang/ https://arenda-attrakcionov.ru/saksofon-alt/ https://www.art-active24.ru/saksofon-alt/ |
+| 72 | zvuk | Система синхроперевода | у всех трёх | https://pro-interactive.ru/shop/radiosistema-sinhronnogo-perevoda-beyerdynamic-tts-300/ https://arenda-attrakcionov.ru/radiosistema-sinhronnogo-perevoda-beyerdynamic-tts-300/ https://www.art-active24.ru/radiosistema-sinhronnogo-perevoda-beyerdynamic-tts-300/ |
+| 73 | остальное | Фотограф | у всех трёх | https://pro-interactive.ru/shop/fotograf/ https://arenda-attrakcionov.ru/fotograf/ https://www.art-active24.ru/fotograf/ |
+| 74 | остальное | Ведущие и аниматоры | у всех трёх | https://pro-interactive.ru/shop/vedushhiy/ https://arenda-attrakcionov.ru/animator/ https://www.art-active24.ru/animatory/ |
+| 75 | остальное | Бармен и выездной персонал бара | у всех трёх | https://pro-interactive.ru/shop/barmen/ https://arenda-attrakcionov.ru/barmen/ https://www.art-active24.ru/barmen/ |
+| 76 | остальное | Модель-промоутер | у всех трёх | https://pro-interactive.ru/shop/model-promouter/ https://arenda-attrakcionov.ru/model-promouter/ https://www.art-active24.ru/model-promouter/ |
+| 77 | остальное | Грузчики и разнорабочие | у всех трёх | https://pro-interactive.ru/shop/gruzchiki-i-raznorabochie/ https://arenda-attrakcionov.ru/gruzchiki-i-raznorabochie/ https://www.art-active24.ru/gruzchiki-i-raznorabochie/ |
+| 78 | остальное | Туалетные кабины | у всех трёх | https://pro-interactive.ru/shop/tualetnaya-kabina-s-umyvalnikom/ https://arenda-attrakcionov.ru/tualet-s-umyvalnikom/ https://www.art-active24.ru/tualet-s-umyvalnikom/ |
+| 79 | остальное | Металлодетектор (досмотр) | у всех трёх | https://pro-interactive.ru/shop/metallodetektor-ruchnoj-garrett-super-scanner/ https://arenda-attrakcionov.ru/metallodetektor-ruchnoy-garrett-super-scanner/ https://www.art-active24.ru/metallodetektor-ruchnoy-garrett-super-scanner/ |
+| 80 | остальное | Огнетушитель | у всех трёх | https://pro-interactive.ru/shop/ognetushitel/ https://arenda-attrakcionov.ru/ognetushitel/ https://www.art-active24.ru/ognetushitel/ |
+| 81 | остальное | Пылесос | у всех трёх | https://pro-interactive.ru/shop/pylesos/ https://arenda-attrakcionov.ru/pylesos/ https://www.art-active24.ru/pylesos/ |
+| 82 | остальное | Фен | у всех трёх | https://pro-interactive.ru/shop/fen/ https://arenda-attrakcionov.ru/fen/ https://www.art-active24.ru/fen/ |
+| 83 | attrakciony | Настольный теннис (стол) | у двух из трёх | https://arenda-attrakcionov.ru/tennisnyj-stol/ https://www.art-active24.ru/tennisnyj-stol/ |
+| 84 | attrakciony | Массажное кресло | у двух из трёх | https://pro-interactive.ru/shop/massazhnoe-kreslo/ https://www.art-active24.ru/massazhnoe-kreslo/ |
+| 85 | attrakciony | Шоу мыльных пузырей | у двух из трёх | https://pro-interactive.ru/shop/shou-mylnyh-puzyrey/ https://arenda-attrakcionov.ru/shou-mylnyh-puzyrey/ |
+| 86 | ekrany | Видеопроцессор | у двух из трёх | https://pro-interactive.ru/shop/videoprocessor-vx600/ https://arenda-attrakcionov.ru/videoprocessor-vx600/ |
+| 87 | kejtering | Фонтан для напитков | у двух из трёх | https://pro-interactive.ru/shop/fontan-dlya-napitkov/ https://www.art-active24.ru/fontan-dlya-napitkov/ |
 
 &nbsp;
 
